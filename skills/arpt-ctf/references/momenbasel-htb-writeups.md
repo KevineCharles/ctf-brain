@@ -1,0 +1,1904 @@
+# Index HTB momenbasel — write-ups récupérés un par un (26/11/2026)
+
+Source : https://github.com/momenbasel/htb-writeups/tree/main/challenges et /machines (index).
+933 URLs candidates, 812 pages récupérées, 121 échecs (403/404/timeout), 741 write-ups indexés après extraction.
+Index : 741 entrées. Patterns : 1152 puces uniques. Aucun flag ni secret conservé.
+
+## Index
+
+- trapped-source | web | analysis/exploitation
+- templated | web | SSTI
+- flag-command | web | analysis/exploitation
+- looking-glass | web | Command injection via shell interpolation
+- gunship | web | SSRF to localhost internal endpoint
+- toxic | web | SSRF to localhost internal endpoint
+- sanitize | web | SQL injection
+- baby-auth | web | Encoding chain decode (base64/hex/bytes_to_long)
+- lovetok | web | !/bin/bash
+- timekorp | web | Command injection via shell interpolation
+- korp-terminal | web | SQL injection
+- neonify | web | SSTI
+- slippy | web | Archive extraction / path traversal leading to code execution
+- full-stack-conf | web | XSS
+- curlasaservice | web | Command injection via shell interpolation
+- wild-goose-hunt | web | SSRF to localhost internal endpoint
+- e-tree | web | this whole function is irellevant
+- candyvault | web | SQL injection
+- spooktastic | web | SSRF to localhost internal endpoint
+- saturn | web | SSRF to localhost internal endpoint
+- htbank | web | analysis/exploitation
+- watersnake | web | SSRF to localhost internal endpoint
+- lazy-ballot | web | SSRF to localhost internal endpoint
+- emoji-voting | web | SQL injection
+- proxyasaservice | web | SSRF to localhost internal endpoint
+- baby-interdimensional-in | web | Great Calculator of the observable universe and
+- baby-ninja-jinja | web | SSRF to localhost internal endpoint
+- baby-cachedview | web | SSRF to localhost internal endpoint
+- baby-website-rick | web | Encoding chain decode (base64/hex/bytes_to_long)
+- baby-todo-or-not-todo | web | JWT signature not verified (alg none/decode-only)
+- intergalactic-post | web | SSRF to localhost internal endpoint
+- blinkerfluids | web | Command injection via shell interpolation
+- juggling-facts | web | SSRF to localhost internal endpoint
+- spookifier | web | SSTI
+- red-island | web | SSRF to localhost internal endpoint
+- mutation-lab | web | SSRF to localhost internal endpoint
+- amidst-us | web | Encoding chain decode (base64/hex/bytes_to_long)
+- maddevs-cybersecurity-tag | misc | Non-writeup/tag page (low signal)
+- weather-app | web | SSRF to localhost internal endpoint
+- insomnia | web | SQL injection
+- jscalc | web | LFI/path traversal
+- onlyhacks | web | XSS
+- breaking-bank | web | SSRF to localhost internal endpoint
+- wafwaf | web | SQL injection
+- ghostlytemplates | web | LFI/path traversal
+- pumpkinspice | web | SSRF to localhost internal endpoint
+- spellbound-servants | web | Encoding chain decode (base64/hex/bytes_to_long)
+- hauntmart | web | SSRF to localhost internal endpoint
+- 0xboverchunked | web | SQL injection
+- percetron | web | SSRF to localhost internal endpoint
+- testimonial | web | SSRF to localhost internal endpoint
+- horror-feeds | web | SSRF to localhost internal endpoint
+- baby-nginxatsu | web | SQL injection
+- spiky-tamagotchi | web | SSRF to localhost internal endpoint
+- kryptos-support | web | SSRF to localhost internal endpoint
+- baby-breaking-grad | web | LFI/path traversal
+- orbital | web | SQL injection / authentication bypass and file access
+- passman | web | SSRF to localhost internal endpoint
+- batchcraft-potions | web | SSRF to localhost internal endpoint
+- baby-waffles-order | web | Setup usr
+- cursed-secret-party | web | SSRF to localhost internal endpoint
+- baby-bonechewercon | web | Laravel debug RCE (CVE-2021-3129 / Ignition)
+- renderquest | web | analysis/exploitation
+- labyrinth-linguist | web | SSTI
+- cdnio | web | Encoding chain decode (base64/hex/bytes_to_long)
+- neovault | web | SQL injection
+- pdfy | web | SSRF to localhost internal endpoint
+- abusehumandb | web | SSRF to localhost internal endpoint
+- expressionalrebel | web | SSRF to localhost internal endpoint
+- traptrack | web | SSRF to localhost internal endpoint
+- spybug | web | SSRF to localhost internal endpoint
+- didactic-octo-paddles | web | Command injection via shell interpolation
+- the-magic-informer | web | JWT signature not verified (alg none/decode-only)
+- letter-dispair | web | PHPMailer RCE (CVE-2016-10033/10045)
+- userland-city | web | SSRF to localhost internal endpoint
+- ancient-encodings | crypto | Encoding chain decode (base64/hex/bytes_to_long)
+- weak-rsa | crypto | Weak RSA Wiener attack (large e/small d)
+- android-in-the-middle | crypto | Diffie-Hellman misuse / attacker-controlled shared secret
+- sekur-julius | crypto | iterated Caesar cipher; brute-force the 26 effective shifts
+- classic-yet-complicated | crypto | identify Vigenère cipher and recover key/plaintext with a cipher solver
+- jenny-from-the-block | crypto | known-plaintext byte-wise stream XOR with per-block SHA-256 chaining
+- down-the-rabinhole | crypto | share of coefficient between two moduli; recover it with GCD then solve Rabin-style equations with predictable PKCS#7 padding
+- how-the-columns-have-turned | crypto | broken LCG (`a` multiple of `p`) plus inversion of twisted columnar transposition
+- dynastic | crypto | position-dependent Caesar shift; subtract the character index modulo 26
+- the-three-eyed-oracle | crypto | AES-ECB byte-at-a-time chosen-plaintext oracle with a random prefix
+- space-pirates | crypto | Shamir polynomial coefficients derived by chained MD5; recover secret from one share and one known coefficient, then reproduce `random.seed`
+- one-step-closer | crypto | Franklin–Reiter related-message attack on RSA (polynomial GCD over Zmod(n))
+- infinite-descent | crypto | RSA with adjacent primes (small |p−q|) factoring; recover private exponent then reproduce custom Mersenne Twister output
+- brainys-cipher | crypto | recover RSA-CRT private exponents from leaked `p,q,dp,dq`; recompose `m` with CRT
+- gonna-lift-em-all | crypto | ElGamal-like scheme; recover exponent from `c1/g`, then divide `c2` by `h^y`
+- spg | crypto | password generation leaks MASTER_KEY bits via which half of the alphabet each character comes from
+- symbols | crypto | bit oracle via quadratic residuosity; Legendre symbol `pow(e,(p-1)//2,p)` recovers each bit
+- im-groot | crypto | Merkle tree second-preimage: submit concatenation of penultimate-level nodes as forged leaf signatures (`security=False`)
+- iced-tea | crypto | identify Tiny Encryption Algorithm, implement inverse 32-round decryption with the leaked key
+- perfect-synchronization | crypto | ECB per-character encryption with fixed salt; frequency analysis + known `{`/`}`/HTB prefix to build substitution table
+- flippin-bank | crypto | AES-CBC bit-flipping: modify previous ciphertext block to turn a near-admin plaintext into the privileged string
+- initialization | crypto | Python list aliasing (`[[x]*16]*n`) gives all messages the same AES-CTR key; XOR two ciphertexts with a known plaintext pair
+- mss | crypto | Mignotte secret sharing over integers; query shares at small primes and CRT-reconstruct the secret constant term
+- mayday-mayday | crypto | partial RSA-CRT exponents; Coppersmith small-root recovery of missing `dp` bits
+- roulette | crypto | custom Mersenne Twister state recovery from 5 leaked LSBs per round via GF(2) linear system
+- turbocipher | crypto | closed-form Turbonacci (quadratic recurrence) OTP plus telescoping LCG encryption; solve with two chosen plaintexts
+- cryptoconundrum | crypto | ECB bigram codebook + published bigram frequencies; DFS reconstruction from known leading `A`
+- bfd56 | crypto | Bifid cipher with CBC-style masking; recover 5x5 Polybius key with existing C cryptanalysis tool
+- rlotto | crypto | seed = `int(time.time())`; replay `random.seed(seed)` to predict the next draws
+- zombie-rolled | crypto | public key reveals cubic Diophantine equation; elliptic-curve division points recover 3 primes, then LLL + Groebner on signature relations
+- interception | crypto | recover RSA modulus by GCD of textbook-RSA encryptions of short known phrases; Coppersmith on leaked `q` bits; reduce iterated exponentiation mod phi(n)
+- vitrium-stash | crypto | DSA without hashing + `r=s=y mod q` forge; LLL finds a printable JSON message whose integer value is a multiple of `q`
+- rookie-mistake | crypto | smooth `p-1` factorization, partial-exponent decryption with repeated modular square roots, Pohlig–Hellman for the DH half
+- partial-tenacity | crypto | alternate decimal digits of `p` and `q` leaked; recover digit-by-digit with `n mod 10^i`, then RSA-OAEP decrypt
+- arranged | crypto | ECDH with unknown curve; recover `p` via GCD of curve equations, tiny generator order → brute-force private scalars
+- tsayaki | crypto | TEA equivalent keys from MSB complement pairs; leak the fixed IV by sending a wrong ciphertext
+- waiting-list | crypto | ECDSA nonce LSB leak in every signature; Hidden Number Problem lattice recovers private key
+- composition | crypto | close RSA primes via Fermat + next_prime; recover ECC parameters from two points, then CRT point division to invert scalar multiplication
+- fibopadcci | crypto | Infinite Garble Extension with Fibonacci padding oracle; byte-wise plaintext recovery with a hidden `a` value
+- i-know-mag1k | web | PKCS#7 padding oracle on a Base64 AES-CBC cookie; decrypt role JSON and forge `role=admin`
+- homomurphys-law | crypto | Goldwasser–Micali homomorphic encryption oracle + 7-bit obfuscation PIN brute force; recover the AES key byte-by-byte
+- signup | crypto | DSA nonce reuse across many signatures; solve for `k` and private key from two `(r,s)` pairs, then repeating-XOR flag
+- oracle-leaks | crypto | chosen-ciphertext length leak converted into Manger's attack oracle against RSA with random padding
+- lost-modulus | crypto | RSA with `e=3` and no `n`; exact integer cube root of short ciphertext
+- living-with-elegance | crypto | LWE bit oracle with a broken noise range; repeated queries classify each flag bit
+- blessed | crypto | BLS rogue-key aggregation + ZKP cheating via predictable EC-LCG recovered with LLL
+- quadratic-points | crypto | LLL finds small integer quadratic coefficients; multiple 40-bit ECDLPs combined with CRT
+- not-that-random | crypto | custom HMAC leaks `SHA256(k||const)` and `k||const`; recover intermediate hash and win the guessing game
+- bloom-bloom | crypto | broken Blum–Blum–Shub generates constant output; try two AES keys, then Shamir Lagrange interpolation
+- protein-cookies-2 | web | custom AES-based hash with Merkle–Damgård chaining; hash length extension forges `isLoggedIn=True`
+- secure-signing | crypto | XOR+SHA256 oracle with `zip` truncation; byte-at-a-time recovery of the hidden value
+- clutch | crypto | QKD sifting strings leak Bob's measurement basis up to global complement; derive shared key and encrypt the command
+- quick-maffs | crypto | low-exponent related-message attack with known sum; brute-force `e` and Groebner basis
+- binary-basis | crypto | multiprime RSA primes embedded in `treat` every 316 bits; extract 128-bit chunks and decrypt
+- brevi-moduli | crypto | 220-bit RSA modulus factored with ECM; respond with the two primes
+- alphascii-clashing | crypto | register one alphanumeric MD5 collision string and log in with the other to trigger the flag path
+- sugar-free-candies | crypto | three flag chunks recovered by solving a system of cubic/quadratic equations
+- hash-the-filesystem | web/pwn | XOR known AES-CTR token to become `admin`, then reverse Python tuple `hash()` to fetch files
+- find-marhers-secret | crypto | RC4 with `iv||key` vulnerable to Fluhrer–Mantin–Shamir attack; recover 27-byte key
+- lost-modulus-again | crypto | recover hidden RSA modulus via GCD of known-message ciphertext equations, then Franklin–Reiter/Coppersmith
+- digital-safety-annex | crypto/pwn | DSA nonces restricted to a short interval; brute-force `k`, recover private key, download signed secret
+- traces | crypto/web | AES-CTR counter reset on every message; crib-drag known `!nick`/`!leave` plaintexts to recover private-channel passphrase
+- twin-oracles | crypto | predict RC4-like LCG oracle selector, then combine RSA MSB and LSB oracles for binary search
+- verilicious | crypto | 78 valid PKCS#1 v1.5 multipliers form a Hidden Number Problem; LLL recovers the padded plaintext
+- copperbox | crypto | LCG seeded by flag plus random suffix; truncated inverted powers give a bivariate Coppersmith problem
+- mind-in-the-clouds | crypto | ECDSA nonces leak their middle bits; lattice recovers private key and signs target filename
+- secure-source | web/crypto | MT19937 note IDs reveal ECDSA nonce generator; forge admin JWT (or self-sign with attacker public key)
+- read-before-you-sign | web/crypto | Java ES256 psychic signature CVE-2022-21449: `r=s=n` bypasses verification
+- hybrid-unifier | web/crypto | follow documented DH + SHA256 + AES-CBC protocol to obtain encrypted flag action
+- signing-factory | crypto/web | recover RSA public key from modular hash equations, then multiply factor signatures to forge admin token
+- converging-visions | crypto | ECC parameter oracle + anomalous curve Smart attack + custom PRNG square root predicts required point
+- biased-heritage | crypto | Schnorr nonces derived from SHA-256 are short and duplicated; HNP lattice recovers private key
+- elliptic-labyrinth | crypto | high bits of ECC parameters plus a known point; bivariate Coppersmith recovers AES key
+- colliding-heritage | crypto | MD5 collision forces Schnorr nonce reuse; solve `x = (s2-s1)/(e1-e2) mod q`
+- inside-the-matrix | crypto | 5x5 matrix encryption under small random primes; invert key matrix and CRT ASCII residues
+- multipage-recyclings | crypto | custom AES-ECB/XOR chain leaks two encryption blocks; XOR them with ciphertext blocks to recover repeated flag
+- twoforone | crypto | RSA common modulus with two coprime exponents; Bezout coefficients recover the shared plaintext
+- lunacrypt | reverse/crypto | deobfuscate lambda-based character cipher, extract per-character flags and invert transformations
+- 400curves | crypto | ECDH accepts points outside the curve; invalid-curve attack with smooth orders, Pohlig–Hellman and CRT
+- rsactftool | crypto | RSA modulus is `p^3`; compute `phi=p^3-p^2`, recover AES key, decrypt flag file
+- nuclear-sale | forensics/crypto | three XOR encryptions with related keys; XOR all ciphertexts to cancel keys
+- optimus-prime | crypto | RSA : GCD entre deux moduli obtenus du même service, puis d = e^-1 mod phi
+- abracryptabra | crypto | LCG tronqué (HNP + LLL) → clé AES-CBC, puis sac à dos Merkle-Hellman par LLL
+- ebola-virus | crypto | encodage ADN (4 lettres/octet) + table de substitution 256 blocs, cassée par fréquences
+- elelgamal | crypto | ElGamal avec nonce k réutilisé : secret partagé déduit du premier message connu
+- infinite-knapsack | crypto | 625 sacs à dos Merkle-Hellman résolus par LLL, restauration de l'état PRNG puis inversion de la permutation
+- aeswcm | crypto | MAC maison = XOR des blocs AES-ECB : commutativité du XOR, collision par message d'un bloc
+- bank-er-smith | crypto | Coppersmith sur les bits hauts de p (LLL/SageMath) → factorisation RSA
+- ahs512 | crypto | collision de hachage maison : transposition/rotation + mappage ASCII non injectif
+- spooky-rsa | crypto | GCD(c1 - c2, N) révèle le facteur commun car le même premier sert de base aux deux chiffrements
+- fast-carmichael | crypto | pseudo-premier de Carmichael passant Miller-Rabin
+- bbgun06 | crypto | signature PKCS#1 v1.5 contrefaite : regex `\\xff+?` trop permissive, queue non vérifiée, exposant 3
+- Illumination | forensics | dépôt `.git` caché dans l'archive : `git log -p` révèle un secret supprimé
+- urgent | forensics | EML → pièce jointe HTML, JS encodé en URL → VBScript downloader
+- alien-cradle | forensics | script PowerShell obfusqué, mise en forme puis décodage du payload
+- extraterrestrial-persistence | forensics | script shell : curl + chaîne base64 → unité systemd de persistance
+- wrong-spooky-season | forensics | PCAP HTTP → reverse shell TCP → commande base64
+- halloween-invitation | forensics | docm : olevba, VBA à chaînes hexadécimales, sortie imprimée par le script
+- poof | forensics | PCAP + capture mémoire → PyInstaller + uncompyle6, fonction de chiffrement AES du ransomware
+- downgrade | forensics | EVTX Security : événement 4624, filtre AuthPackage=NTLM, horodatage de la connexion anormale
+- fake-news | forensics | WordPress : JS massif → ISO, fichiers récemment modifiés → reverse shell PHP en base64
+- lure | forensics | doc : olevba → VBA → PowerShell base64, URL reconstruite par format string `-f`
+- chase | forensics | PCAP : webshell cmd.aspx, certutil, netcat reverse shell, décodage du fichier exfiltré
+- export | forensics | Volatility : image_info, pslist, cmdscan ; URL puis nom de fichier base64
+- insider | forensics | profil Firefox (logins.json + key4.sqlite) déchiffré avec firepwd
+- free-services | forensics | macros Excel : XOR des cellules, registre `utilman.exe` → Debugger=cmd.exe
+- packet-cyclone | forensics | EVTX Sysmon + chainsaw/Sigma : détection de l'exfiltration rclone
+- automation | forensics | PCAP HTTP → script PowerShell AES, exfiltration DNS chiffrée dans les sous-domaines
+- keep-tryin' | forensics | PCAP DNS : sous-domaines base64 urlsafe + RC4 → archive ZIP
+- marketdump | forensics | PCAP Telnet en clair, Follow TCP Stream, exfil via serveur HTTP Python, base58
+- relic-maps | forensics | HTA → commentaire batch base64 → AES → assembly .NET décompilé
+- no-place-to-hide | forensics | cache bitmap RDP (bmc-tools) → BMP→JPEG → collage de tuiles
+- logger | forensics | PCAP USB HID : trames de longueur 35, table des keycodes HID
+- peel-back-the-layers | forensics | `docker save`, couches non vides, bibliothèque supprimée récupérée via LD_PRELOAD
+- deadly-arthropod | forensics | USB HID : parser ~200 frappes avec touches fléchées
+- artifact-of-dangerous-sighting | forensics | VHDX, historique PowerShell, flux NTFS alternatif (ADS) en UTF-16
+- valhalloween | forensics | EVTX PowerShell/Sysmon via chainsaw : MD5, famille, tâche planifiée, PPID
+- interstellar-c2 | forensics | PCAP : PowerShell → PE .NET, AES multicouche, exfil par PNG, Mimikatz
+- scripts-and-formulas | forensics | .lnk + VBS + EVTX : cscript.exe renommé, fonction de déobfuscation, ID de spreadsheet
+- red-miners | forensics | script bash minier : fragments `<flag>` disassemblés depuis des chaînes base64
+- baby-re | reverse | ltrace : strcmp révèle la chaîne attendue (`<password>`)
+- wide | reverse | Ghidra : chaîne séparée par des octets nuls dans les données, option secrète déchiffrée
+- find-the-secret-flag | reverse | IDA : fichier externe requis, patch du RET et du format `%x`→`%c`, XOR final
+- impossible-password | reverse | strings + ltrace : srand/rand, contournement de strcmp sous GDB
+- shattered-tablet | reverse | Ghidra : tableau de caractères à trier
+- lootstash | reverse | `file` (magic ELF) + `strings` filtré sur le préfixe du flag
+- rebuilding | reverse | XOR de globales modifiées dans un constructeur, extraction dynamique sous GDB
+- teleport | reverse | 43 sauts setjmp/longjmp, export C Ghidri, tri des comparaisons par index
+- snakecode | reverse | pyc Python 2.7 → uncompyle6, triche du jeu Snake pour afficher les caractères
+- you-cant-c-me | reverse | ltrace : strcmp avec la chaîne attendue (`<password>`)
+- baby-crypt | reverse | XOR 3 octets, clé retrouvée par le préfixe connu du format de flag
+- hunting-license | reverse | comparaisons strcmp → GDB/ltrace ; chaîne inversée et XOR
+- ouija | reverse | chiffrement par substitution (décalage -18 avec repli), réimplémenté en Python
+- secured-transfer | reverse | Ghidra : octets de clé AES désordonnés et boutisme, déchiffrement du flux TCP
+- ransom | reverse | PE Ghidra : addition cyclique d'une clé, soustraction mod 256, magic ZIP en sortie
+- anti-flag | reverse | anti-debug ptrace + bloc inatteignable, patch du saut inconditionnel
+- potion-master | reverse | Haskell : contraintes sur blocs (différence, XOR, somme, premier élément) résolues avec z3
+- curse-breaker | reverse | dump des règles seccomp, entiers signés, sommes de paires, réinitialisation périodique
+- spellbrewery | reverse | DLL C# .NET (dotPeek), recette = opérations sur listes reproduites en Python
+- bypass | reverse | ILSpy + Reflexil : patch `ldc.i4.0`→vrai, `ceq`→`neq`, suppression du RET
+- spooky-license | reverse | angr : exécution symbolique de l'argument avec find/avoid
+- up-a-stream | reverse | JAR décompilé (CFR), inversion des map/reduce (carré, décalage de bits)
+- risefromthedead | reverse | core dump + GDB : mapping des indexes sur le tas, démélange de la chaîne
+- hissss | reverse | PyInstaller + pycdc (Python 3.8), contraintes arithmétiques sur 12 caractères
+- headache | reverse | double anti-debug ptrace, faux flags, correction du retour ptrace sous GDB
+- the-vault | reverse | C++ : appels via table de méthodes virtuelles, breakpoint sur comparaison + automatisation
+- ircware | reverse | strace : connexion IRC locale, listener netcat, algo d'octets bruteforcé en C
+- eat-the-cake | reverse | UPX -d, vérifications octet par octet réordonnées (little-endian)
+- alien-saboteaur | reverse | VM maison (instructions 6 octets, registres, auto-déchiffrement XOR, swap)
+- chromeminer | reverse | dropper .NET → ZIP extension Chrome, JS à tableau de chaînes, URL AES-CBC
+- sekure-decrypt | reverse | core dump : clé dans l'environnement, ciphertext de 16 octets sur le tas
+- retoretro | reverse | OpenSSL 1.1 via LD_LIBRARY_PATH, contraintes sur MD5 patchées en mémoire, XOR du cheatcode
+- encryption-bot | reverse | bits écrits dans un fichier, alphabet 6 bits maison, regroupement par octets
+- tear-or-dear | reverse | décompilation C#/.NET (dnSpy/ILSpy) + breakpoint dynamique sur le test de credentials
+- flagcasino | reverse | inversion de `srand(c)`/`rand()` par brute-force des seeds sur la table de checks
+- golfer---part-1 | reverse | ELF minimal corrompu lu en hexdump, programme affichant le flag via syscall `write`
+- spookypass | reverse | mot de passe hardcodé retrouvé via IDA/`strings`/`ltrace`/GDB
+- graverobber | reverse | tableau global de bytes séparés par des nuls reconstruit via `stat()` puis `dd`
+- cryptoftheundead | reverse | ChaCha20 à clé et nonce hardcodés : déchiffrement direct du fichier `.undead`
+- hubbub | reverse | firmware Arduino AVR Atmega328 analysé dans Ghidra, séquence Morse décodée
+- bincrypt-breaker | reverse | fichier caché XORé exécuté par le checker, puis inversion des transpositions et du XOR
+- rerop | reverse | chaîne ROP statique utilisée comme validateur, gadgets parsés pour reconstruire l'entrée attendue
+- pwn | pwn | page d'index de la piste « Linux Exploitation Expert » (catalogue de techniques)
+- questionnaire | pwn | QCM sur les protections ELF (canary, NX, PIE, RELRO, stripped/static)
+- space | pwn | buffer overflow 32 bits sans protections, offset EIP via pattern + shellcode `/bin/sh`
+- vault-breaker | pwn | longueur de clé 31 + terminateur nul copié dans le buffer, XOR rendu inefficace
+- reg | pwn | overflow de pile, offset trouvé au debugger, exploit automatisé avec pwntools
+- void | pwn | `read()` de 200 octets dans un buffer de 64, ret2dlresolve vers `system("/bin/sh")`
+- great-old-talisman | pwn | écriture OOB de 2 octets dans la GOT via un index géré en signé, saut vers la fonction win
+- auth-or-out | pwn | heap custom `tinyalloc`, integer overflow → heap overflow, leak PIE/libc puis détournement
+- ancient-interface | pwn | interpréteur de commandes custom, `read <amount>` non validé → overflow de pile et ROP
+- dream-diary-chapter-3 | pwn | glibc 2.31, House of Einherjar, leaks heap/libc, ROP sous seccomp
+- htb-intro-to-android-exploitation-track | pwn | index de ressources d'exploitation Android
+- cat | forensics | archive `.rar` renommée puis backup Android `.ab` ouvert avec `abe.jar`
+- cryptohorrific | crypto | MD5, padding oracle et réutilisation de clé identifiés dans une appli web
+- photon-lockdown | forensics | rootfs SquashFS extrait avec 7-Zip puis recherche récursive dans les configs
+- hm74 | forensics | code Verilog Hamming(7,4) décodé par table de vérité des 16 codewords valides
+- gawk | misc | imprimante HP LaserJet pilotée en PJL avec PRET
+- unique | forensics | capture logique, calcul du bitrate puis décodage des trames CAN/VIN
+- walkie-hackie | misc | signaux 2FSK convertis en bits/hex, brute-force de 2 octets avec ffuf
+- secure-digital | forensics | traces SPI d'une microSD décodées avec l'analyseur Saleae
+- mini-line | forensics | firmware Intel Hex converti avec `intel_hex.rb` puis `strings`
+- vhdlock | forensics | Verilog XOR + décodeur 4→16, XOR des deux sorties pour retrouver les caractères
+- debugging-interface | forensics | archive `.sal` ouverte dans Saleae Logic 2, UART asynchrone 115200 bauds
+- debug | forensics | capture `.sal`, analyser Async Serial, flag dans le log de démarrage
+- the-needle | forensics | firmware Linux passé à binwalk, credentials extraits puis connexion au service
+- easy-phish | OSINT | enregistrements DNS TXT SPF et DMARC
+- infiltration | OSINT | recherche moteur + dorks Instagram, flag lu dans une photo
+- missing-in-action | OSINT | LinkedIn → Twitter, dorks sur le profil, flag dans un post
+- money-flowz | OSINT | Reddit → wallet Ethereum sur Ropsten, input data de transaction en UTF-8
+- monstrosity | OSINT | API Twitter, ~3000 tweets, coordonnées tracées révélant un hash MD5
+- easy-osint | OSINT | combinaison DNS SPF/DMARC, Reddit/Ethereum et recherche d'activité en ligne
+- medium-osint | OSINT | LinkedIn/Twitter/Instagram, faux pistes, texte sous un code-barres
+- emdee-five-for-life | web | challenge MD5 chronométré, script conservant le cookie de session
+- the-secret-of-a-queen | crypto | cipher de substitution symbolique de Mary Stuart
+- compressor | misc | menu restreint contourné via GTFOBin `zip -TT` pour obtenir un shell
+- 0ld-is-g0ld | forensics | hash PDF extrait avec pdf2john, cracké, puis Morse dans une image
+- fs0ciety | forensics | ZIP protégé cracké, chaîne Base64 → binaire → hexadécimal → ASCII
+- da-vinci | forensics | steghide sur JPEG, hash MD5 cracké, ZIP dissimulé trouvé avec binwalk
+- hackerman | forensics | chaîne MD5 dans les `strings` d'un JPEG, crackée puis Base64
+- bitsnbytes | forensics | différence pixel entre deux PNG visuellement identiques, LSB via zsteg
+- art | misc | langage ésotérique Piet : le texte est encodé dans les couleurs de l'image
+- milkshake | forensics | spectrogramme Audacity, flag écrit au-dessus de 20 kHz
+- m0rsarchive | forensics | archives ZIP chaînées, mots de passe Morse lus sur des PNG, automatisation Python
+- pusheen-loves-graphs | reverse | vue graphe IDA avec seuil de nœuds augmenté, flag dans le graphe d'appels
+- misdirection | forensics | dossiers cachés, fichiers numérotés réordonnés puis chaîne décodée
+- chainsmoker | web | SSTI Jinja dans les données d'une transaction blockchain, RCE via `cycler`
+- hidden-path | web | identifiant Unicode invisible dans un destructuring Node.js, injection de commande en root
+- eternal-loop | misc | ZIP imbriqués dont le mot de passe est le nom du fichier interne, automation Go + john
+- exploitedstream | reverse | JavaScript obfusqué (rotation de tableau), chiffrement AES-256-CTR à inverser
+- tree-of-danger | misc | sandbox Python AST, faille de validation des clés de dict, `getattr` caché en valeur
+- path-of-survival | misc | BFS sur graphe pondéré fourni par une API JSON, 100 parties
+- pickle-panic | misc | pickle avec opcode blacklist, gadget `__dict__.setdefault` + `GLOBAL` pour RCE
+- query | reverse | JavaScript obfusqué en trois étages, déobfuscation puis exécution du script final
+- type-exception | misc | `eval` filtré par regex, oracle `in`/`is` pour extraire le flag octet par octet
+- canvas | web | fichiers HTML/JS servis localement, variable secrète lue dans la console JavaScript
+- fentastic-moves | misc | plateau d'échecs converti en FEN, meilleurs coups calculés avec Stockfish
+- locked-away | misc | `eval` sans guillemets, `globals().get(bytes(...).decode())()` pour appeler la fonction secrète
+- branching-tactics | misc | BFS sur un arbre de nœuds, position après `e` mouvements, 100 rounds
+- nightmare | pwn | format string `%p`/`%n`, leak de libc puis `fmtstr_payload` vers une GOT
+- secretrezipe | web | oracle de taille de compression ZIP (type CRIME), alternative `bkcrack` avec plaintext connu
+- computational-recruiting | misc | parsing de table, formules pondérées et arrondi Python « banker's rounding »
+- man-in-the-middle | forensics | capture BTSnoop Bluetooth, paquets HID/L2CAP filtrés avec tshark, frappe clavier décodée
+- replacement | misc | programme de remplacement de caractères en C/C++/Python/Rust
+- deterministic | misc | chaîne d'états déterministe reconstruite par déduplication + XOR mono-octet par force brute
+- triangles | misc | trilatération : candidats de caractères par distances euclidiennes et coordonnées complexes
+- bashic-calculator | misc | évasion de `$(( ))` par `)#(` et expansion d'accolades malgré filtre de caractères
+- quantum-artifact | crypto | lecture des portes CX d'un circuit OpenQASM pour reconstruire les bits en ordre inversé
+- stego-challenges-index | forensics | index de write-ups stego (Digital Cube, Forest, Retro, Unprintable, Not Art…)
+- hackerman-stego | forensics | steghide : passphrase trouvée par stegcracker/rockyou puis charge utile base64
+- hackthebox-stego-repo | forensics | dépôt indexant 20 challenges stego et leurs write-ups
+- russian-roulette | crypto | revue Solidity + invocation web3.py via ABI, `pullTrigger` répété jusqu'au `selfdestruct`
+- lucky-faucet | crypto | solidity 0.7.6 : borne basse négative convertie en uint → envoi massif d'ether
+- funds-secured | crypto | multisig qui exécute `closeCampaign` même avec des signatures invalides
+- htb-blockchain-repo | crypto | index Hardhat de write-ups blockchain (Survival of the Fittest, Distract and Destroy…)
+- confidentiality | crypto | malleabilité ECDSA : `s → n-s` et bascule `v` pour contourner le anti-rejeu
+- art-of-deception | crypto | contrat attaquant implémentant `name()` pour tromper le contrôle d'autorisation
+- htb-university-2024-blockchain | crypto | journaux d'événements publics + confusion des états d'approbation NFT
+- sigma-technology | misc | apprentissage adversarial : recherche itérative de pixels pour forcer la classe voulue
+- htb-challenges-index | misc | index catégoriel des challenges 7Rocky (AI/ML, blockchain, crypto, forensics…)
+- hackplayers-writeups | misc | dépôt de write-ups machines/challenges, archives protégées par mot de passe
+- hackthebox-challenges | misc | dépôt indexé crypto / mobile / OSINT / reversing / stego
+- htb-writeups-walkthroughs | misc | index structuré labs Academy, challenges et machines
+- 0xrick-categories | misc | index thématique du blog (hack-the-box, binary exploitation, win-internals)
+- zweilosec-writeups | misc | index des machines retirées, Windows/Linux, avec lien « md » pour les agents
+- sp-entrypoint | pwn | format string sur `printf(input)` pour écraser une variable d'authentification
+- sp-going-deeper | pwn | débordement de pile sans PIE/canary → retour vers `system("cat flag*")`
+- a-nightmare-on-math-street | misc | quiz de 500 opérations avec précédence inversée, évaluation récursive des parenthèses
+- baby-quick-maffs | crypto | récupération algébrique des parts chiffrées modulo N par inverse modulaire
+- helix | privesc | CVE-2023-34468 Apache NiFi → clé SSH de sauvegarde → console sudo pilotaire par OPC UA non authentifié
+- pingpong-hackindex | osint | tri AD (DNS/LDAP/SMB), synchro d'horloge avec le DC pour Kerberos ; write-up verrouillé
+- pingpong-axura | misc | page de write-up verrouillée par abonnement, sans technique exploitable
+- pingpong-ibrahim | privesc | AD CS, gMSA, évasion JEA, RBCD/S4U, `xp_cmdshell` et GodPotato sur environnement multi-domaines
+- pingpong-toshith | misc | récit restreint : vue d'ensemble assume-breach multi-domaines, sans détails d'exploit
+- pingpong-vapt | osint | présentation générale des menaces AD, relations de confiance et mouvement latéral
+- logging | privesc | fuites de logs → Shadow Credentials → DLL dans ZIP de mise à jour → WSUS fictif via DNS
+- logging-axura | misc | page de write-up verrouillée par abonnement
+- devarea-tomatobuster | web | XOP Include SSRF (CVE-2022-46364) + RCE middleware HoverFly (CVE-2024-45388)
+- devarea-ibrahim | privesc | lecture SOAP/XOP → JWT HoverFly → RCE middleware → détournement de `/usr/bin/bash`
+- principal | privesc | CVE-2026-29000 pac4j-jwt (JWE non signé avec clé publique) → pulvérisation SSH → certificat CA root
+- soulmate | privesc | contournement d'authentification CrushFTP → webshell PHP → identifiants Erlang → console root
+- slonik | privesc | évasion NFS `no_subtree_check`, lecture de `/etc/shadow`, tunnel vers socket PostgreSQL, cron de sauvegarde
+- bamboo | privesc | scan via proxy Squid (Spose) → contournement PaperCut → script d'impression exécuté par root
+- jobtwo | privesc | document VBA par SMTP → déchiffrement hMailServer → crack de hashes → Veeam CVE-2023-27532 en SYSTEM
+- imagery | privesc | XSS stocké → lecture du code par traversal → injection de commande → sauvegarde chiffrée → utilitaire sudo
+- hacknet | privesc | injection de template Django → données utilisateurs → empoisonnement pickle du cache → GPG puis root
+- store | privesc | fichiers chiffrés en XOR 9 octets → SFTP → tunnel node-inspect → Chrome root via port debug
+- signed | privesc | `xp_dirtree` force NTLM → silver ticket avec RID privilégié → `OPENROWSET BULK`, relais DNS ou GodPotato
+- voleur | privesc | tableur de credentials → compte supprimé → DPAPI → clé SSH vers WSL → hives du registre
+- tombwatcher | privesc | BloodHound (Kerberoasting, gMSA, ForceChangePassword, shadow credential) → corbeille AD → ESC15
+- snapped | privesc | CVE-2026-27944 Nginx UI (clé de backup) → crack bcrypt SQLite → CVE-2026-3888 snapd (race + linker)
+- browsed | privesc | extension Chrome malveillante → SSRF interne → injection arithmétique Bash → empoisonnement `__pycache__`
+- previous | privesc | CVE-2025-29927 Next.js middleware → traversal API → config NextAuth → règle sudo Terraform
+- cicada | privesc | note RH avec mot de passe par défaut → RID cycling + pulvérisation → description LDAP → Backup Operators
+- sightless | privesc | SSTI SQLPad en conteneur root → crack du shadow → SSH hôte → XSS Froxlor → Keepass via FTP
+- alert | privesc | XSS Markdown vers admin → traversal sur site interne → crack du hash → cron root avec import writable
+- instant | privesc | reverse d'APK → JWT admin codé en dur → lecture de fichiers via API → session SolarPuTTY déchiffrée
+- sea | privesc | empreinte WonderCMS via thème → hash du CMS cracké → injection de commande sur site interne en root
+- permx | privesc | CVE-2023-4220 Chamilo (upload non authentifié) → identifiants de config → script sudo ACL + lien symbolique
+- permx-medium | privesc | PoC Chamilo + revshell → LinPEAS → élévation via `/opt/acl.sh` et `/etc/sudoers`
+- greenhorn | privesc | source PluckCMS sur Gitea → hash admin cracké → module webshell → mot de passe pixelisé (Depixalate)
+- iclean | privesc | injection HTML avec balises-sondes distinctes → SSTI admin → crack DB → `qpdf --add-attachment` en sudo
+- headless | privesc | XSS dans les en-têtes analysés par l'admin → cookie admin → injection de commande → script à chemin relatif
+- mailing | privesc | traversal sur `download.php?file=` → config hMailServer → crack du hash → WinRM
+- perfection | web | contournement de filtre par newline → SSTI ERB Ruby → base de hashes + règles hashcat
+- perfection-medium | web | fuzzing Burp (content-type, newline), listes SSTI, reconnaissance `robots.txt`
+- crafty | pwn | Minecraft 1.16.5 : Log4Shell via chat → reverse du plugin serveur pour le mot de passe admin
+- boardlight | privesc | identifiants par défaut Dolibarr → CVE-2023-30253 → identifiants de config → CVE Enlightenment WM
+- editorial | privesc | SSRF sur l'upload d'images → API locale → dépôt Git → CVE-2022-24439 GitPython (sh setuid)
+- 0390-clicker | web | Mass assignment `role` (bypass filtre par newline + SQLi) puis écriture de fichier → webshell
+- 0391-drive | web | IDOR sur IDs de fichiers → fuite creds ; backups 7z ; hash Django cracké ; boF client CLI en root
+- 0392-jupiter-0xdf | web | Grafana `rawSql` → Postgres `COPY ... FROM PROGRAM` ; cron Shadow Simulator ; Jupyter ; sattrack config
+- 0393-jupiter-eric | web | Injection SQL Grafana → table `cmd_exec` → RCE ; tunnel chisel ; YAML cron ; token Jupyter dans logs
+- 0394-jupiter-threatninja | web | RCE datasource Grafana ; injection YAML → bash setuid ; token Jupyter ; config sattrack modifiable
+- 0395-sandworm-0xdf | web | SSTI Jinja2 via nom de clé GPG → shell ; creds httpie ; cron Rust ; Firejail CVE-2022-31214
+- 0396-sandworm-eric | web | SSTI GPG (`__globals__`/`__import__`) → RCE ; shell base64 ; creds MySQL dans source
+- 0397-sandworm-threatninja | web | SSTI GPG (verification demo) ; cron `lib.rs` hors jail ; firejail setuid → root
+- 0398-redpanda | web | SSTI Thymeleaf Spring Boot ; log empoisonné + JPG EXIF traversal → XXE → clé SSH root
+- 0399-photobomb | web | Creds dans JS → panneau ; injection commande sur `filetype` ; sudo `find` PATH + builtin `[` désactivé
+- 0400-bagel | reverse | Traversée fichier Flask → source + DLL .NET ; désérialisation JSON → clé SSH ; sudo dotnet
+- 0401-nunchucks | web | SSTI Nunchucks (Express) → RCE ; perl setuid bloqué par AppArmor, contourné via shebang
+- 0402-backdoor | pwn | Traversée plugin WordPress Ebook Download → `/proc/*/cmdline` → gdbserver caché ; screen multiutilisateur root
+- 0403-shibboleth | web | Fuite hash IPMI RAKP (UDP 623) → hashcat → Zabbix `system.run` ; MySQL CVE-2021-27928
+- 0404-timing | web | LFI + timing attack usernames + mass assignment → admin ; écrasement `authorized_keys` de root
+- 0405-paper | web | WP CVE-2019-17671 (drafts) → rocket.chat ; bot file-read traversal → `.env` ; CVE-2021-3560 PolKit
+- 0406-pandora | web | SNMP → creds dans args de process ; SQLi CVE-2021-32099 ; RCE CVE-2020-13851 ; SUID path hijack
+- 0407-pandora-hackingarticles | web | SNMP public → creds ; forward local 80 ; SQLi ; upload webshell admin ; SUID path hijack
+- 0408-forge | web | SSRF + bypass blacklist par redirect → admin/FTP ; crash PDB d'un script sudo → root
+- 0409-horizontall | web | Strapi reset CVE-2019-18818 + RCE CVE-2019-19609 ; Laravel debug `APP_KEY` → unserialize root
+- 0410-seal | web | Dépôts Git → configs Tomcat/NGINX ; bypass Nginx→Tomcat manager ; cron Ansible ; sudo playbook
+- 0411-previse | web | EAR (execute-after-redirect) ; injection `exec()` dans logs.php ; crack hash DB ; sudo PATH hijack
+- 0412-cap | privesc | IDOR `/data/<id>` → PCAP avec creds FTP ; `cap_setuid` sur python3 → root
+- 0413-cap-hackingarticles | privesc | IDOR + PCAP creds en clair + réutilisation SSH ; `cap_setuid` python3
+- 0414-cap-medium | privesc | IDOR captures → creds FTP dans PCAP ; réutilisation ; capability `setuid`
+- 0415-dynstr | web | Injection commande API DNS ; clé privée dans replay/strace ; injection wildcard dans `cp` sudo
+- 0416-pit | web | SNMP → SeedDMS ; CVE-2019-12744 upload webshell ; Cockpit ; scripts SNMP écrivables (SELinux)
+- 0417-love | web | SSRF → page localhost + creds ; upload Voting System RCE ; AlwaysInstallElevated → SYSTEM
+- 0418-love-hackingarticles | web | `dirb` /admin + SSRF ; upload PHP non filtré /image ; winpeas + MSI SYSTEM
+- 0419-love-medium | web | CN du certificat → vhost staging ; SSRF ; upload PHP ; AlwaysInstallElevated msfvenom
+- 0420-armageddon | web | Drupalgeddon2 → webshell ; hash admin cracké + réutilisation SSH ; sudo snap install
+- 0421-scriptkiddie | web | CVE-2020-7384 (template APK msfvenom) ; cron injecté via log `hackers` ; sudo msfconsole
+- 0422-delivery | OSINT | Ticket → email → Mattermost ; creds dans discussions internes ; hashcat rules → mot de passe root
+- 0423-time | web | CVE-2019-12384 (Jackson) → RCE ; script systemd timer world-writable → root
+- 0424-academy | web | Mass assignment `roleid=1` ; debug Laravel → `APP_KEY` → CVE-2018-15133 ; sudo composer
+- 0425-worker | web | SVN → creds PowerShell ; Azure DevOps webshell + branche + build ; pipeline YAML → SYSTEM
+- 0426-buff | pwn | Upload sans auth + filtre contourné (magic PNG) ; boF CloudMe localhost via tunnel chisel → admin
+- 0427-tabby | web | LFI `news.php?file` → tomcat-users.xml ; WAR host-manager ; crack backup zip + réutilisation ; lxd → root
+- 0428-tabby-hackingarticles | web | LFI → creds Tomcat ; WAR deploy ; fcrackzip + réutilisation ash ; lxd → root
+- 0429-tabby-gitbook | web | LFI → tomcat-users.xml ; RFI écarté ; WAR deploy manuel ; backup zip ; lxd → root
+- 0430-tabby-snowscan | web | LFI → tomcat-users.xml ; WAR via host-manager ; image Alpine privilégiée lxd → root
+- 0431-blunder | web | Bludit : bypass rate-limit via `X-Forwarded-For` + upload PHP/.htaccess ; CVE-2019-14287 sudo
+- 0432-blunder-snowscan | web | Même chaîne Bludit ; shell via module Metasploit ; `sudo -u#-1` → root
+- 0433-blunder-medium | web | Version par comparaison de hashes Git ; bruteforce XFF ; upload ; hash JSON+sel ; sudo CVE
+- 0434-cache | web | Creds hardcodés dans JS ; OpenEMR auth bypass + SQLi + RCE ; creds memcached ; groupe docker → root
+- 0435-magic | web | SQLi login `' or 1=1-- -` ; upload double extension `.php.png` ; SUID `popen` sans chemin → PATH hijack
+- 0436-admirer | web | FTP → source obsolète → Adminer ; Adminer vers MySQL attaquant → lecture source ; sudo SETENV PYTHONPATH
+- 0437-openadmin | web | OpenNetAdmin RCE ; creds config réutilisés SSH ; login interne hardcodé → clé SSH ; sudo nano
+- 0438-openadmin-hackingarticles | web | ONA RCE ; ssh2john + john ; nano GTFObins `reset; sh` → root
+- 0439-openadmin-snowscan | web | ONA RCE ; hash SHA512 hardcodé cracké ; clé SSH crackée ; sudo nano
+- 0440-openadmin-medium | web | ONA 18.1.1 RCE ; réutilisation de creds ; nano root shell
+- 0441-openadmin-chr0x6eos | web | ONA RCE (payload hébergé) ; config DB → SSH ; hash hardcodé ; clé SSH ; sudo nano
+- 0442-openadmin-ivan | web | ONA RCE adapté (headers Burp) ; curl sans redirect ; réutilisation ; sudo nano
+- 0443-traverxec | privesc | Nostromo 1.9.6 traversal RCE ; backup clé SSH crackée ; sudo journalctl → less `!/bin/sh`
+- 0444-traverxec-hackingarticles | privesc | Nostromo RCE ; `.htpasswd` ; clé SSH crackée ; journalctl pager → root
+- 0445-traverxec-snowscan | privesc | RCE Nostromo ; clé SSH chiffrée crackée ; pager less forcé par `stty rows`
+- 0446-postman | web | Redis non authentifié → `authorized_keys` ; clé Matt crackée ; Webmin CVE-2019-12840 → root
+- 0447-postman-hackingarticles | web | Redis SET + SAVE → SSH ; `id_rsa.bak` cracké ; module `webmin_packageup_rce`
+- 0448-postman-snowscan | web | Redis `CONFIG SET dir/dbfilename` → SSH ; clé crackée ; Webmin RCE
+- 0450-postman-ivan | web | Redis non auth ; ssh2john/john ; Webmin RCE (choix d'exploit selon date)
+- 0451-mango | web | NoSQL `$ne` login bypass ; `$regex` extraction aveugle ; réutilisation SSH/su ; SUID `jjs`
+- 0452-json | pwn | Désérialisation .NET (ysoserial `WindowsIdentity`/Json.Net) → RCE ; FileZilla admin tunnelé → root
+- 0453-ellingson | pwn | Console debug Werkzeug exposée → RCE Python ; `shadow.bak` ; SUID BoF → ROP → root
+- 0454-haystack | web | Creds dans index Elasticsearch ; Kibana CVE-2018-17246 ; plugin `exec` Logstash → root
+- 0455-jarvis | web | SQLi + contournement IronWAF ; LFI via `%3f` ; injection `exec_ping` ; SUID systemctl → service root
+- 0456-networked | web | `backup.tar` → source ; double extension `.php.png` ; cron `check_attack.php` injection ; ifcfg root
+- 0457-networked-hackingarticles | web | exiftool + `shell.php.png` ; cron injection par nom de fichier contenant `;`
+- 0458-networked-gitbook | web | source dans /backup ; extension + magic bytes ; RCE ; injection commande via filename
+- 0459-networked-0xrick | web | `/backup.tar` leak ; PHP dans image ; injection via nom de fichier ; ifcfg root
+- 0460-networked-snowscan | web | Apache double extension ; `check_attack.php` cmd injection ; script ifcfg root
+- 0461-swagshop | web | Magento : `shoplift` admin (POI avec `install_date`) + POI RCE ; sudo vi → root
+- 0462-swagshop-hackingarticles | web | shoplift ; upload GIF98 + double extension + symlinks ; sudo vi shell escape
+- 0463-swagshop-gitbook | web | MageScan ; `local.xml` leak ; SQLi création admin ; POI RCE ; sudo vi
+- 0464-swagshop-0xrick | web | Magento obsolète ; exploit SQLi admin ; POI RCE ; sudo vi
+- 0465-swagshop-snowscan | web | Magento 1.9 ; `install_date` nécessaire ; POI RCE ; sudo vi
+- 0466-friendzone | web | SMB null session → creds ; LFI `php://filter` → source ; upload SMB + include ; `os.py` cron root
+- 0467-friendzone-hackingarticles | web | SMB guest → creds ; LFI→RCE via /Development ; bibliothèque Python root cron
+- friendzone | web | DNS AXFR, SMB anonyme, LFI et cron Python hijack
+- friendzone | web | Partage SMB writable, shell PHP et module Python root
+- friendzone | web | Sous-domaines AXFR, LFI `pagename`, persistance cron
+- irked | pwn | Backdoor UnrealIRCd 3.2.8.1, steghide et SUID viewuser
+- irked | pwn | RCE IRC public, secret dans backup, exécution `/tmp/listusers`
+- irked | pwn | Shell IRC, stéganographie et élévation SUID
+- irked | pwn | Exploit service IRC, récupération clé SSH et root SUID
+- irked | pwn | Backdoor service, mot de passe caché et binaire SUID
+- secnotes | web | XSRF GET, SQLi second ordre, SMB webroot et shell WSL
+- access | forensics | MDB/PST credentials, telnet et DPAPI runas savecred
+- jerry | pwn | Tomcat manager par défaut, upload WAR et SYSTEM
+- jerry | pwn | Déploiement WAR malveillant, privilèges Tomcat excessifs
+- jerry | pwn | Default Tomcat credentials, reverse shell Windows
+- jerry | pwn | Gestionnaire Tomcat exposé, WAR upload
+- tartarsauce | web | RFI Gwolle Guestbook, sudo tar checkpoint et symlink
+- sunday | privesc | finger, shadow backup, hash cracking et sudo wget overwrite
+- hawk | web | FTP chiffré, Drupal, PHP filter, H2 alias et symlink
+- poison | web | LFI `browse.php`, log poisoning et VNC local
+- chatterbox | pwn | Overflow SEH AChat UDP, exploit-db et migration
+- node | pwn | API hashes non salés, backup, command injection setuid et ret2libc
+- solidstate | pwn | James default creds, rbash escape, path traversal et script writable
+- nineveh | web | phpLiteAdmin webshell, type juggling, LFI, race phpinfo et chkrootkit
+- cronos | web | AXFR, SQLi bypass et command injection diagnostic
+- cronos | web | Sous-domaine admin, injection SQL et cron writable
+- monteverde | misc | RPC enum, Azure AD Sync key decrypt et WinRM
+- resolute | misc | LDAP description, password spray et DnsAdmins DLL
+- resolute | misc | Transcripts PowerShell, credentials et dnscmd plugin DLL
+- resolute | misc | User enumeration, spray et privilège DnsAdmins
+- resolute | misc | Mailbox transcripts, plugin DLL et SYSTEM
+- resolute | misc | Password dans description, WinRM et DLL signed abuse
+- cascade | misc | LDAP base64, TightVNC decrypt et AD Recycle Bin
+- cascade | misc | SMB shares, fixed-key VNC et legacyPassword admin
+- cascade | misc | Audit.db decrypt et récupération compte TempAdmin
+- cascade | misc | CascCrypto.dll, corbeille AD et élévation domaine
+- book | web | SQL truncation, XSS PDF file read et logrotate race
+- traceback | web | Webshell repo public, paramètres par défaut et sudo Lua
+- traceback | web | SSTI/webshell, credential dans logs et Splunk RCE
+- traceback | privesc | Luvit Lua sudo, MOTD writable et root login script
+- unbalanced | web | RSync EncFS, Squid manager, XPath injection et Pi-hole RCE
+- openkeys | pwn | Vim swap leak, auth bypass OpenBSD et clés SSH
+- doctor | web | SSTI Jinja2, log credentials et Splunk RCE root
+- doctor | web | Template injection, authentification Splunk et app upload
+- doctor | web | RCE Flask/Jinja2, reuse password et PySplunkWhisperer
+- laser | pwn | PRET/JetDirect, AES job decrypt, gRPC SSRF et Solr blind RCE
+- jewel | web | GitWeb source, CVE-2020-8164 Rails, 2FA et DB cracks
+- passage | web | CuteNews avatar upload, hash file DB et D-Bus USBCreator
+- compromised | forensics | Backup backdoor, MySQL UDF et PAM patch diff
+- ophiuchi | pwn | SnakeYAML deserialization JAR, WASM sudo et deploy.sh
+- tenet | web | PHP backup unserialize `__destruct`, webshell et race authorized_keys
+- knife | web | PHP 8.1.0-dev User-Agent backdoor, sudo knife Ruby escape
+- knife | web | X-Powered-By vulnérable, RCE header et NOPASSWD knife
+- knife | web | Exploit 49933, reverse shell et `knife exec -E`
+- bountyhunter | web | XXE base64, `php://filter`, creds fichier et eval root
+- trick | web | AXFR, SQLi auth/LOAD_FILE, LFI mail poison et fail2ban
+- noter | web | Flask cookie secret faible, md-to-pdf `---js` RCE et MySQL UDF
+- faculty | web | SQLi auth, mPDF file read, meta-git injection et gdb cap_sys_ptrace
+- shared | web | Cookie SQLi, IPython startup CVE, reverse Go et Redis Lua escape
+- shoppy | web | NoSQL `$ne`/`$regex`, MD5 crack, Mattermost et Docker mount root
+- health | web | SSRF redirect, Gogs SQLi, hash crack et exfil root via cron
+- ambassador | web | Grafana traversal, MySQL creds, Consul config reload et SUID
+- metatwo | web | BookingPress SQLi, WordPress XXE media et Passpie GPG crack
+- precious | web | PDF metadata, pdfkit command injection et YAML Ruby sudo
+- busqueda | pwn | Searchor `eval` injection, Docker inspect et sudo script hijack
+- busqueda | pwn | Python eval RCE, Git config creds et `full-checkup.sh`
+- pilgrimage | web | Exposed `.git`, ImageMagick CVE-2022-44268 file read et binwalk RCE
+- topology | web | LaTeX `\lstinputlisting`, htpasswd crack et gnuplot cron `.plt`
+- keeper | forensics | RT default creds, KeePass CVE-2023-32784 et clé PuTTY root
+- keeper | forensics | Profile password, dump KeePass et conversion clé SSH
+- keeper | forensics | Ticketing creds, KeePass master password et root SSH key
+- cozyhosting | web | Actuator sessions leak, `/executessh` injection et sudo ssh ProxyCommand
+- devvortex | web | Joomla CVE-2023-23752, webshell plugin et apport-cli pager
+- surveillance | web | injection d'objet Craft CMS CVE-2023-41892, écriture MSL/ImageMagick, ZoneMinder localhost et sudo LD_PRELOAD
+- skyfall | web | désaccord de parsing nginx/Flask, fuite MinIO CVE-2023-28432, token Vault historique et lecture de log via FUSE
+- index-0xdf | misc | checklist LDAP/AD, ADCS ESC13, évasion JEA, RBCD/MSSQL, SSRF IMDS, PyYAML SQS et évasion CodeBuild
+- hacking-articles-index | misc | SeManageVolumePrivilege, Impacket tstool/SMBExec/reg et énumération BloodHound-Python
+- oscp-preparation-intro | misc | introduction au parcours OSCP-like et liste de machines TJ_Null
+- snowscan-index | misc | credentials MatterMost, crack MySQL, GitLab CVE/container privilégié, EncFS/Squid/XPath, LXD et sudo Bludit
+- retired-machines-index | misc | index de write-ups HTB retirés sans détail technique réutilisable
+- variatype | web | `.git` exposé avec credentials supprimés, CVE-2025-66034 arbitrary write via designspace, ZIP command injection et sudo script root
+- interpreter-github | web | Mirth Connect CVE-2023-43208 XStream pre-auth RCE, contournement `Runtime.exec`, eval Python dans `notif.py` et bypass de filtre slash
+- interpreter | web | Mirth Connect CVE-2023-43208, credentials `mirth.properties`, crack PBKDF2 et eval root localhost
+- h2-runscript-lfi | web | console H2 RunScript avec `args -script` en chemin absolu et bypass de protection par touche système
+- nifi-docs | misc | documentation Apache NiFi/provenance uniquement, sans chaîne d'exploitation
+- sorcery | web | injection Cypher, XSS WebAuthn via bot, SSRF outil debug vers Kafka, phishing Gitea, couches Docker et FreeIPA
+- pterodactyl | web | traversal locale non authentifié, LFI inclusion PEAR webshell, réutilisation de hash, CVE PAM/udisks et CopyFail/DirtyFrag
+- cobblestone | web | fuzz vhosts, injection SQL du paramètre serveur, credentials DB, restriction rbash et CVE Cobbler XMLRPC
+- domain-for-sale | misc | domaine stationné sans exploitation exploitable
+- patch-stub | misc | page de patch minimale sans contenu technique
+- brainfuck-0xdf | web | WordPress wpscan/auth cookie, credentials SMTP/forum, chiffrement Vigenere/RSA et élévation LXD
+- brainfuck-medium | web | exploit WordPress ticket system 41006, credentials Thunderbird, crack de clé SSH et CVE-2021-4034 pkexec
+- ariekei | web | Shellshock contourné par pivot container, upload ImageTragic, clé SSH interne et élévation docker group
+- nightmare | web | SQL injection second ordre, abus SFTP-only et mauvaise gestion SGID
+- rope-stub | pwn | arbitrary file read visuel, format string write, `/proc/self/maps`, ROP et sudo `readlogs`
+- bankrobber-0xdf | web | XSS vol de cookie admin, SQLi source leak, command injection localhost via XSS, PIN service faible et overflow SYSTEM
+- bankrobber-snowscan | web | XSS commentaire, cookie décodé, command injection via checker et service SYSTEM faible/overflow
+- zetta | web | FTP bounce/FXP pour découvrir IPv6, rsync oracle de taille/écriture SSH clé, SQLi Syslog vers PostgreSQL et historique Git
+- playertwo | pwn | fuite `.proto` Twirp, codes de secours 2FA, signature firmware partielle, MQTT SSH key et heap exploit SUID
+- re | web | dropbox SMB avec `.ods` malveillant, macro certutil, WinRAR CVE-2018-20250 zip slip webshell et abus de service
+- oouch-0xdf | web | CSRF OAuth sans state, liage de compte, token API avec clé SSH, exploit uWSGI et injection DBus root
+- oouch-hg8 | web | OAuth CSRF + SSRF, socket uWSGI permissif, récupération de clé SSH et injection DBus
+- oouch-snowscan | web | XSS bot pour autorisation OAuth admin, manipulation REMOTE_ADDR uWSGI et script iptables injectable
+- travel-snowscan | web | injection curl dans source Git, contournement blacklist SSRF Gopher, empoisonnement memcache et NSS LDAP
+- travel-chr0x | web | dépôt Git exposé, SSRF/déserialization RSS, cache poisoning memcache webshell, `.viminfo` LDAP et docker group
+- dyplesher | web | dépôts Git multiples, credentials memcached, crack de hash, upload plugin Minecraft et pivot RabbitMQ/Cuberite
+- crossfit | web | XSS user-agent vers admin, découverte CORS, CSRF création FTP, webshell, command injection DB et cron root
+- ropetwo | pwn | overflow V8 via XSS, WASM RWX shellcode, heap exploit SUID et module noyau vulnérable/KASLR/ROP
+- unobtainium | web | reverse `app.asar`, LFI, prototype pollution, command injection et conteneur Kubernetes privilégié
+- sink | misc | substitution de cookie Gitea/DevOps, clé SSH, déchiffrement KMS local de credentials encodés et changement de rôle
+- scanned | pwn | source du sandbox, évasion chroot par `prctl`/fd/ptrace, écriture hors jail et hijack de SetUID root
+- derailed-0xdf | web | XSS aveugle, overflow WASM, lecture de source par admin, injection pipe Ruby et privesc openmediavault RPC
+- derailed-walkthrough | web | duplicate XSS/user-agent et privesc RPC avec ajout de clé SSH root
+- monitorsfour | web | type juggling PHP, CVE Cacti rrdtool injection, API Docker Desktop WSL2 et montage du disque hôte
+- overwatch | misc | reverse binaire .NET SMB, credentials SQL/WCF, enregistrement DNS + Responder et injection WCF SYSTEM
+- minion | web | SSRF vers page de commande, reverse shell ICMP après blacklist, ADS `PASS`, crack NTLM et session PSCredential
+- sizzle-sif0 | misc | partage SMB writable avec fichier SCF, certificat AD CS/WinRM HTTPS, contournement CLM/AppLocker, Kerberoast et DCSync
+- sizzle-0xrick | misc | attaque SCF, certificat WinRM, contournement antivirus/AppLocker, tunnel meterpreter, Kerberoast et secretsdump
+- sizzle-snowscan | misc | session SMB guest, fichier SCF, certificat AD CS, privilège d'ajout machine, Kerberoast via tunnel et DCSync
+- multimaster-0xdf | web | SQLi unicode contournant WAF, debug CEF de Visual Studio Code, DLL avec credentials, GenericWrite/AS-REP et abus Server Operators/ZeroLogon
+- multimaster-htb-writeups | web | SQLi unicode, hash Keccak-384, debug CEF, GenericWrite et abus de service pour SYSTEM
+- hathor-0xdf | misc | identifiants par défaut mojoPortal, webshell via ZIP extract, contournement AppLocker/firewall par DLL et Bginfo, certificat de signature, DCSync et auth Kerberos
+- hathor-musings | misc | upload mojoPortal, webshell ZIP, credentials dans logs, DLL hijack, signature code signing et DCSync/getTGT
+- sekhmet | web | désérialisation cookie Express avec bypass WAF, attaque ZipCrypto known-plaintext, injection de commande via attribut mobile AD et DPAPI Edge
+- rebound | misc | RID cycle, Kerberoast sans credentials via compte sans préauth, ACL GenericAll, relay cross-session, GMSA, délégation contrainte/RBCD et dump du domaine
+- mist | web | LFI/RCE Pluck CMS, phishing LNK, Pass-the-Certificate, WebDAV/PetitPotam/NTLM relay, shadow credentials et dump DC
+- ghost | web | injection LDAP et brute de mot de passe, source Gitea avec clé API, file read Ghost, command injection dev API, ControlMaster SSH, DNS coercion/NTLM, Golden SAML et MSSQL linked server
+- university | web | RCE xhtml2pdf/ReportLab, authentification par certificat, clé CA du site, lecture `.url` malveillante, WPAD/NTLM relay RBCD, délégation non contrainte et GMSA DC
+- hercules | web | injection LDAP, forgery cookie ASP.NET via machineKey, ODT malveillant NTLM, AD CS ESC3, shadow credentials, ACL OU, ForceChangePassword et RBCD
+- darkcorp-medium | web | CVE Roundcube 2024-42009, SQLi du dashboard dev, backup GPG cracké, coercion DNS/AD CS, dump DPAPI et abus GPO
+- darkcorp-threatninja | web | formulaire de contact/Roundcube, SQLi `information_schema`, backup GPG, crack de hash, DNS spoof/coercion, S4U2Self, DPAPI et pyGPOAbuse
+- 0624 | kafka-protocol | doc/référence | spécification du protocole Kafka (documentation seule)
+- 0626 | sink | machine Linux insane | HTTP request smuggling CL.TE (HAProxy + Gunicorn) → vol de session → AWS KMS decrypt
+- 0630 | CVE-2021-4034-poc | outil / privesc Linux | PwnKit : pkexec SUID, argc=0, GCONV_PATH/LD_PRELOAD → root
+- 0632 | pterodactyl | doc/produit | panel Laravel + Wings, jetons signés 10 min, extensions .pteroext, conteneurs Docker
+- 0633 | pwnkit-qualys | advisory / privesc Linux | CVE-2021-4034 : corruption mémoire par écriture hors limites dans pkexec
+- 0639 | docker-protect-socket | doc/docker | sécurisation du daemon socket (SSH/TLS) ; inverse : 2375 non authentifié = root
+- 0640 | cobblestone | machine Linux | SQLi UNION + write file → webshell → rbash → Cobbler XML-RPC CVE-2024-47533 → root
+- 0646 | cve-2024-47533-nvd | doc/CVE | fiche NVD (page vide dans le corpus) ;voir 0640 pour l'exploitation Cobbler
+- 0647 | cobbler | doc/produit | serveur de provisionnement Linux : templates, snippets, DNS/DHCP, XML-RPC
+- 0648 | eighteen | machine Windows AD | MSSQL impersonation + RID cycle → Werkzeug hash → spray WinRM → Bad Successor (dMSA)
+- 0650 | pirate | machine Windows AD multi-hôtes | gMSA dump via LDAP → NTLM relay vers LDAP simple → RBCD → WriteSPN → DA
+- 0654 | gavel | machine Linux | .git exposé → SQLi PDO backtick → bcrypt → runkit RCE → overwrite php.ini → root
+- 0655 | barrier | machine Linux | SAML signature bypass (ruby-saml) → Authentik API → Guacamole → sudo
+- 0656 | guardian | machine Linux | IDOR chat → XLSX/XSS PhpSpreadsheet → CSRF faible → PHP filter chain LFI → RCE
+- 0657 | bruno | machine Windows AD | ZipSlip + DLL hijack dans scanner .NET → Kerberos relay (LDAP signing off) → RBCD
+- 0658 | giveback | machine Linux/K8s | RCE plugin WordPress NodePort → secrets K8s → API dump → wrapper runc → root
+- 0659 | breach | machine Windows DC | ntlm_theft sur partage SMB → Responder → kerberoast → silver ticket → GodPotato
+- 0660 | airtouch | machine Linux / wireless | SNMP default → WPA2 crack → cookie client RCE → evil twin PEAP-MSCHAPv2
+- 0661 | darkzero | machine Windows cross-forest | linked server MSSQL → xp_cmdshell → CMTI DNS relay / ADCS / CVE-2024-30088
+- 0662 | ippsec-search | doc/index | moteur ippsec.rocks (aucun résultat dans le corpus)
+- 0663 | haze | machine Windows AD | Splunk path traversal → déchiffrement AES des secrets → shadow credential → GodPotato
+- 0664 | mirage | machine Windows AD | DNS non enregistré → capture NATS → kerberoast → cross-session relay → ESC10
+- 0665 | certificate | machine Windows AD | zip upload bypass → PCAP Kerberos crack → ADCS ESC → Golden Certificate / EFS
+- 0666 | vintage | machine Windows AD | Pre-Win2000 → gMSA → kerberoast ciblé → DPAPI → RBCD sur DC
+- 0667 | rustykey | machine Windows AD | Timeroast → ForceChangePassword → DLL hijack du menu contextuel 7zip → RBCD
+- 0668 | tally | machine Windows | SharePoint → FTP → KeePass → SMB → MSSQL → web_delivery → RottenPotato
+- 0669 | tally-hackingarticles | machine Windows | keepass2john + John → strings binaire → mssql_exec → Metasploit → token SYSTEM
+- 0670 | chainsaw | machine Linux / Web3 | contrat Solidity via JSON-RPC → command injection → IPFS → SUID → slack space
+- 0671 | sizzle | machine Windows AD | fichier .scf → capture NetNTLM → certificat WinRM → kerberoast → DCSync
+- 0672 | reel | machine Windows AD | phishing SMTP + pièce jointe RTF → pivot ACL → Administrator
+- 0673 | reel-0xleksa | machine Windows AD | phishing RTF (SMTP) → fichier CSV ACL → abus de droits AD
+- 0674 | reel-hackingarticles | machine Windows AD | FTP → e-mail victime → RTF → élévation via ACL AD
+- 0675 | mantis | machine Windows AD | creds SQL dans page web → MS14-068 golden ticket → SYSTEM
+- 0676 | falafel | machine Linux | SQLi + type juggling MD5 → truncation upload webshell → video/disk group → root
+- 0677 | stacked | machine Linux | XSS Referer → localstack Lambda via iframe → command injection → pspy → root
+- 0678 | travel | machine Linux/LDAP | .git → SSRF → poisonnement memcache par désérialisation → SSH LDAP → sudo
+- 0679 | patents | machine Linux / pwn | XXE LibreOffice → log poisoning RCE → env root → RE lfmserver → ROP libc
+- 0680 | blackfield | machine Windows AD | AS-REP roast → BloodHound → ForceChangePassword → lsass dump → ntds.dit
+- 0681 | blackfield-snowscan | machine Windows AD | SMB guest → kerbrute → AS-REP roast → pypykatz → SeBackupPrivilege
+- 0683 | blackfield-hackingarticles | machine Windows AD | null session SMB → GetNPUsers → RPC password change → mimikatz → secretsdump
+- 0684 | blackfield-chr0x6eos | machine Windows AD | SMB enum → AS-REP roast → dump LSASS → backup privileges → ntds.dit
+- 0685 | blackfield-ivan | machine Windows AD | guest SMB → profils → AS-REP roast → dump LSASS → ntds.dit + SYSTEM hive
+- 0686 | intense | machine Linux | SQLi SQLite → hash length extension → LFI logs → SNMP rw → tunnel → overflow/canary ROP
+- 0687 | quick | machine Linux | HTTP/3 QUIC → ESI injection → race condition read/write → creds config → root
+- 0688 | undetected | machine Linux | package PHP malconfiguré → payload kernel laissé → module Apache → sshd backdoor → root
+- 0689 | gofer | machine Linux | bypass auth proxy par verbe HTTP → gopher SMTP phishing → tcpdump → UAF + PATH hijack
+- 0690 | monitorsthree | machine Linux | SQLi reset password → Cacti upload RCE → Duplicati (3 abus) → root
+- 0691 | monitorsthree-threatninja | machine Linux | SQLi time-based → Cacti CVE-2024-25641 → hash MySQL → Duplicati root
+- 0692 | compiled | machine Windows | CVE-2024-32002 (Git clone) → crack hash Gitea → CVE-2024-20656 Visual Studio → SYSTEM
+- 0693 | compiled-threatninja | machine Windows | indice version Git dans User-Agent → RCE clone → hashcat Gitea → privesc VS
+- 0694 | usage | machine Linux | SQLi aveugle reset → Laravel-Admin upload avatar → 7za wildcard → root file read
+- 0695 | usage-erichogue | machine Linux | SQLi + upload webshell → mot de passe config → abus binaire → root
+- 0696 | napper | machine Windows | blog interne → backdoor IIS Naplistener (+ payload .NET) → LAPS maison chiffré → RunasCs
+- 0697 | napper-threatninja | machine Windows | Naplistener + .NET → seed Elasticsearch → déchiffrement blob → RunasCs UAC bypass
+- 0698 | visual | machine Windows | Gitea auto-hébergé + pre-build Visual Studio → webshell XAMPP → FullPower → GodPotato
+- 0699 | visual-threatninja | machine Windows | URL Git → build action → local service → FullPower + GodPotato → SYSTEM
+- 0700 | snoopy | machine Linux | LFI → clés DNS BIND → reset password détourné → MatterMost → CVE-2023-23946 / CVE-2023-20052
+- 0701 | snoopy-threatninja | machine Linux | LFI + DNS/MITS → git apply wildcard → clamscan DMG XXE → clé SSH root
+- mirai | misc/privesc | Raspberry Pi default SSH credentials; full sudo rights; deleted root file recovered from mounted USB filesystem
+- sense | web/privesc | Directory brute force exposes user file; pfSense default credentials; authenticated graph injection RCE as root
+- sense | web/privesc | Exposed system-users.txt; default appliance credentials; pfSense graph command injection via Metasploit
+- sense | web/privesc | Public changelog/user files; default credentials; pfSense command injection leading directly to root shell
+- blocky | web/privesc | WordPress recon; JAR exposed under /plugins leaks credentials; SSH reuse; unrestricted sudo
+- blocky | web/privesc | Plugin directory file exposure; credentials recovered from JAR and reused for SSH; sudo su
+- cronos | web/privesc | SQL injection plus command injection in ping/traceroute; writable PHP file executed by root cron
+- bank | web/privesc | DNS/virtual-host discovery; data leaked through HTTP 302 responses; PHP upload filter bypass; SUID shell or writable /etc/passwd
+- bank | web/privesc | 302-response information disclosure and authentication bypass; PHP backdoor upload; SUID binary privilege escalation
+- valentine | pwn/privesc | Heartbleed memory disclosure recovers SSH key passphrase; root-owned tmux session or Dirty COW for root
+- valentine | pwn/privesc | Hex-encoded SSH key discovered by web enumeration; Heartbleed passphrase leak; attach to root tmux session
+- valentine | pwn/privesc | Heartbleed credentials for SSH key; Dirty COW kernel exploit or root tmux session hijack
+- netmon | web/privesc | Anonymous FTP exposes full filesystem and PRTG backup config; predictable rotated credential; PRTG command injection as SYSTEM
+- netmon | web/privesc | Anonymous FTP; cleartext PRTG backup credential with year rotation; PRTG RCE
+- netmon | web/privesc | Anonymous FTP read of configuration backups; cleartext credentials; PRTG notification script command injection
+- netmon | web/privesc | Anonymous FTP config backup retrieval; CVE-2018-9276 PRTG authenticated RCE
+- netmon | web/privesc | Anonymous FTP; backup credential year guess; PowerShell appended to PRTG sensor parameters for SYSTEM shell
+- active | privesc | SMB Replication share exposes SYSVOL GPP credential; decrypt cpassword; Kerberoast TGS and crack offline
+- active | privesc | Anonymous SMB GPP file; decryptable cpassword for domain user; Kerberoasting to administrator hash
+- active | privesc | GPP credential decryption from Replication share; Kerberoasting of administrator SPN ticket
+- active | privesc | SMB enumeration finds Groups.xml; GPP decryption; Kerberoast ticket cracking; SMB administrator access
+- active | privesc | GPP credential recovered from domain controller share; Kerberoasting recovers administrator credentials
+- bounty | web/privesc | Upload filter bypass with web.config ASP execution; PowerShell web delivery; token impersonation or kernel exploit
+- bounty | web/privesc | web.config RCE uploaded to /uploadedfiles; Meterpreter payload; MS10-092 scheduler privilege escalation
+- bounty | web/privesc | ASP upload/webshell execution; SeImpersonatePrivilege abuse with Juicy Potato
+- curling | web/privesc | Joomla admin access; recursive compression archive reveals credentials; writable curl config used by root cron
+- curling | web/privesc | Joomla credential guessing; PHP reverse shell; recursively unpacked backup password; root cron curl configuration abuse
+- curling | privesc/pwn | Dirty Sock snapd vulnerability CVE-2019-7304 for root shell after web foothold
+- curling | web/privesc | Joomla template code injection; layered file decompression; root cron curl -K config manipulated to write authorized_keys
+- bastion | misc/privesc | Anonymous SMB Windows backup; mount VHD; dump SAM hashes; crack user hash; decrypt mRemoteNG stored credentials
+- bastion | misc/privesc | SMB backup share; VHD mount; SAM hash cracking; mRemoteNG config decryption
+- bastion | misc/privesc | Guest SMB share; VHD extraction; SYSTEM/SAM hash recovery; SSH credential reuse; mRemoteNG credential decryption
+- bastion | misc/privesc | VHD backup mounted from SMB; SAM hashes cracked; mRemoteNG configuration loaded to recover administrator credentials
+- bastion | misc/privesc | SMB backup download; VHD/SAM hash extraction; mRemoteNG encrypted credential recovery
+- writeup | web/privesc | Unauthenticated blind SQL injection in CMS Made Simple; staff group writable login script hijacked via /usr/local path
+- luke | web/recon | Multi-interface enumeration; config.php database leak; JWT API authentication; Ajenti administrator root shell
+- laboratory | web/privesc | GitLab CVE-2020-10977 arbitrary file read to RCE; private repo SSH key; SUID PATH hijack through unsafe system call
+- luanne | web/privesc | Supervisor process-list leak; Lua API command injection; localhost credential/key pivot; PGP backup reveals doas password
+- remote | web/privesc | NFS backup exposes configuration hash; crack and use CMS credentials; TeamViewer registry credential decryption; WinRM/PSExec
+- help | web/privesc | GraphQL credential leak; HelpDeskZ authenticated SQLi and arbitrary upload bypass; kernel privilege escalation
+- lacasadepapel | pwn/privesc | VSFTPd 2.3.4 backdoor into Psy shell; signed client certificate; path traversal to SSH key; writable root-cron directory
+- spectra | web/privesc | WordPress admin login; plugin/theme webshell upload; auto-login credential pivot; sudo init daemon abuse
+- explore | pwn/privesc | ES File Explorer CVE-2019-6447 arbitrary file read; password recovered from image; SSH then exposed adb root shell
+- validation | web/privesc | Second-order SQL injection; FILE privilege used to write webshell; database credential reuse for root
+- driver | web/privesc | SCF upload to file share triggers Net-NTLMv2 capture; crack credential for WinRM; Ricoh driver or PrintNightmare escalation
+- return | web/privesc | Printer settings page leaks LDAP credentials; WinRM as Server Operators member; service modification to SYSTEM
+- antique | pwn/privesc | SNMP password disclosure; printer telnet exec command; CUPS CVE-2012-5519 root file read; PwnKit alternative
+- timelapse | misc/privesc | SMB backup archive; crack ZIP and PFX passphrases; certificate-based WinRM; PowerShell history credential; LAPS read
+- timelapse | misc/privesc | Password-protected WinRM backup; PFX-to-hash cracking; certificate authentication; history credential pivot and LAPS privilege escalation
+- late | web/privesc | SSTI through OCR-generated text in uploaded image; append command to root-executed SSH login script
+- goodgames | web/privesc | SQLi login bypass and UNION hash dump; profile SSTI RCE in container; shared home SUID binary gives host root
+- goodgames | web/privesc | SQL injection and SSTI chain; Docker container root; host filesystem mount abused with SUID bash
+- goodgames | web/privesc | SQLi into admin portal; SSTI profile payload; Docker misconfiguration and shared UID/GID ownership abuse
+- goodgames | web/privesc | SQLi login bypass; MD5 hash cracking; SSTI RCE; container root ownership abuse for host shell
+- goodgames | web/privesc | SQLi and SSTI foothold; Docker escape via root-owned file copied into user-controlled shared directory
+- nodeblog | web/privesc | NoSQL operator auth bypass; XXE upload leaks source; deserialization RCE; MongoDB credential reuse for privilege escalation
+- squashed | misc/privesc | NFS UID mismatch grants webroot write access and PHP shell; X11 cookie used for screenshot revealing password-manager secret
+- stocker | web/privesc | NoSQL auth bypass; server-side XSS in PDF generation reads host files; source credential; sudo NodeJS rule abused for arbitrary JavaScript
+- soccer | web/privesc | Tiny File Manager default credentials and webshell upload; websocket SQLi password leak; dstat doas plugin root execution
+- support | reverse/privesc | SMB .NET utility dynamically analyzed for credentials; LDAP info field secret; DC machine-object rights abused to dump administrator hash
+- pc | web/privesc | gRPC service enumeration; SQLite injection through gRPC user lookup; pyLoad 2023 CVE root execution
+- monitorstwo | web/privesc | Cacti CVE-2022-46169 auth bypass and command injection; database hash crack; capsh SUID and CVE-2021-41091 Docker escape
+- monitorstwo | web/privesc | Cacti 1.2.22 RCE into container; entrypoint reveals local database credentials; hash crack; SUID capsh plus Docker CVE for root
+- sau | web/privesc | Request-Baskets SSRF CVE-2023-27163 reaches internal Maltrail; Maltrail username command injection; sudo systemctl pager escape
+- twomillion | web/privesc | Invite-code encoding challenge; API administrator assignment; VPN generation command injection; database credential pivot; OverlayFS CVE-2023-0386
+- twomillion | web/privesc | Legacy HTB API privilege assignment; command injection in username field; OverlayFS exploit for root
+- cozyhosting | web/privesc | Spring Boot actuator session leak; ${IFS} command injection; JAR configuration database credential; hash crack and reuse; sudo ssh GTFO
+- analytics | web/privesc | Metabase CVE-2023-38646 setup-token leak and JDBC configuration RCE; container environment credentials; GameOver(lay) OverlayFS root
+- devvortex | web/privesc | Joomla CVE-2023-23752 public API information leak; template PHP shell; database hash crack and SSH; CVE-2023-1326 terminal escape root
+- codify | web/privesc | vm2 sandbox escape CVE chain; SQLite hash crack; sudo backup script glob/unquoted comparison abuse for root
+- broker | web | ActiveMQ OpenWire désérialisation non authentifiée (CVE-2023-46604) puis sudo nginx LD_PRELOAD / PUT authorized_keys
+- bizness | web | Apache OFBiz pre-auth RCE (CVE-2023-51467 / CVE-2023-49070) puis hash salé de AdminUserLoginData.xml
+- boardlight | web | Dolibarr 17.0.0 RCE authentifié puis conf.php credential reuse et SUID enlightenment 0.23.1
+- permx | web | Chamilo LMS big-upload RCE non authentifié (CVE-2023-4220) puis sudo setfacl et symlink sur /etc/passwd
+- editorial | web | SSRF via aperçu de couverture de livre, API locale leak de creds, puis sudo script CVE-2024-43022
+- mailing | web | LFI hMailServer → hash config, Outlook CVE-2024-21413 NTLM coercion, log poisoning inclus via LFI
+- sea | web | Wonder CMS 3.x RCE (CVE-2023-41425), hash web cracké, SSRF/command injection sur panneau 8080
+- sightless | web | SQLPad 6.10 SSTI (CVE-2022-0944) dans Docker, crack /etc/shadow, Froxlor XSS puis clé SSH root
+- alert | web | XSS stocké markdown → bot admin → arbitrary file read .htpasswd, crack, puis cron PHP overwritable
+- underpass | misc | SNMP UDP 161 OIDs → daloRADIUS operators default creds, MD5 crack, sudo mosh --ssh...
+- titanic | web | path traversal endpoint download → config/BDD Gitea, hash PBKDF2 cracké, ImageMagick CVE-2024-41817
+- cicada | misc | SMB shares → plaintext password file, password spraying RID, SeBackupPrivilege SAM/SYSTEM, PTH
+- escape-two | misc | creds fournis → SMB, password description, WriteOwner/ADCS ESC4 puis ESC1
+- dog | web | .git exposé → version Backdrop CMS 1.27.1, module upload webshell RCE, sudo bee.php
+- planning | web | Grafana 11.0.0 CVE-2024-9264 RCE authentifié en Docker, creds env, Crontab UI → SUID bash
+- codeparttwo | web | js2py 0.74 sandbox escape (CVE-2024-28397), SQLite MD5 crack, sudo npbackup-cli --external-backend-binary
+- expressway | misc | IKE aggressive mode UDP 500 → PSK hash cracké → SSH, sudo 1.9.17 chroot CVE
+- data | web | Grafana 8.0.0 path traversal CVE-2021-43798 → grafana.db crack, sudo docker exec + mount host
+- data-2 | web | même chaîne Grafana 8 LFI → hashcat PBKDF2 → sudo docker exec -u 0, fdisk prouve container privilégié
+- data-3 | web | Grafana 8 LFI → grafana.ini/db, hash crack, sudo docker exec → mount /dev/sda1 sur /mnt
+- retro | misc | SMB guest note → username=password, compte machine pré-Windows 2000 BANKING$, ADCS ESC1
+- code | web | sandbox Python contournement filtre mots-clés → Popen RCE, MD5 SQLite crack, race backy.sh TOCTOU
+- code-2 | web | énumération __subclasses__ → index de system/Popen obfusqué, MD5 crack, race backy.sh
+- code-3 | web | __subclasses__/Popen via getattr, dump ORM SQLAlchemy, contournement préfixe backy.sh par symlink
+- thefrizz | web | Gibbon CVE-2023-45878 arbitrary file write → webshell, hash crack, SSH Kerberos, abus GPO
+- codetwo | web | js2py CVE-2024-28397, SQLite MD5 crack, sudo npbackup-cli -c config modifiée → /root dump
+- job | misc | ODT avec macro Basic auto-open envoyée par SMTP → shell, webshell ASPX, GodPotato SeImpersonatePrivilege
+- facts | web | Camaleon CMS 2.9 mass assignment rôle admin, CVE-2024-46987 path traversal, S3 SSH key, sudo facter fact
+- wingdata | web | Wing FTP 7.4.3 CVE-2025-47812 injection Lua par null byte, hash crack, backup restore sudoers inject
+- cctv | web | ZoneMinder blind SQLi + cookie de session, bcrypt crack, tcpdump password clair, motionEye command injection
+- kobold | web | MCPJam 1.4.2 RCE (CVE-2026-23744), PrivateBin template cookie LFI → webshell, docker container root
+- kobold-2 | web | MCPJam RCE puis groupe docker/operator non activé, docker run --privileged -v /:/host-root chroot
+- kobold-3 | web | MCPJam endpoint non auth command exec, newgrp docker, --privileged --entrypoint /bin/bash
+- elokia | misc | page de write-up vide / uniquement index (Mane's Blog)
+- certificate | web | ZIP concatenation / null byte filename bypass upload → webshell PHP, bcrypt crack, NTLMv2, ADCS ESC3
+- 0xdf-index | misc | page d'index 0xdf résumant de nombreux boxes (write-ups liés)
+- oscp-spreadsheet | misc | Google Sheets liste de boxes OSCP et writeups utiles
+- offsec-lists | misc | 0xdf cheatsheet listes OSCP/OSWE/OSEP (like/harder)
+- ippsec-rocks | misc | page stub / index vidéos IppSec
+- kobold-4 | web | MCPJam RCE, PrivateBin template LFI, credentials Arcane réutilisés, API conteneur privilégié SUID
+- kobold-5 | web | MCPJam bind 0.0.0.0 sans auth, PrivateBin CVE-2025-64714, Arcane JWT admin → cp bash SUID
+- kobold-guide | misc | guide méthodologique générique (recon, LFI→RCE, privesc SUID/kernel, persistance, rapport)
+- code-4 | web | __subclasses__ sandbox escape, SQLite MD5 crack, backy.sh JSON path bypass → id_rsa root
+
+## Patterns
+
+- **Signal**: Template evaluation of user input
+- **Méthode**: Test {{7*7}}/engine-specific payloads, escalate to code exec
+- **Cause racine**: Server-side template injection
+- **Signal**: User input interpolated into shell command
+- **Méthode**: Inject shell substitution like $(cmd) or backticks where quotes sanitized but shell expands in double quotes
+- **Cause racine**: Command built as shell string with insufficient sanitization
+- **Signal**: File path parameter accepts traversal
+- **Méthode**: Use ../ sequences/wrappers to read sensitive files
+- **Cause racine**: Insufficient path validation / file inclusion
+- **Signal**: Input reflected in SQL query/errors
+- **Méthode**: Use UNION/error/boolean SQLi to extract data
+- **Cause racine**: Unsanitized SQL query construction
+- **Signal**: User input rendered in browser
+- **Méthode**: Inject script/event handler payload, verify execution context
+- **Cause racine**: Missing output encoding/input sanitization
+- **Signal**: Server-side request feature hits internal host
+- **Méthode**: Point URL parameter to http://127.0.0.1:<port>/internal endpoint with required headers/cookies
+- **Cause racine**: Unvalidated user-controlled URL fetched by backend (SSRF)
+- **Signal**: JWT accepted without signature verification
+- **Méthode**: Modify payload claims (e.g., username=admin), keep token; server uses decode-only
+- **Cause racine**: Using jwt.decode instead of jwt.verify / missing signature validation
+- **Signal**: Mail form uses vulnerable PHPMailer
+- **Méthode**: Craft sender/email parameter with PHPMailer argument injection to write PHP file in webroot
+- **Cause racine**: PHPMailer CVE-2016-10033/10045 argument injection
+- **Signal**: Laravel debug/ignition exposed
+- **Méthode**: Generate PHAR gadget with phpggc, send via laravel-ignition-rce exploit for RCE
+- **Cause racine**: Laravel Ignition debug mode RCE (CVE-2021-3129)
+- **Signal**: RSA has unusually large public exponent e
+- **Méthode**: Run Wiener attack to recover private exponent d, decrypt ciphertext
+- **Cause racine**: Weak RSA parameters (small d / large e) vulnerable to Wiener attack
+- **Signal**: Encoded output is hex of integer of base64
+- **Méthode**: Reverse chain: hex->int->bytes->base64 decode
+- **Cause racine**: Layered reversible encoding mistaken for encryption
+- **Signal**: DH-like shared secret computed from attacker-controlled value
+- **Méthode**: Supply M=1 so shared secret becomes 1; encrypt known plaintext with derived key
+- **Cause racine**: Broken key exchange allows attacker-controlled shared secret
+- **Signal**: Page is tag/index, not actionable write-up
+- **Méthode**: Skip for exploitation patterns; use only as source metadata
+- **Cause racine**: Low-information content
+- Iterated Caesar with a long random key → reduce every shift mod 26 and brute-force the 26 possible rotations; root cause: cipher keyspace is the alphabet size, composition of shifts is a single shift.
+- Vigenère ciphertext with unknown keyword → identify the cipher (cipher-identifier/IC/Kasiski), recover the repeating key with a solver or frequency analysis, then decrypt; root cause: periodic polyalphabetic shifts remain statistically distinguishable.
+- Response encrypted byte-by-byte with `ct[i] = pt[i] XOR key[i]`, key = SHA256(previous ciphertext block), IV = unknown random password → use the fixed known plaintext `Command executed: cat secret.txt` (exactly one block) to derive key[0], then decrypt each next block with SHA256(previous CT); root cause: known first plaintext block and deterministic chaining from public ciphertext.
+- Two RSA-like moduli built from primes `p = 3*coefficient*a^2` and `q = 3*coefficient*b^2` with the same secret coefficient → compute `gcd(n1/4, n2/4)` style GCD to recover it; root cause: shared structural factor in both moduli.
+- Rabin-style encryption of padded and unpadded halves of the flag → model PKCS#7 padding algebraically (`k*(256^k−1)/255`), isolate the message with modular square roots; root cause: two related ciphertexts of known padded/unpadded plaintext under one modulus.
+- A PRNG whose `next()` computes `(a*state + b) % p` with `a = p` → output collapses to `b % p`; recover the next key directly from the leaked last key; root cause: multiplication by the modulus annihilates the state (`a % p == 0`).
+- Columnar transposition with per-column sort/reverse → invert by rebuilding `length = len(ct)/len(key)` (not `width`), undoing column order then transposing back; root cause: block geometry changes during transposition.
+- Each ciphertext letter = plaintext letter + index mod 26 → decrypt with `chr((ord(c)-65-i) % 26 + 65)`; root cause: key is derivable from position, no secret.
+- AES-ECB oracle that encrypts `prefix || attacker || FLAG` → send `15−len(prefix)` filler + guessed byte + 15 fillers, compare block equality (`X == Y`) to confirm each flag byte, shorten filler by one as the known suffix grows; root cause: ECB leaks block equality and attacker controls block alignment despite random prefix.
+- Shamir coefficients generated as `c[i] = md5(c[i-1])` with one coefficient leaked → recompute all higher coefficients, then solve the share equation `y = secret + sum(c[i]*x^i)` for the constant term; root cause: deterministic MD5 chain, so one coefficient reveals the whole tail.
+- RSA endpoint returning fresh encryptions of `a*flag + b` with attacker-visible `a,b` → build polynomials `(a1*x+b1)^e − c1` and `(a2*x+b2)^e − c2` over `Zmod(n)` and take their GCD; root cause: Franklin–Reiter related messages, common linear factor reveals the flag.
+- RSA public key with neighboring primes → factor `n` via Fermat/near-square methods or online ECM given tiny `|p−q|`, compute `lambda = lcm(p−1,q−1)`, then `d = e^-1 mod lambda`; root cause: home-grown "fast prime" generator chose adjacent primes.
+- Home-grown Mersenne Twister seeded by RSA-decrypted integer → split the integer into 3-digit seeds and compare low 8 bits of `extract_number()` against the expected AES key; root cause: custom PRNG outputs are predictable and seed material recoverable.
+- Leaked `p, q, dp, dq, c` (RSA-CRT fragments) → `m1 = pow(c,dp,p)`, `m2 = pow(c,dq,q)`, `h = q^-1 mod p * (m1-m2) % p`, `m = m2 + h*q`; root cause: partial private key is enough when CRT parameters are exposed.
+- ElGamal-style ciphertext `(c1 = g^r, c2 = m*h^r)` with `h = g^x` → `y = c1*g^-1 mod p` (here r derivable), `s = h^y`, `m = c2*s^-1 mod p`; root cause: exponent is recoverable from a public generator relation, so the masking factor is computable.
+- Password characters chosen from the first half of an alphabet for bit 1 and the second half for bit 0 → map each char back to its bit, reassemble little-endian integer, SHA256 it to get the AES key; root cause: generator leaks every key bit through a public output character class.
+- Bit `b` encoded as `pow(g, r^2 if b==0 else r, p)` → compute Legendre symbol `pow(e,(p-1)//2,p)`: `1` means bit 0, `p-1` means bit 1; root cause: quadratic residues leak the bit via Euler's criterion.
+- Merkle tree built with `pymerkle` `security=False` → read the published root, rebuild levels locally from the block's leaf hashes, then submit the concatenation of the second-to-last level nodes as the new "leaf" list; root cause: no domain separation between leaf preimages and internal nodes allows a second preimage.
+- Custom TEA-like cipher with key and ciphertext provided but no decrypt method → invert the 32 rounds (`s` descending, reverse the `m0/m1` updates) and unpad; root cause: symmetric cipher with exposed key; only the implementation was missing.
+- Each character encrypted alone under ECB with a fixed unknown 15-byte salt → group identical ciphertext blocks, identify singleton `{` and `}` blocks from frequency counts, anchor the known flag prefix, then solve the monoalphabetic substitution by word patterns/frequency; root cause: deterministic ECB mapping of a 1-byte alphabet gives a fixed codebook.
+- Server rejects a privileged plaintext but returns its AES-CBC ciphertext and offers a decryption oracle → register a near-miss username, then XOR the corresponding byte of the preceding ciphertext block with `old ^ new` to rewrite that plaintext block; root cause: CBC malleability plus a decryption oracle (padding-oracle-style bit flipping).
+- Multiple AES-CTR messages using `keys = [[b'\x00']*16]*n` then filling each row → all rows alias the same key; recover keystream from a known plaintext/ciphertext pair and XOR it against the target ciphertext; root cause: Python shallow-copy aliasing, not nonce reuse.
+- Polynomial secret sharing evaluated over integers with a share limit below the degree → query `poly(x)` at 19 distinct small primes and combine `(p_i, y_i mod p_i)` with CRT; root cause: no finite field, so reducing modulo small primes preserves the exact secret once the product exceeds its bit length.
+- Menu-driven JSON service with `get_share` and `encrypt_flag` → send small-prime `x` values inside valid JSON, collect shares, then request a fresh encryption; root cause: API exposes oracle calls that leak algebraic structure of the secret.
+- Only high halves of RSA-CRT `dp,dq` are given → derive `A = e*dp_H − 1`, `S = A^-1 mod n * e`, solve a small integer system for `kp,kq`, then use Sage `small_roots(beta=0.5)` on a narrowed polynomial `P = ...*x + d_kp` to recover the low bits and factor `n`; root cause: high bits of CRT exponents are enough for Coppersmith.
+- Custom Mersenne Twister whose outputs are `y ^ rol(y,7) ^ rol(y,17)` and only 5 LSBs are shown → symbolize every state bit in `BooleanPolynomialRing(GF(2))`, reimplement `twist`/`rand` symbolically, collect ≥820 rounds of 5 equations, solve the coefficient matrix, rebuild the state and verify against past outputs; root cause: all operations are linear over GF(2), so partial outputs reveal the full state.
+- Login OTP = `turbonacci(nonce)` with huge nonce and public `p,b,c` → Binet-style closed form with Tonelli–Shanks square root (or 2x2 matrix exponentiation) mod `p`; root cause: linear recurrence with public parameters has a computable closed form.
+- Cipher `ct = f(pt) − f(k)` where `f` is an LCG → query encryptions of two known plaintexts, derive `k` from the difference, then invert `f` to recover the flag; root cause: telescoping sum makes the key a single modular difference.
+- ECB encrypts each bigram with the same fixed salt and key, and exact bigram frequencies are published → map each distinct ciphertext to its frequency, anchor on the known leading `A`, then DFS over candidate bigrams starting with the previous letter; root cause: deterministic codebook + leaked frequency oracle.
+- Bifid cipher preceded by CBC-like masking with IV-derived mask → invert `strmask` with `strunmask`, feed the previous ciphertext block as the new mask, and run the public C Bifid cracker to recover the 5x5 key; root cause: classical Bifid is weak and the chaining does not hide the substitution.
+- Lottery PRNG seeded with `int(time.time())`, first 5 draws displayed → brute-force seeds around the connection timestamp, replay `random.seed` and compare the first extraction, then submit the next 5; root cause: predictable time-based seed.
+- Public key derived from 3 secret primes through a symmetric `magic` fraction → the derivation constraint is a genus-1 cubic; convert to an elliptic curve, use `division_points(2)` then clear denominators to get 3 integer primes; recover the RSA exponent and decrypt the mixed signature; root cause: key derivation leaks an algebraic curve with a known rational point.
+- Textbook RSA of short known phrases (no padding) → collect several ciphertexts, compute GCD of `m_e^e − c` across unknowns, strip small prime factors to recover `n`; root cause: deterministic unpadded RSA of a small message space.
+- Token reveals high bits of `q` → `x = PolynomialRing(Zmod(n))` with `q_H + x`, `small_roots(X=2^bound, beta=0.5)`; root cause: partial private-prime exposure with known bound.
+- Symmetric key = `ct^(a^m) mod n` with huge `m` → use Euler: `r = a^m mod phi(n)`, then `key = ct^r mod n`; root cause: exponent reductions modulo `phi(n)` are valid when the base is coprime.
+- DSA signs `m` directly, not `H(m)` → forge with `r = s = y mod q`; find a printable JSON message with `admin=true` whose integer value is divisible by `q` using an LLL lattice over per-byte offsets; root cause: missing hash plus degenerate `(r,s)` pair makes verification independent of the private key.
+- RSA exponent shares a factor with `p−1` → divide out the common power, invert the remaining exponent, then take repeated modular square roots (for `p % 4 == 3`, `pow(a,(p+1)//4,p)`); root cause: non-coprime exponent gives an ambiguous root rather than a unique decryption.
+- Diffie–Hellman-like exponentiation modulo `n = p*q` where `p−1,q−1` are smooth → factor with Pollard p−1 and solve the discrete log with Pohlig–Hellman; root cause: smooth group order.
+- JSON menu service that signs user-supplied `username` fields but forces `admin:false` → mutate JSON structure/whitespace to change the signed integer while preserving parsed semantics (here via LLL-chosen byte offsets); root cause: signature covers raw bytes, authorization parses JSON, and the two can be made to disagree.
+- Encrypted "internal plans" are AES-ECB under a key derived from a public recurrence → recompute the key from public parameters with Euler's theorem instead of iterating; root cause: key schedule depends only on public values.
+- Alternating decimal digits of `p` and `q` are published → interleave known digits with zero placeholders, then iteratively increment the unknown digit of `p` or `q` until `n % 10^(i+1) == p*q % 10^(i+1)`; root cause: low decimal digits of a product depend only on low digits of the factors.
+- Unknown curve parameters but three known points → subtract curve equations to get two multiples of `p`, take their GCD and strip small factors; root cause: curve equation holds modulo `p` for every published point.
+- Tiny generator order (`G.order()` small) → brute-force `k` in `1..order` until `k*G == A`/`B`, then compute shared secret; root cause: ECDH security depends on the group order, not on key size.
+- TEA encryption of the same message with user-chosen keys → flip the MSB of each 32-bit key word pair (`K0,K1` and `K2,K3`) to produce equivalent keys that pass a uniqueness check; root cause: XOR of complemented MSBs cancels in the 32-round key schedule.
+- ECDSA signatures that disclose a few LSBs of each nonce → build the HNP lattice with `a_i = 2^lsb * s_i^-1 * h_i`, `t_i = 2^lsb * s_i^-1 * r_i`, scale by `X=2^bits`, LLL-reduce, then verify candidate nonce via `g^k mod n` and solve for the private key; root cause: partial nonce leaks make the private key a short lattice vector.
+- RSA primes chosen as `next_prime(p)` after ~50 successors → approximate `q ≈ isqrt(n)` and walk forward with `next_prime` until `p*q == n`; derive `e = next_prime(p)`; root cause: close primes are factorable by Fermat-style methods.
+- ECC over composite `n` with two known points → solve `a = (y1²−x1³ − y2²+x2³)/(x1−x2) mod n`, then `b`; to invert `A = e*G`, compute `G` separately modulo `p` and `q` using scalar `e^-1 mod order` on each curve, then CRT the coordinates; root cause: group order known once `p,q` are factored, and CRT reconstructs the composite-curve point.
+- Padding format defined by a Fibonacci-like sequence → use the distinct "padding correct" response as an oracle; brute-force the final byte, then force `\x02\x02`, etc., subtracting the known suffix; root cause: any deterministic padding check leaking validity is a padding oracle.
+- Cookie decryption gives a 500 error on bad padding → standard CBC padding oracle with 8-byte blocks and URL-encoded Base64; then use the oracle inversely to encrypt a chosen JSON block by solving for the preceding ciphertext block; root cause: server distinguishes padding failures.
+- Encryption oracle accepts arbitrary Goldwasser–Micali ciphertexts → brute-force the 7-bit obfuscation seed by sending GM-encrypted candidates and checking whether AES decryption yields the known note; root cause: only 128 seeds and a known plaintext.
+- GM multiplicative homomorphism (`Enc(a)*Enc(b) = Enc(a+b)`) → send the target encrypted key bits only in a chosen 8-bit window and squares elsewhere, obtain a ciphertext whose AES key equals a known "zero key" in the other bytes, brute-force 256 values per byte; root cause: homomorphic malleability lets an attacker selectively zero out key bits.
+- Many DSA signatures → find two equal `r` values (nonce reuse), compute `k = (h1−h2)/(s1−s2) mod q`, then `x = (s1*k−h1)/r mod q`; root cause: nonce generator collisions.
+- Chosen-ciphertext oracle returning only `len(decrypt(ct))` → observe that 128 bytes means `m >= B = 2^(8(k-1))`, less means `m < B`; feed this into Manger's attack (steps: find `f1`, `f2`, binary-search interval `[mmin,mmax]` with `oracle(c * f^e mod n)`); root cause: any leak of one boundary comparison about `m` is enough for chosen-ciphertext recovery.
+- Base64 `iknowmag1k` cookie with 40/56-byte length and a 500 response on a flipped last byte → confirm AES-CBC, split into blocks, run padding oracle block-by-block from the last backwards, decrypt `{"user":...,"role":"user"}`, then encrypt a modified plaintext block to escalate to `admin`; root cause: plaintext-integrity confusion — authenticated-looking cookie has no MAC.
+- Ransomware "benchmark" service lets the attacker submit an encrypted key of their choice and returns a ciphertext of a known note → use it as a decryption-and-encryption oracle to recover obfuscation seed and AES key without touching the encrypted files; root cause: unauthenticated oracle over secret-derived material.
+- RSA ciphertext with no modulus and `e=3` → check `gmpy2.iroot(c,3)`; if exact, the message was smaller than `n^(1/e)` and no modular reduction happened; root cause: textbook RSA with a small exponent and short plaintext.
+- LWE-style bit encryption where `b = <A,S> mod n` for bit 1 vs `random < n` for bit 0 → compute the noise bound; any `b` outside `[0,n)` identifies bit 1 with certainty, otherwise repeat ~30 queries and treat all-in-range as 0; root cause: noise shifts the value outside the uniform range.
+- BLS aggregate signature with a malicious public key `pk' = pk_attacker − sum(pk_others)` → one valid signature by the attacker verifies for the whole set; root cause: `FastAggregateVerify` lacks proof-of-possession, here bypassed by predicting the ZKP challenge.
+- EC-LCG outputs (x,y pairs) → form curve equations and slope equations between consecutive points, build a lattice of bounded unknowns, LLL-reduce to recover the multiplier and addend; root cause: scalar recurrence on a curve is linearizable and the unknowns are short.
+- Given a root `x` of `a*x²+b*x+c = 0` with small coefficients → LLL on the lattice generated by `(x²,x,1,K)` and the scaled modulus/constant; iterate reduced rows until `res % K == 0` and all coefficients within bounds; root cause: an exact integer relation is a short vector.
+- ECDLP over a 40-bit field gives the flag only mod the point order → collect several instances with coprime orders and combine residues with CRT; root cause: the group order is smaller than the secret.
+- HMAC-like construction returning `SHA256(k||const||m) || SHA256(k||m)` → query with `m=const` to get `SHA256(k||const)`, then with `m=''` to get `k||const`, verify by hashing; root cause: the scheme reveals the inner keyed hash state.
+- PRNG that resets its modulus every output and returns `LSB(state)` → `extract_bit()` always returns the same bit (state updates are deterministic given a fixed residue); only two possible keys: SHA256 of 256 `'0'`s or 256 `'1'`s; root cause: `reset_params()` inside the generation loop defeats the generator.
+- AES-ECB as a compression function in a Merkle–Damgård-like custom hash → the final digest is the chaining state; recompute `compression_function(padded_suffix, known_digest)` to append data; root cause: length extension when the digest is the raw chaining value and the prefix length is known (padding reveals it).
+- `xor(a,b)` uses `zip`, truncating to the shorter operand → submit guessed prefixes; when the returned hash equals `SHA256(b'\x00'*len(prefix))` the guessed prefix is correct; root cause: length side-channel through the hash of a zero-filled XOR result.
+- QKD protocol publishes frames, sifting strings, ambiguous frames and double matchings → rebuild Bob's sifting strings as `dict(zip(frames, sifting_strings))`, keep used frames whose sifting string starts `00` or `11`, propagate basis constraints (50% chance, complement otherwise), then reproduce `generate_shared_key`; root cause: public sifting data reveals the basis orientation up to a global flip.
+- RSA with known plaintext sum and small `e` → build `P0 = x1+x2+x3−sum`, `Pi = xi^e − ci`, compute the Groebner basis; brute-force `e` over small primes until the basis is linear; root cause: related-message attack with a known linear relation collapses to linear polynomials.
+- Custom `login_info` cookie = `data.signature` with `lj12_hash(SECRET||data)` → append `&isLoggedIn=True` to the padded data and extend the signature with the compression function; `parse_qs` takes the last value of a repeated key; root cause: hash length extension plus duplicate-parameter parsing.
+- Casino reveals whether an output equals a custom deterministic HMAC of a shown input → recover the hash construction from two hint queries, then predict every round and reach the payout threshold; root cause: the "random" branch is distinguishable once the keyed hash intermediate state is leaked.
+- Multiprime RSA with published `treat = sum(p_i^2 * padding^i)` → split `treat` into 316-bit blocks; each 128-bit block at the low end is one prime because padding gaps prevent overlap; equivalently `(treat // 2^(0x1337 - 158*(2*i+1))) % 2^128`; root cause: fixed-width concatenation disguised as a sum.
+- 220-bit RSA modulus in a public key → `factor(n)`/ECM finds `p,q` quickly; root cause: modulus far below modern key sizes.
+- Login compares `MD5(username)` to the stored password hash and prints the flag when the hash matches a different username → use a known alphanumeric MD5 collision pair; root cause: identity is checked by a broken digest, not by the actual username/password.
+- Four equations in three unknowns (`v1=x³+z²+y`, `v2=y³+x²+z`, `v3=z³+y²+x`, `v4=x+y+z`) → solve symbolically with SageMath `solve`, then convert each integer to bytes; root cause: all outputs are exact polynomial expressions, no modular reduction.
+- RC4 key is `IV||secret` and arbitrary IVs/plaintexts are accepted → FMS attack: craft 3-byte IVs with chosen `(3,i)` pattern, collect first keystream bytes from known plaintext, vote on candidate key bytes; root cause: weak RC4 KSA leaks key bytes when the IV is attacker-controlled.
+- RSA with hidden modulus and known message/ciphertext pairs → `n = gcd(m1^e - c1, m2^e - c2)`; root cause: every valid pair is a multiple of `n`.
+- Same short random pad appended to two related plaintexts under hidden `n`, `e=3` → resultant of `(x^e-c1)` and `((x+y)^e-c2)` eliminates the message, Coppersmith finds the small pad `y`, polynomial GCD then yields padded message; root cause: Franklin–Reiter related-message attack with a short pad.
+- DSA nonce generated from a small public interval (`k_min..k_max`) → iterate `k`, update `g^k mod p` multiplicatively, compare `g^k mod q` to `r`; solve `x = (s*k - h) * r^-1 mod q`; root cause: insufficient nonce entropy.
+- AES-CTR token with fully known JSON plaintext → XOR known plaintext with ciphertext to get the keystream, then XOR the desired plaintext (`username=admin`) with it; no MAC means forgery succeeds; root cause: malleable stream cipher used as a token.
+- File names are `hex(hash(tuple(passphrase))).replace('0x','').replace('ff','')` → invert CPython tuple hash for each published filename to find a valid passphrase string; root cause: Python's non-cryptographic hash is deterministic/reversible for simple tuples and its output is used as an access key.
+- Developer note exposes DSA parameters and the full signature log after an Admin login → use the hard-coded credential from source, take the target signature/hash, brute-force the bounded nonce, recover the private key, then supply both to the download option; root cause: debug backdoor plus predictable DSA nonce.
+- RC4 encryption oracle exposes arbitrary IVs and known plaintext generation → automate many weak-IV queries and vote byte-by-byte until the full secret key is recovered; root cause: oracle over keyed stream cipher with attacker-controlled nonce prefix.
+- AES-CTR reinitializes `Counter.new(128)` on every encryption call → every message uses the same keystream; XOR known commands (`!nick`, `!leave`) to obtain a prefix, then crib-drag candidate English text across all ciphertexts; root cause: nonce/counter reuse in a stream cipher.
+- Oracle alternates between RSA LSB and MSB based on an LCG bit with small public modulus `M` → query `c=1` to identify which oracle is active, enumerate all 15-bit seeds and filter by observed bits, then binary-search the plaintext with `c*2^e mod n` (MSB) and `c*(2^-1)^e mod n` (LSB); root cause: predictable oracle selector plus textbook RSA bit leaks.
+- Many unrelated multipliers `r` are known to make `r*m mod n` a valid PKCS#1 v1.5 plaintext → convert upper bounds into congruences with small unknown offsets (`m*r = B + small`), solve HNP lattice with LLL; root cause: static padding structure leaks high bits of the padded message across many valid blobs.
+- LCG without modulus, seeded by `flag||random`, outputs `pow(x_i, -1, p)` truncated by 48 low bits → expand both hints with unknowns `Y,Z`, eliminate the large seed by combining equations, solve bivariate Coppersmith, then solve for the LCG states and seed; root cause: truncated deterministic relations on a small secret prefix.
+- ECDSA signatures publish a middle slice of each nonce hex → eliminate the private key from two signature equations, build a weighted lattice for the small unknown nonce chunks, recover `k1,k2`, then `x = (s*k-h)/r mod n`; root cause: partial nonce disclosure.
+- PRNG output used as both public object IDs and ECDSA nonce entropy → collect 624 MT19937 outputs, `random.setstate((3, tuple(ids), None))`, regenerate the `random.choices`-derived nonce and solve for the signing key; root cause: Mersenne Twister state recovery from public outputs.
+- Java ECDSA verification missing `1 <= r,s < n` checks → set both signature integers to `n` (equivalent to `0` after modular reduction, but accepted) and modify JWT claims; root cause: CVE-2022-21449 "psychic signatures".
+- DH parameters, public key exchange, SHA256 key derivation and AES-CBC packet encryption are all implemented exactly as documented → perform the intended handshake, decrypt the challenge with the derived key, hash it, and encrypt `flag` back; root cause: no cryptographic bug, protocol must be followed carefully.
+- Custom CMS stores note IDs generated by the same PRNG used for JWT nonces → create/read 624 notes to recover PRNG state, forge an admin JWT, and access the dashboard; root cause: entropy reuse between public identifiers and signing nonces.
+- Dashboard verifies a JWT against a public key supplied in a cookie rather than a trusted server key → choose a new private/public pair, sign an admin token and set the matching `pubkey` cookie; root cause: trusting attacker-provided verification key (intended/unintended shortcut).
+- JWT role claim is always `user` in generated tokens, but ES256 verification accepts `r=s=n` → change the payload role to `admin` and use a psychic signature; root cause: vulnerable Java library plus client-controlled token content.
+- Encrypted API requires a challenge hash and encrypted `packet_data` → decrypt the challenge from `/api/request-challenge`, send `sha256(challenge)` and a new AES-CBC encrypted `flag` action; root cause: no vulnerability, protocol implementation exercise.
+- Java-based JWT validation treating `r=s=n` as a valid ECDSA signature → send the crafted cookie to `/list` and read the file returned for the admin role; root cause: missing ECDSA range checks (CVE-2022-21449).
+- Public-key captcha gives equations `known_result = factor * rnd mod GOLDEN` for each factor of a hidden hash → compute `factor = result * rnd^-1 mod GOLDEN`, multiply factors, submit; root cause: reversible affine hash and published random multipliers.
+- RSA signs `hash(username)` with textbook RSA → factor the admin hash, find alphanumeric usernames whose weak hash equals each factor, collect their signatures, and multiply them modulo `n` to obtain the admin signature; root cause: multiplicative signature scheme plus a weak, collidable hash function.
+- ECC service distinguishes `x >= p` from "point not on curve" → binary search `p`, then solve two curve equations for `a,b`; if `#E = p`, use Smart's attack on the anomalous curve to solve the ECCDLP; root cause: oracle leaks modulus and weak curve order.
+- PRNG outputs an EC point scalar `enc_seed = seed^2 mod p` after applying the same curve formula → take a square root modulo `p` to recover the seed, apply the recurrence to predict the next point; root cause: quadratic PRNG output is invertible modulo a prime.
+- Schnorr nonce `k = H(msg)` where `H` produces a 512-bit duplicated 256-bit digest under a much larger `q` → express `s_i = k_i + x*e_i mod q` with small `k_i`, exploit the duplicated-digest relation, solve HNP with LLL; root cause: biased/structured nonces.
+- Schnorr nonce generated by MD5 → find two messages with the same MD5 digest (classic collision plus identical suffix), obtain two signatures with the same `k`, then `x = (s2-s1)/(e1-e2) mod q`; root cause: nonce reuse from hash collisions.
+- ECC parameters are published as high bits only, with one known point → brute-force the truncation amount around the mean, formulate `y^2 - x^3 - a*x - b = 0` with small unknowns `aL,bL`, solve bivariate Coppersmith, recompute `sha256(a^b mod p)` as AES key; root cause: partial parameter leakage plus small roots of a polynomial modulo `p`.
+- Matrix cipher returns `C` and `K` with `C = M*K mod p` and `p` randomly chosen from a small prime list → infer `p` from maximum entries, compute `F = C*K^-1 mod p`; repeat for two coprime primes and CRT each byte to modulo 256; root cause: tiny modulus set and ASCII values smaller than the product.
+- Custom AES-ECB chaining XORs each block with the previous ciphertext and leaks `AES(block_i)` for two consecutive ciphertext blocks → recover the final plaintext blocks with `xor(ct_i, leak_{i-1})` and use the repeated flag to reconstruct it; root cause: leaking ECB encryptions of chained ciphertext blocks.
+- Two RSA public keys with identical modulus but different exponents encrypt the same message → extended GCD gives `u*e1 + v*e2 = 1`, so `m = c1^u * c2^v mod n`; root cause: common-modulus reuse.
+- Registration signs the low-quality hash of a username, login verifies the hash of the supplied username → register factor-hash usernames and combine tokens to authenticate as the administrative identifier; root cause: textbook RSA malleability and weak hash.
+- Signature service refuses the forbidden message only when signing → recover key from two allowed signatures, then use verification on the forbidden message with a forged pair; root cause: flawed nonce derivation and inconsistent option filtering.
+- One-shot point confirmation after querying ECC points → recover curve and PRNG state from public responses, compute the expected next point and submit it; root cause: information leakage through point setup/oracle responses.
+- ECDH service multiplies an unvalidated client point by a secret scalar, using only `a` and `p` in point arithmetic → choose a different `b` giving a smooth curve order, send a generator of that curve, solve the small ECDLPs with Pohlig–Hellman and combine residues with CRT; root cause: missing point-on-curve validation enables the invalid-curve attack.
+- RSA modulus factors as `p^3` → `phi = p^3 - p^2`, `d = e^-1 mod phi`; decrypt the wrapped AES key and use it on the provided ciphertext; root cause: non-squarefree modulus with a trivial factorization shape.
+- Three messages are `P^K`, `P^S`, `P^K^S` → compute `c0 ^ c1 ^ c2 = P`; root cause: linear XOR encryption with correlated key reuse.
+- Obfuscated Python uses lambdas, bit extraction and random flags appended as output → simplify to one flag bitmask per character, then invert in reverse order: XOR constants, byte negation, nibble swap; root cause: lightweight reversible transformations with published flags.
+- SMTP conversation contains several hex ciphertexts and hints about how keys are combined → model the XOR relations algebraically from the message text and XOR the three blobs to recover the plaintext; root cause: plaintext leaked by correlated XOR keys.
+- Signal : PCAP HTTP avec POST d'upload puis GET sur le fichier déposé → Méthode : Follow TCP Stream, extraire le fichier, lire l'appel à `Process.Start`/`cmd.exe`, suivre les commandes suivantes → Cause racine : endpoint d'upload sans validation du type ni du contenu, webshell actif côté serveur.
+- Signal : pièce jointe HTML d'un EML contenant `document.write(unescape('...'))` → Méthode : retirer les `%`, décoder l'hexadécimal, lire le VBScript `Win32_Process` et la commande PowerShell → Cause racine : code d'amorçage masqué par URL-encoding dans un message HTML.
+- Signal : fichier PHP d'un CMS anormalement gros et modifié récemment → Méthode : trier par mtime, transformer le PHP en HTML pour le charger localement, puis décoder la chaîne base64 passée à l'exécuteur PHP → Cause racine : webshell dissimulé dans un fichier de contenu apparemment légitime.
+- Signal : script côté client qui ajoute un écouteur sur le mouvement de la souris avant de télécharger un fichier → Méthode : émuler l'événement dans un navigateur local ou lire le JS statiquement pour retrouver l'URL → Cause racine : déclencheur d'infection conditionné à une interaction utilisateur.
+- Aucun cas dans ce lot (pas de corruption mémoire ni de primitive d'exécution exploitable).
+- Signal : deux moduli RSA du même service avec un facteur commun → Méthode : `gcd(n1, n2)`, puis `d = pow(e, -1, (p-1)(q-1))` et déchiffrement → Cause racine : premier ou matériel clé réutilisé entre sessions au lieu d'être régénéré.
+- Signal : deux chiffrements `c = f^e + m mod N` avec la même base secrète f → Méthode : `gcd(c1 - c2, N)` pour obtenir le facteur, puis factorisation complète → Cause racine : exposition d'une puissance d'un facteur secret dans plusieurs ciphertexts.
+- Signal : sorties tronquées d'un LCG (bits hauts seulement connus) → Méthode : formuler le Hidden Number Problem, construire le réseau, réduire avec LLL, valider les paramètres sur plusieurs tours → Cause racine : perte de bits de l'état n'empêche pas la reconstruction par réseau.
+- Signal : clé AES dérivée d'un LCG cassé et IV inconnu en CBC → Méthode : déduire la clé des tours connus, déchiffrer en ignorant le premier bloc corrompu → Cause racine : en CBC, un IV erroné ne affecte que le premier bloc.
+- Signal : clé publique de sac à dos dense avec être multipliée modulo un nombre → Méthode : construire la matrice de réseau et réduire avec LLL pour retrouver les bits → Cause racine : Merkle-Hellman est cassable dès que la structure super-croissante est masquée par une simple transformation modulaire.
+- Signal : grand nombre de petits sacs à indépendants (même structure, ciphertexts différents) → Méthode : LLL sur chaque instance, puis reconstruire l'état du PRNG et inverser la permutation → Cause racine : répétition d'une primitive faible sur de nombreuses valeurs.
+- Signal : ElGamal dont la première composante du ciphertext est identique sur toutes les réponses → Méthode : déduire le secret partagé avec un premier message connu, puis déchiffrer tous les messages → Cause racine : nonce éphémère k non régénéré, secret partagé réutilisé.
+- Signal : indication sur les bits de poids fort d'un facteur RSA → Méthode : Coppersmith (polynôme Mod(n), LLL, éventuellement plusieurs polynômes dans le réseau) → Cause racine : petite racine inconnue d'un polynôme modulo un facteur inconnu.
+- Signal : hachage maison = transposition, rotation, puis SHA-512 → Méthode : chercher des caractères ASCII qui donnent la même valeur après l'étape de rotation, conserver l'ordre voulu, rejouer jusqu'à tomber sur la clé de transposition attendue → Cause racine : transformation intermédiaire non injective, donc collisions avant le SHA.
+- Signal : vérification de signature par regex `\x00\x01\xff+?\x00` sur une longueur fixe → Méthode : construire un message encodé avec un seul octet de remplissage, compléter avec des zéros, calculer la racine cubique → Cause racine : validation souple du padding et exposant public faible (Bleichenbacher).
+- Signal : test de primalité passé par un nombre composé → Méthode : utiliser un pseudo-premier fort connu de Miller-Rabin → Cause racine : test probabiliste avec bases insuffisantes ou mal choisies.
+- Signal : fichier clé composé de 4 lettres A/C/G/T par octet et données chiffrées de 256 valeurs distinctes → Méthode : découper en blocs de 4 lettres, déduire la table de correspondance par analyse de fréquences, vérifier sur un texte connu → Cause racine : substitution monoalphabetique sur un alphabet d'ADN.
+- Signal : tag calculé comme XOR des blocs après permutation des blocs → Méthode : envoyer un message d'un seul bloc et reproduire l'égalité de tag entre deux tours → Cause racine : XOR commutatif (l'ordre n'influe pas) et absence de secret indépendant dans le MAC.
+- Signal : XOR court avec préfixe connu de 4 caractères → Méthode : XORer les 4 premiers octets du ciphertext avec le préfixe connu du format → Cause racine : clé courte réutilisée avec un texte connu.
+- Signal : décalage constant par classe de caractères avec repli → Méthode : réimplémenter les trois branches (majuscules, minuscules, spéciaux) en Python → Cause racine : substitution de César triviale dans un binaire.
+- Signal : état d'un PRNG chiffré puis permutation de la sortie → Méthode : LLL pour l'état, puis inverser la permutation en appliquant `sample` à une chaîne connue → Cause racine : chiffrement d'un état avec un sac à dos faible et permutation réversible.
+- Signal : archive sans fichier visible mais dossier `.git` → Méthode : `git log -p`, `git show` sur les commits, décoder la valeur base64 supprimée → Cause racine : secret validé puis retiré dans un commit suivant, mais conservé dans l'historique.
+- Signal : EVTX Security avec milliers de 4624 → Méthode : filtrer l'ID 4624, exclure les `AuthPackage` usuels puis les comptes de service, isoler le seul NTLM résiduel → Cause racine : authentification non centralisée laissée possible, laissant une connexion NTLM atypique.
+- Signal : capture avec protocole Telnet dans la hiérarchie des protocoles → Méthode : Follow TCP Stream, lire les commandes en clair, puis récupérer l'exfiltration HTTP qui suit → Cause racine : protocole en texte clair et absence de chiffrement.
+- Signal : requêtes DNS avec sous-domaines longs et aléatoires → Méthode : extraire les libellés, décoder base64 urlsafe, puis RC4 avec la clé lue dans le script → Cause racine : tunneling DNS utilisé comme canal de sortie.
+- Signal : PCAP avec GET d'un script PowerShell et réponses HTTP bizarres → Méthode : récupérer le script, lire clé/IV AES, déchiffrer chaque query DNS, puis reconstituer les commandes → Cause racine : C2 dissimulé dans le DNS avec un script de configuration récupéré en clair.
+- Signal : PCAP avec upload puis exécution d'un `.aspx` → Méthode : reconstruire le fichier du POST, repérer `Process.Start`, suivre le téléchargement d'outils et la connexion inverse → Cause racine : webshell déployé sur un serveur web non durci.
+- Signal : dump mémoire Windows → Méthode : `image_info` pour le profile, `pslist`, puis `cmdscan` pour l'historique de commandes → Cause racine : la ligne de commande des processus reste en mémoire après exécution.
+- Signal : profil Firefox complet → Méthode : lire `logins.json` et `key4.sqlite`, utiliser firepwd → Cause racine : les identifiants sont chiffrés avec une clé locale récupérable depuis le profil.
+- Signal : document Office avec macros → Méthode : `olevba`, repérer `AutoOpen`/`Document_Open`, `Chr`, chaînes hex, `Shell`, décoder les couches → Cause racine : macros exécutées à l'ouverture avec charges utiles fragmentées.
+- Signal : cellules de table XOR puis commandes `REG ADD ... Image File Execution Options` → Méthode : reproduire la boucle XOR en Python et lire la commande reconstruite → Cause racine : détournement de l'assistance utilisateur (Debugger) pour lancer une console.
+- Signal : nombreux EVTX Sysmon + description mentionnant un outil de sync cloud → Méthode : chainsaw avec règles Sigma, extraire PID, chemin, provider, compte et dossier exfiltrés → Cause racine : l'outil laisse des traces de création de processus et de configuration.
+- Signal : trames USB de longueur fixe avec données non nulles → Méthode : filtrer avec tshark, mapper les octets avec la table HID (Keyboard/Keypad 0x07), gérer les modificateurs → Cause racine : frappes clavier transmises en clair sur le bus USB.
+- Signal : ~200 événements HID avec flèches et répétitions → Méthode : écrire un parser qui maintient l'état du curseur et rejoue les entrées → Cause racine : reconstruction d'écran à partir de frappes, pas seulement de caractères imprimables.
+- Signal : fichiers `.bin` de cache bitmap RDP → Méthode : bmc-tools avec aggregation des tuiles, conversion BMP→JPEG, lecture visuelle → Cause racine : le cache RDP conserve des fragments d'écran même après la session.
+- Signal : image Docker dont une couche supprime des bibliothèques → Méthode : `docker save`, comparer les tailles de couches, extraire la bibliothèque de la couche précédente, l'analyser → Cause racine : les couches inférieures restent présentes dans l'archive malgré la suppression.
+- Signal : historique PowerShell avec `type ... > chemin.dll:nom` puis `-ep bypass - < ...` → Méthode : monter le VHDX, lire l'ADS avec `Get-Content -Stream`, nettoyer l'UTF-16 (octets nuls), évaluer la chaîne sans l'exécuter → Cause racine : flux de données alternatifs NTFS utilisés pour cacher un script.
+- Signal : événements Sysmon avec hash, `schtasks /create /RU SYSTEM`, suppression de clichés VSS → Méthode : chainsaw en JSON, corréler hash/PPID, chercher la famille par empreinte publique, remonter la chaîne d'infection → Cause racine : persistance privilégiée et anti-forensique visibles dans les événements.
+- Signal : PCAP avec fichiers PNG volumineux déposés en POST → Méthode : récupérer les images, lire les octets après la fin du PNG, décompresser puis déchiffrer → Cause racine : ajout de données après IEND, ignoré par les lecteurs d'images.
+- Signal : config C2 séparée par des marqueurs textuels dans une réponse base64 → Méthode : déchiffrer, parser avec des regex délimitant clé/URL/task ID, réutiliser la nouvelle clé pour la réponse suivante → Cause racine : protocole en plusieurs étapes avec rotation de clé dans la charge utile.
+- Signal : raccourci `.lnk`, script VBS et événements PowerShell → Méthode : lire la cible du raccourci, repérer la copie de `cscript.exe` sous un autre nom, identifier la fonction de déobfuscation, décoder la charge → Cause racine : exécution par un interpréteur légitime renommé (Living-off-the-Land).
+- Signal : gros script bash de minage → Méthode : grep `base64`, `echo -n ... | base64 -d`, collecter les fragments et les assembler → Cause racine : fragments de données encodés en clair dans le script.
+- Signal : chaîne lisible dans un ISO puis dans un PE monté → Méthode : `strings` sur l'image, monter l'ISO, analyser l'exécutable → Cause racine : segmentation d'un secret entre plusieurs artefacts.
+- Signal : binaire demande une clé et refuse une entrée arbitraire → Méthode : `ltrace` pour observer `strcmp(entrée, attendu)` et lire le second argument (`<password>`) → Cause racine : comparaison en clair avec une chaîne statique.
+- Signal : chaîne attendue invisible dans `strings` → Méthode : utiliser l'hexdump : les caractères sont entrecoupés d'octets nuls, ou récupérer la valeur au breakpoint → Cause racine : stockage sous forme de tableau de caractères ou encodage large.
+- Signal : Ghidra signale un bloc inatteignable après un `ptrace` → Méthode : confirmer avec objdump, patcher le saut inconditionnel en NOP, relancer → Cause racine : anti-debug avec chemin caché derrière un retour.
+- Signal : décalage du comportement sous GDB → Méthode : breakpoint après `ptrace`, forcer le retour à 0, continuer ; répéter à chaque appel → Cause racine : l'anti-debug modifie la valeur produite, pas seulement le flot.
+- Signal : valeur attendue générée par `srand`/`rand` → Méthode : lire les appels avec ltrace ou patcher l'argument de `strcmp` sous GDB → Cause racine : graine et séquence aléatoires observables au runtime.
+- Signal : tableau de caractères comparés avec des index non ordonnés → Méthode : exporter le C décompilé, extraire les comparaisons `index == valeur`, trier par index → Cause racine : ordre de vérification aléatoire, pas la valeur des caractères.
+- Signal : fichier `.pyc` ou binaire PyInstaller → Méthode : pyinstxtractor puis uncompyle6 (Python 2.7) ou pycdc (Python 3.8) dans un conteneur → Cause racine : bytecode Python récupérable malgré l'absence de sources.
+- Signal : XOR avec clé très courte et format de flag connu → Méthode : XORer les premiers octets du ciphertext avec le préfixe connu → Cause racine : répétition de clé et plaintext connu.
+- Signal : plusieurs étapes de mots de passe → Méthode : un breakpoint ou un ltrace par comparaison, relever chaque chaîne attendue (`<password>`) → Cause racine : vérifications en série avec des transformations simples (inversion, XOR).
+- Signal : boucle de déchiffrement lente avec branches par classe de caractères → Méthode : lire les opérations arithmétiques puis réécrire la substitution en Python → Cause racine : chiffrement par décalage modulo l'alphabet.
+- Signal : déchiffrement AES échoue avec la clé lue dans le binaire → Méthode : trier les octets de clé selon les affectations, tenir compte du little-endian → Cause racine : clé stockée en désordre pour compliquer l'analyse statique.
+- Signal : fichier chiffré dont le magic est un conteneur → Méthode : soustraire la clé cyclique modulo 256, vérifier les premiers octets → Cause racine : chiffrement additif réversible.
+- Signal : programme C++ avec appels indirects via vtable → Méthode : breakpoint sur la comparaison de caractère, lire la valeur attendue dans le registre, automatiser avec pwntools → Cause racine : chaque index de caractère possède sa propre fonction de génération.
+- Signal : contraintes sur des blocs de 4 caractères (différence, XOR, somme, premier élément) → Méthode : modéliser dans z3 avec contraintes d'imprimabilité → Cause racine : système d'équations réversible sur des octets ASCII.
+- Signal : grosses règles seccomp appliquées à l'entrée → Méthode : dumper les règles, convertir les grands nombres en entiers signés, reconstruire la somme de deux éléments consécutifs, tenir compte de la réinitialisation périodique → Cause racine : mini-programme interprété par filtrage système.
+- Signal : assembly .NET avec listes statiques → Méthode : dotPeek/ILSpy, reproduire la transformation des listes en Python → Cause racine : la valeur finale est calculée à partir de données embarquées.
+- Signal : logique .NET qui force un retour faux → Méthode : ILSpy + Reflexil, modifier l'opcode `ldc.i4.0`, remplacer `ceq` par `neq`, supprimer le RET gênant → Cause racine : patch de l'instruction plutôt que recherche de la valeur.
+- Signal : fonction de validation avec des dizaines de conditions arithmétiques sur 32 caractères → Méthode : angr avec BVS sur argv, `find` sur le succès, `avoid` sur l'échec → Cause racine : contraintes satisfaisables par exécution symbolique sans analyse manuelle.
+- Signal : JAR Java utilisant des streams → Méthode : CFR, supprimer les `map` identifier, inverser chaque fonction (carré/racine, décalage de bits), réordonner → Cause racine : transformements bit à bit réversibles et répétition de la sortie.
+- Signal : core dump généré par un SIGSEGV → Méthode : récupérer la chaîne mélangée dans les strings, identifier les index sur le tas avec GDB (ou `dd` sur le core), inverser la permutation → Cause racine : la mémoire au moment du crash contient encore la table de correspondance.
+- Signal : anti-debug présent deux fois avec des leurres → Méthode : neutraliser chaque retour `ptrace`, faire varier l'environnement d'exécution jusqu'à obtenir la vraie valeur → Cause racine : plusieurs chemins de décision produisent des `<flag>` factices.
+- Signal : socket refused au lancement → Méthode : strace pour lire l'adresse de connexion, ouvrir un listener local, parler le protocole attendu (IRC) → Cause racine : le binaire est un client qui exige un service externe.
+- Signal : exécutable UPX → Méthode : `upx -d`, chercher les comparaisons d'octets, les trier en tenant compte du little-endian → Cause racine : compactage masquant le code, vérifications éparpillées.
+- Signal : VM maison avec octets-opcodes et registres → Méthode : identifier la taille d'instruction, dumper la mémoire, réimplémenter les boucles (XOR, swap) en Python, contourner l'anti-debug → Cause racine : interpréteur personnalisé avec code auto-déchiffré.
+- Signal : JS avec grand tableau de chaînes et index hex → Méthode : évaluer le tableau dans Node, remplacer les références, lire l'appel `fetch`, déchiffrer l'URL en AES-CBC → Cause racine : obfuscation par table de chaînes et valeur cachée dans une URL chiffrée.
+- Signal : binaire plantant avec core → Méthode : chercher la variable d'environnement dans les strings du core, lire le tas après la fin du mapping du binaire, déchiffrer → Cause racine : les secrets et données heap sont conservés dans le dump.
+- Signal : échec de chargement de librairie au lancement → Méthode : compiler la version requise dans `/opt`, exporter `LD_LIBRARY_PATH`, poursuivre l'analyse → Cause racine : dépendance à une ABI ancienne.
+- Signal : hash MD5 comparé octet par octet → Méthode : reconstruire le hash visé, patcher la mémoire après l'appel MD5 → Cause racine : validation par comparaison d'un condensé, contournable sans connaître l'entrée.
+- Signal : sortie chiffrée avec alphabet 64 mais non standard → Méthode : lire l'alphabet dans le binaire, convertir les groupes de 6 bits en groupes de 8 → Cause racine : encodage maison équivalent à base64.
+- Signal : clé de registre `Image File Execution Options\utilman.exe` avec `Debugger` → Méthode : décoder la commande construite par la macro, documenter le remplacement de l'utilitaire d'accessibilité → Cause racine : détournement d'un binaire exécuté avant l'authentification.
+- Signal : commandes `net user /add`, `net localgroup Administrators /add`, règle firewall et `net start TermService` → Méthode : déchiffrer chaque charge DNS, reconstituer la séquence d'ajout de compte et d'ouverture RDP → Cause racine : élévation de privilèges et persistance par compte local.
+- Signal : `schtasks /CREATE /SC ONLOGON /RU SYSTEM /RL HIGHEST` → Méthode : corréler la tâche avec le hash du binaire et le PPID dans les EVTX → Cause racine : persistance planifiée avec privilèges SYSTEM.
+- Signal : `privilege::debug` puis `sekurlsa::logonPasswords` → Méthode : récupérer la sortie dissimulée dans une image exfiltrée, décompresser/déchiffrer → Cause racine : nécessite le privilège debug pour lire les identifiants en mémoire.
+- Signal : `vssadmin delete shadows /all /quiet` → Méthode : repérer la commande dans les logs Sysmon, la corréler avec l'horodatage du chiffrement → Cause racine : suppression des clichés pour empêcher la restauration.
+- Signal : description mentionnant un outil précis ou un indice dans le titre du challenge → Méthode : en déduire la famille d'artefacts à chercher (outil de synchronisation cloud, facteur premier fixe, etc.) → Cause racine : le nom ou l'énoncé oriente vers la primitive à tester.
+- Signal : empreinte MD5 d'un exécutable dans les événements → Méthode : rechercher l'empreinte dans des bases publiques pour obtenir la famille de malware → Cause racine : les échantillons connus sont indexés publiquement.
+- Signal : dépôt versionné fourni sans historique visible → Méthode : inspecter les commits supprimés et les diffs pour retrouver la valeur retirée (`<password>`) → Cause racine : révocation en surface seulement, sans réécriture de l'historique.
+- Signal : fichier sans extension ou type inconnu → Méthode : `file` sur les magic bytes, puis `strings` ou ouverture de l'archive → Cause racine : l'extension ne reflète pas le format réel.
+- Signal : données avec préfixe ou alphabet inhabituel → Méthode : essayer base64 (y compris urlsafe), base58, hex, `unescape`, RC4 avant d'écrire un décodeur spécifique → Cause racine : empilement de couches d'encodage réversibles.
+- Signal : binaire impossible à exécuter sur l'hôte (GLIBC, Python, OpenSSL, Haskell) → Méthode : conteneur Docker ou bibliothèques compilées à part → Cause racine : dépendances d'exécution incompatibles avec l'environnement local.
+- Signal : capture avec beaucoup de protocoles → Méthode : Statistics > Protocol Hierarchy puis filtrer HTTP/DNS/Telnet/USB avant de plonger dans les flux → Cause racine : le bruit réseau masque le canal d'intérêt.
+- Signal : chaîne de caractères indéchiffrable → Méthode : CyberChef "Magic" pour proposer l'encodage, puis confirmer avec un script → Cause racine : l'empilement d'encodages est détectable par heuristique.
+- Signal : secret morcelé en plusieurs fichiers ou commits → Méthode : collecter tous les fragments (`<flag>`), les assembler dans l'ordre suggéré par les noms de variables → Cause racine : compartimentation des valeurs pour éviter une découverte unique.
+- Signal : chaîne utilisateur réfléchie dans une réponse Flask (Werkzeug en header) → Méthode : tester `{{7*7}}`, puis `{{ cycler.__init__.__globals__.os.popen('<cmd>').read() }}` sur le champ de données → Cause racine : donnée non fiable interpolée dans un template Jinja rendu côté serveur ; le client local n'applique aucun filtre sur ce champ.
+- Signal : source Node.js avec un identifiant invisible dans `const {choice, <invisible>} = req.body` et dans la liste blanche de commandes → Méthode : inspecter le fichier en hexadécimal, repérer le code Unicode, envoyer un paramètre supplémentaire portant ce nom avec la commande désirée, la faire exécuter → Cause racine : la whitelist de commandes est dérivée d'une propriété de l'objet contrôlée par l'entrée HTTP, et le moteur JS accepte cet identifiant comme clé normale.
+- Signal : endpoint qui écrit une entrée dans un fichier puis renvoie la taille d'un ZIP protégé par mot de passe → Méthode : tester chaque caractère imprimable, conserver celui qui réduit la taille compressée, itérer ; si un plaintext d'au moins 12 octets est connu, utiliser `bkcrack` → Cause racine : compression avant chiffrement : la taille du chiffrement dépend du contenu en clair (CRIME), et ZipCrypto réutilise un keystream prévisible.
+- Signal : page web demandant le MD5 d'une chaîne aléatoire avec délai très court et cookie posé par le serveur → Méthode : `requests.Session()`, extraire la chaîne par regex, `hashlib.md5`, POST dans la même session → Cause racine : état de la parties lié au cookie sans rate limit ni contrôle de délai côté serveur.
+- Signal : application statique HTML/CSS/JS sans backend, formulaire inerte → Méthode : servir les fichiers en local, jeter un œil aux variables de fin de fichier et les évaluer dans la console du navigateur → Cause racine : une valeur sensible est laissée en clair en mémoire dans le script client.
+- Signal : `char buf[64]` rempli par `read(0, buf, 200)` et protections NX/canary absentes → Méthode : calculer l'offset de `$rbp-$rsp` au debugger (ici 72), envoyer 72 octets de padding + `Ret2dlresolvePayload(symbol='system', args=['/bin/sh'])` → Cause racine : aucune validation de la longueur d'entrée et résolution différée du PLT/GOT encore exploitable.
+- Signal : prompt unique, segfault sur une longue saisie, binaire i386 sans canary ni NX → Méthode : `cyclic()` sous GDB pour trouver l'offset de EIP (18), placer l'adresse de la pile + shellcode `/bin//sh` avec `execve` → Cause racine : copie sans borne dans un buffer de pile, pile exécutable.
+- Signal : menu de génération de clé aléatoire puis affichage XORé du flag → Méthode : demander des longueurs de 31 à 0 sous GDB et observer le terminateur nul copié dans le tableau, remplir la clé de zéros, demander le flag chiffré → Cause racine : une chaîne C de longueur maximale est écrite dans un tableau de 32 entiers ; son `'\0'` écrase un octet de la clé et le XOR avec zéro ne masque rien.
+- Signal : fonction secrète jamais appelée, saisie limitée à 2 octets à un offset précis → Méthode : utiliser un index négatif ou un décalage d'index pour atteindre l'entrée GOT voisine, n'écrire que les 2 octets bas de l'adresse de la fonction cible → Cause racine : l'index est un entier signé utilisé directement comme décalage sur un tableau global, sans borne basse.
+- Signal : heap custom (chaîne `tinyalloc` dans les `strings`) avec menu create/edit/delete/show → Méthode : fournir une taille qui déborde un entier signé, la réinterprétation en `size_t` permet une écriture massive, fuite de pointeurs via show, identification de la glibc par offsets de `puts`, détournement du pointeur de fonction du heap → Cause racine : conversion signé/non signé sur la taille d'allocation et pointeurs de callbacks stockés dans des chunks contrôlables.
+- Signal : interpréteur de commandes custom fourni avec le source C → Méthode : abuser de `read <amount> <var>` avec une valeur négative ou excessive pour écraser la pile, leak `printf` via la sortie, identification glibc, ROP → Cause racine : la quantité lue est confiée à `fread`/`read` sans validation, et la variable de destination est un buffer de pile.
+- Signal : compteur d'opérations allou/free avec glibc 2.31 fournie et note « `/bin/sh` absent de libc » → Méthode : leaked heap/libc, House of Einherjar pour obtenir une écriture arbitraire, ROP lisant le fichier via `while read line; do echo $line; done < flag.txt` car `system` est filtré par seccomp → Cause racine : gestion défaillante des chunks libérés (consolidation arrière) et filtrage de syscall contourné par des primitives de lecture déjà autorisées.
+- Signal : programme qui refuse mal les formats (`%p` affiche une valeur, `%n` dans une chaîne courte) → Méthode : `%lx.` répété pour trouver la position de contrôle (5), `fmtstr_payload(5, {got: addr})` avec pwntools après leak de `__libc_start_main_ret` et identification glibc → Cause racine : entrée utilisateur passée directement comme chaîne de format à `printf`.
+- Signal : binaire statique dont la fonction `check` ne fait que `lea`/`ret` mais dont la pile contient une chaîne de gadgets → Méthode : désassembler `check`, identifier les gadgets `pop rsi/rdi/rdx/rax`, `syscall`, `movzx` et résoudre les équations `((buf[k]+a)^b)-c == 0` → Cause racine : la validation est entièrement implémentée par une chaîne ROP encodée en données, ce qui rend les constantes extractibles statiquement.
+- Signal : PRNG initialisé par `srand(c)` où `c` est un caractère saisi, comparé à une table de 30 valeurs → Méthode : pour `c` de 0x20 à 0x7e, appeler `srand(c)`, `rand()`, et associer chaque valeur à son index dans la table → Cause racine : l'espace des graines est minuscule (caractères imprimables) et `rand()` est déterministe.
+- Signal : binaire qui chiffre un fichier avec ChaCha20 en conservant clé et nonce en données → Méthode : récupérer clé/nonce dans le désassemblage, réimplémenter `ChaCha20.new(key, nonce).decrypt()` → Cause racine : secret cryptographique embarqué dans le client et nonce constant.
+- Signal : appli web avec MD5, messages d'erreur de padding distincts et même clé réutilisée → Méthode : modifier le ciphertext, observer la réponse du serveur pour distinguer padding valide/invalide, comparer deux requêtes chiffrées avec le même keystream pour déduire le plaintext → Cause racine : primitive obsolète (MD5), oracle de padding et réutilisation de clé/nonce.
+- Signal : chaîne Base64 qui donne une suite de groupes binaires puis de l'hexadécimal → Méthode : décoder successivement Base64, convertir chaque groupe en octet, puis hex → ASCII → Cause racine : multi-encodage utilisé comme simple obfuscation, aucune confidentialité réelle.
+- Signal : image de symboles inconnus, indice dans le titre sur une reine → Méthode : identifier le cipher de substitution de Mary Stuart et appliquer la table d'alphabet → Cause racine : substitution monoalphabétique faible, la fréquence et la table connue suffisent.
+- Signal : JavaScript massivement obfusqué avec grand tableau de chaînes et appel de rotation du tableau → Méthode : beautifier, reconstituer la fonction de résolution d'index (rotation de `0x151`), retrouver la chaîne Base64 du mot de passe et les paramètres, reproduire `crypto.createDecipher('aes-256-ctr', ...)` → Cause racine : les secrets et l'algorithme sont dans le code client ; l'obfuscation ne fait que masquer des constantes statiques.
+- Signal : fichier sans extension → Méthode : `file`, renommage en `.rar`, extraction, nouveau fichier `.ab` ouvert avec `abe.jar unpack` → Cause racine : le format réel est porté par les magic bytes, pas par le nom de fichier ; les backups Android empaquettent une image disque dans une couche supplémentaire.
+- Signal : `rootfs: Squashfs filesystem` → Méthode : `7z x rootfs`, puis `grep -R` sur le motif de flag et lecture des fichiers de configuration → Cause racine : les images firmware embarquent des mots de passe et secrets en clair dans leurs configs.
+- Signal : fichier `.sal` / captures logiques → Méthode : ouvrir dans Saleae Logic 2, ajouter l'analyzer UART (bauds déduits de la période de bit, 115200 usuel) ou CAN/SPI, exporter la table et passer en vue terminal ASCII → Cause racine : les protocoles sériels encodent les données dans les transitions électriques ; un analyzer les restitue telles quelles.
+- Signal : deux PNG visuellement identiques mais de hash différents → Méthode : soustraire/XOR les pixels avec Pillow puis `zsteg -a` sur l'image résultante → Cause racine : la modification des bits de poids faible est imperceptible à l'œil mais modifie le hash.
+- Signal : MP3 dont les métadonnées ne donnent rien → Méthode : ouvrir dans Audacity, passer en vue spectrogramme et zoomer au-delà de 20 kHz → Cause racine : le flag est porté par des composantes haute fréquence inaudibles.
+- Signal : capture BTSnoop d'un clavier Bluetooth → Méthode : repérer le périphérique HID/L2CAP dans les événements, filtrer les paquets de longueur 17 avec `tshark`, appliquer la table HID Keyboard/Keypad (0x07) aux octets de données → Cause racine : les codes de touche HID circulent en clair dans les trames L2CAP.
+- Signal : archive ZIP parente contenant un seul ZIP → Méthode : extraire sans mot de passe pour lire le nom du fichier interne, l'utiliser comme mot de passe, boucler ; automatiser en Go et finir par `john` + `strings` sur la base SQLite → Cause racine : mot de passe dérivé d'un nom de fichier prévisible, puis secret stocké en clair dans une base.
+- Signal : ZIP protégé dont le mot de passe doit être deviné → Méthode : `zip2john` + `john -uDp rockyou.txt` → Cause racine : mot de passe faible présent dans les wordlists.
+- Signal : image PNG minuscule (25×3) jointe à des ZIP → Méthode : lire les pixels comme une séquence Morse, traduire le chiffre, ouvrir l'archive, répéter jusqu'au dernier fichier avec un script Python → Cause racine : les mots de passe sont encodés dans des images plutôt que protégés, et la chaîne est déterministe.
+- Signal : JPEG avec `strings` contenant un hash MD5 de 32 hexadécimales → Méthode : cracker le hash, utiliser le résultat comme mot de passe `steghide`, puis `binwalk` pour extraire un ZIP imbriqué → Cause racine : mot de passe de stéganographie dérivé d'un secret faible et conteneur zip concaténé au JPEG.
+- Signal : arborescence de dossiers apparemment vides → Méthode : `ls -la`, repérer les fichiers cachés, trier les fichiers par le nombre contenu dans leur nom, concaténer les lettres puis décoder → Cause racine : l'ordre de lecture, pas le contenu apparent, porte le message.
+- Signal : description de communication bruitée et code Verilog 4 bits → 7 bits → Méthode : reconnaître Hamming(7,4), énumérer les 16 codewords valides par la fonction d'encodage, mapper chaque chunk reçu au codeword le plus proche → Cause racine : redondance de code correcteur d'erreurs insuffisante pour masquer le message et table de code publique.
+- Signal : capture SPI de microSD (4 canaux) → Méthode : identifier MOSI/MISO/CS/CLK, appliquer l'analyzer SPI de Saleae, exporter CSV et décoder les octets → Cause racine : le bus SPI expose les échanges en clair à qui dispose de la trace.
+- Signal : fichier `.hex` de firmware → Méthode : le convertir avec `intel_hex.rb` puis chercher les chaînes → Cause racine : le format Intel Hex est du binaire en ASCII, directement réversible.
+- Signal : sorties Verilog de deux vecteurs 16 bits avec XOR et décodeur 4→16 → Méthode : XORer les deux sorties, repérer les positions des bits à 1, reconstruire chaque nibble, lever l'ambiguïté avec le format attendu → Cause racine : l'opération XNOR-like conserve l'information malgré une clé inconnue, car les entrées sont des one-hot.
+- Signal : PE `.NET` (`Mono/.Net assembly`) → Méthode : décompiler avec dnSpy/ILSpy/dotPeek puis poser un breakpoint sur la comparaison finale et lire les variables locales au runtime → Cause racine : le code intermédiaire C# conserve quasi tout le code source et les valeurs de comparaison.
+- Signal : binaire qui demande un mot de passe → Méthode : `strings` sur le binaire, `ltrace` pour voir `strcmp`, ou IDA/GDB pour lire la chaîne comparée → Cause racine : secret hardcodé non transformé à la compilation.
+- Signal : `file` refuse un ELF et Ghidra échoue → Méthode : `xxd`/`objdump -D -b binary` à l'offset du programme, reconnaître les instructions `mov`, `int 0x80` et reconstituer les appels `write` → Cause racine : en-tête volontairement corrompu, mais le code utile reste mappé et exécutable.
+- Signal : données dans `.data` avec des zéros intercalés → Méthode : lire la section avec `objdump -s -j .data`, extraire la plage mémoire avec `dd skip/count` → Cause racine : le flag est stocké comme tableau de caractères séparés par des nuls, ce que `strings` saute.
+- Signal : binaire statique dont la fonction de check est triviale en décompilation mais pas en assembleur → Méthode : désassembler `check`, suivre le pointeur de pile/retour et analyser la chaîne ROP pointée par le buffer global → Cause racine : le contrôle de l'entrée est délégué à une séquence de gadgets encodée en données.
+- Signal : firmware AVR (`Atmel AVR 8-bit`) → Méthode : configurer Ghidra pour l'AVR8, charger le binaire, repérer les temporisations et traduire les motifs en Morse → Cause racine : le firmware implémente une sortie Morse, dont les durées sont directement lisibles dans la logique.
+- Signal : fichier chiffré + binaire qui dit « zombified your file » → Méthode : lire la routine de chiffrement, extraire clé et nonce, appliquer l'algorithme de chiffrement par flot dans l'autre sens → Cause racine : chiffrement symétrique réversible avec matériel de clé contenu dans le binaire.
+- Signal : checker qui applique transpositions puis XOR par blocs → Méthode : inverser les permutations (une transposition est son propre inverse), inverser le XOR sur les mêmes index, conserver l'ordre des boucles indépendantes → Cause racine : opérations involutives et indices connus : l'inverse est calculable sans secret.
+- Signal : ELF 32 bits non stripped mais analyse classique bloquée → Méthode : augmenter le nombre maximal de nœuds dans IDA et afficher la fonction cible en vue graphe → Cause racine : le flag est dessiné dans la structure du graphe de flot de contrôle plutôt que dans les données.
+- Signal : JS obfusqué à trois étages → Méthode : formatter, résoudre chaque couche (table de chaînes, décodage, évaluation contrôlée), exécuter le script final dans un bac à sable → Cause racine : l'obfuscation ne chiffre rien, elle ne fait que retarder la lecture du code.
+- Signal : menu qui expose une commande `zip <name>.zip <name> <options>` où les options sont contrôlables → Méthode : créer un artefact puis utiliser le GTFOBin `zip $TF <fichier> -T -TT 'sh #'` pour obtenir un shell → Cause racine : wrapper restreint qui laisse passer des options d'exécution externe à un binaire setuid/privilégié.
+- Signal : application Node.js tournant en root et acceptant une commande dans le corps d'une requête → Méthode : injecter le nom d'une commande système via la propriété cachée acceptée par la whitelist, puis lire le fichier du flag → Cause racine : validation par liste blanche contaminée par les données de la requête et exécution avec les privilèges root.
+- Signal : firmware Linux avec credentials en clair et service distant → Méthode : binwalk + recherche de noms d'utilisateur/mots de passe, connexion au service, lecture du flag → Cause racine : secrets de firmware jamais rotationnés et service exposé.
+- Signal : entrée hexadécimale déserialisée par `pickle.loads` avec liste noire d'opcodes → Méthode : énumérer `ALL_OPCODES - BLACKLIST_OPCODES`, construire une charge avec `GLOBAL empty __dict__.setdefault`, enchaîner `__class__.__base__`, `__subclasses__`, `__init__`, `__globals__`, puis appeler `system` → Cause racine : la blacklist oublie `GLOBAL` et les attributs autorisés permettent de récupérer un callable arbitraire.
+- Signal : `eval` sur une entrée avec filtres sur underscores, mots de 4 caractères et parenthèses → Méthode : construire une oracle booléenne avec `(1)if(<condition>)else()`, utiliser `type(flag.split())(flag.encode()).pop(i)` et l'opérateur `in` pour tester chaque code ASCII, automatiser → Cause racine : le regex de blocage n'est ancré qu'au début de chaîne, et le filtre sur les noms ne couvre pas les objets créés via `type()`.
+- Signal : `eval` sans guillemets autorisé et fonction secrète dans le scope → Méthode : `globals().get(bytes((...)).decode())()` en passant le nom par une liste de codes ASCII → Cause racine : l'accès à `globals()` n'est pas filtré et les littéraux de chaîne peuvent être reconstruits à partir de nombres.
+- Signal : validateur AST qui déclare sûre une structure sans vérifier la valeur → Méthode : placer le callable interdit comme **valeur** d'un dictionnaire dont la clé est sûre, utiliser `getattr` avec des underscores encodés en hexadécimal → Cause racine : confusion entre validation de la clé et validation de la valeur, et filtre d'underscores contournable par encodage.
+- Signal : domaine victime de phishing → Méthode : interroger les enregistrements TXT `_dmarc.<domaine>` et la politique SPF du domaine → Cause racine : les politiques d'authentification email sont publiques et contiennent des champs informatifs négligents.
+- Signal : nom d'entreprise ou de personne dans l'énoncé → Méthode : recherche web, LinkedIn/Twitter/Instagram, dorks du type `site:<réseau> "<nom>"`, zoomer sur les photos → Cause racine : les utilisateurs publient des indices (faux drapeaux, badges, écrans) directement dans des profils publics.
+- Signal : wallet Ethereum ou transaction mentionnée → Méthode : retrouver l'adresse via Reddit, l'ouvrir sur l'explorer du testnet concerné, filtrer les transactions sortantes et lire le champ *input data* converti en UTF-8 → Cause racine : les données arbitraires d'une transaction sont publiques et permanentes.
+- Signal : compte social avec des milliers de tweets étranges → Méthode : récupérer l'ID utilisateur, utiliser l'API avec pagination maximale, garder les tweets géolocalisés, tracer les coordonnées sur un graphique → Cause racine : les métadonnées de publication (coordonnées) ne sont pas visibles dans l'interface mais exposées par l'API.
+- Signal : recherche d'une personne portée disparue → Méthode : croiser identité, employeur et comptes sociaux ; utiliser un dork plus spécifique pour faire ressortir le message directement dans les résultats → Cause racine : corrélation entre profils publics et indexation par moteur de recherche.
+- Signal : menu de compression avec paramètres libres → voir le pattern GTFOBin en privesc.
+- Signal : suite de ZIP où chaque mot de passe est le nom du fichier suivant → Méthode : boucle « extraire avec un mot de passe erroné pour lire le nom interne, réessayer avec ce nom », automatisée ; dernier niveau via wordlist + `strings` sur base SQLite → Cause racine : secret dérivé de métadonnées prévisibles.
+- Signal : image avec des couleurs disposées en damier → Méthode : exécuter l'interpréteur du langage Piet → Cause racine : le message est encodé dans les couleurs, pas dans les pixels de l'image au sens stéganographique classique.
+- Signal : challenge « meilleur coup d'échecs » avec indice « fish » et profondeur → Méthode : parser l'échiquier Unicode en FEN, lancer Stockfish avec `--depth 20`, récupérer la ligne `pv` → Cause racine : la difficulté est un problème de calcul, pas une faille ; la solution est un moteur externe.
+- Signal : labyrinthe servi par une API JSON avec coûts par type de case → Méthode : construire un graphe pondéré, BFS avec file de priorités et temps restant dans l'état visité, répéter 100 fois → Cause racine : le serveur ne limite pas le nombre de tentatives ni l'automatisation.
+- Signal : graphe d'arbre, déplacements limités à `e` → Méthode : BFS depuis la source, retourner le nœud à la position `e` du chemin ou la destination si atteinte → Cause racine : le problème est purement algorithmique, la contrainte de taille impose une implémentation efficace (Go).
+- Signal : fichier de 200 candidats avec 6 scores et formules de pondération → Méthode : parser avec regex, appliquer les poids, reproduire `round()` Python (arrondi au pair) et trier les 14 meilleurs → Cause racine : la difficulté est la fidélité au comportement de l'arrondi Python, pas la cryptographie.
+- Signal : défi de hachage à répéter rapidement → voir le pattern cookie/session en web.
+- **0315 bashic-calculator** — Signal : service TCP qui insère l'entrée dans `echo $((...))` et supprime espace, backtick, `$`, `&`, `|`, `;`, `>` → Méthode : fermer l'arithmétique avec `))<((` puis utiliser l'expansion d'accolades `{cat,file})#(` pour exécuter une commande sans caractères interdits → Cause racine : interpolation directe d'une entrée non fiable dans une commande `bash -c`, avec une liste noire incomplète.
+- **0342 helix** — Signal : port 80 sans surface évidente mais virtual host `flow.helix.htb` révélé par fuzzing Host → Méthode : `ffuf -H 'Host: FUZZ.helix.htb'`, identifier la version dans « About », puis appliquer le PoC CVE-2023-34468 (H2 embarqué d'Apache NiFi) → Cause racine : panneau d'administration exposé sur un vhost non documenté et version vulnérable non patchée.
+- **0350 devarea — XOP** — Signal : JAR anonyme sur FTP + Jetty/CXF ancien derrière le port 8080 → Méthode : décompiler avec `jadx`, repérer `JaxWsServerFactoryBean` et la version, puis envoyer une requête SOAP/MTOM avec `xop:Include href="file:///..."` → Cause racine : CXF résout les URI XOP sans validation de schéma, ce qui transforme une fonctionnalité d'attachment en lecture de fichiers arbitraire/SSRF.
+- **0350 devarea — middleware** — Signal : tableau de bord HoverFly authentifié et endpoint `/api/v2/hoverfly/middleware` → Méthode : récupérer l'en-tête d'autorisation dans DevTools, `PUT` JSON `{"binary":"bash","script":"..."}`, puis changer de mode pour déclencher l'exécution → Cause racine : API administrative permet de définir un binaire et un script arbitraires exécutés pour chaque requête proxyée.
+- **0351 devarea** — Signal : même chaîne SOAP → credentials Hoverfly → JWT → RCE → Méthode : décoder la réponse XOP, utiliser les identifiants pour obtenir un JWT admin, puis appeler l'API middleware → Cause racine : secret de service récupérable via une primitive de lecture, puis privilège d'administration conféré par un JWT mal protégé.
+- **0359 principal** — Signal : en-tête `X-Powered-By: pac4j-jwt/6.0.3` et endpoint `/api/auth/jwks` public → Méthode : récupérer la clé publique RSA du JWKS, construire un JWE contenant un PlainJWT non signé avec des claims arbitraires (`sub`, `role=admin`) → Cause racine : CVE-2026-29000, la vérification de signature est conditionnée à l'existence d'un JWT interne signé ; un payload non signé la contourne.
+- **0360 soulmate** — Signal : reverse proxy nginx expose un CrushFTP Java sur un sous-domaine → Méthode : `ffuf` sur les vhosts, puis PoC CVE-2025-31161 (en-tête `Authorization: AWS4-HMAC-SHA256 Credential=crushadmin/` crée une session partiellement authentifiée) ou CVE-2025-54309 (validation AS2 défectueuse) → Cause racine : flux d'authentification S3/AS2 accepté comme authentification administrative sans validation complète.
+- **0360 soulmate — webshell** — Signal : accès admin CrushFTP avec gestion de fichiers → Méthode : téléverser un fichier `.php` puis l'invoquer via le serveur web PHP → Cause racine : le serveur de fichiers et l'interpréteur PHP partagent un répertoire accessible, sans contrôle du type téléversé.
+- **0362 bamboo** — Signal : seul le proxy Squid 3128 est accessible → Méthode : `spose.py --proxy ... --target localhost --allports` pour trouver les ports internes (9191/9192/9195), puis `proxychains curl` → Cause racine : le proxy autorise les requêtes vers `localhost`, transformant un service d'accès en scanner de ports interne.
+- **0364 imagery — XSS** — Signal : formulaire « bug report » dont le contenu est affiché à l'administrateur → Méthode : injecter un script qui lit les pages internes et exfiltre le contenu vers un serveur contrôlé → Cause racine : contenu non échappé rendu dans le panneau admin, avec un cookie de session volable.
+- **0364 imagery — RCE** — Signal : après vol de cookie, panneau admin avec lecture de fichiers par paramètre de chemin → Méthode : traversal pour lire le code source, repérer la fonction de recadrage d'image, puis injecter une commandevia les paramètres, après avoir cracké le hash du compte de test → Cause racine : concaténation de paramètres dans une commande shell et exposition du code source via un chemin non contrôlé.
+- **0365 hacknet** — Signal : champ « username » acceptant du HTML et page de « likes » qui réaffiche ce nom → Méthode : utiliser le polyglotte SSTI `${{<%[%'"}}%\}` puis tester les objets du moteur Django pour lire les données utilisateurs → Cause racine : template construit à partir d'une chaîne contrôlée par l'utilisateur et réévalué lors du rendu.
+- **0366 store** — Signal : site Express qui stocke les fichiers chiffrés dans `/tmp` et les sert via `/tmp/<nom>` → Méthode : uploader un fichier connu, comparer clair/chiffré pour retrouver le XOR de 9 octets, déchiffrer les fichiers exposés, puis SFTP + tunnel SSH vers le port du debugger Node → Cause racine : clé de chiffrement statique réutilisée et répertoire interne exposé par le serveur statique.
+- **0371 browsed** — Signal : upload d'extension Chrome déclenche un headless Chrome et renvoie ses logs → Méthode : lire les logs pour découvrir Gitea et l'app Flask locales, écrire une extension avec background service worker qui requête `127.0.0.1`, puis frapper le script shell avec une expression arithmétique `_$((...))_` → Cause racine : exécution d'extensions non fiables dans un navigateur interne avec accès localhost, et évaluation Bash d'une entrée non fiable.
+- **0372 previous** — Signal : Next.js 15.2.2 et middleware d'authentification → Méthode : ajouter `x-middleware-subrequest` pour CVE-2025-29927, puis utiliser le traversal de l'API de téléchargement pour lire la config NextAuth → Cause racine : le middleware saute la chaîne d'authentification lorsqu'il se croit en sous-requête interne, et l'API de fichiers ne normalise pas les chemins.
+- **0374 sightless — SQLPad** — Signal : interface « Start Now » vers `sqlpad.sightless.htb` et version connue → Méthode : exploiter la SSTI du nom de chart/connection pour exécuter du JS côté serveur dans le conteneur → Cause racine : template rendu côté serveur avec des champs contrôlés par l'utilisateur.
+- **0375 alert — XSS + traversal** — Signal : convertisseur Markdown avec partage de lien et formulaire contact → Méthode : injecter du HTML dans le Markdown, attendre l'admin, puis depuis son contexte lire `statistics.alert.htb` et récupérer le hash d'authentification via traversal → Cause racine : rendu HTML non assaini et endpoint de lecture de fichier sans canonicalisation du chemin.
+- **0376 instant** — Signal : site statique qui distribue `instant.apk` → Méthode : `strings` pour trouver les domaines API/Swagger, `jadx-gui` pour lire `LoginActivity` et extraire le JWT admin codé en dur, puis utiliser l'API admin → Cause racine : secrets et endpoints internes embarqués dans l'application cliente et exposés publiquement.
+- **0377 sea** — Signal : thème « turboblack » et références WonderCMS dans `/theme/bike/` → Méthode : identifier la version via les fichiers publics du thème, lire le fichier de données du CMS pour obtenir le hash admin, le cracker, puis se connecter au site interne → Cause racine : CMS sans base de données dont les identifiants sont dans un fichier lisible, et réutilisation du même mot de passe ailleurs.
+- **0378 permx / 0379 permx-medium** — Signal : vhost `lms.permx.htb` exposant Chamilo → Méthode : CVE-2023-4220 (big upload non authentifié) pour déposer un webshell, obtenir un reverse shell, puis lire la config avec LinPEAS → Cause racine : endpoint d'upload qui accepte des fichiers PHP sans authentification ni validation d'extension.
+- **0380 greenhorn** — Signal : Gitea sur 3000 et pied de page PluckCMS → Méthode : lire le dépôt source public, cracker le hash admin, créer un module Pluck contenant un webshell et l'activer → Cause racine : code source et secrets de test accessibles sur un Gitea interne, plus absence de contrôle sur le contenu des modules installés.
+- **0381 iclean** — Signal : formulaire « Get a Quote » dont deux champs sont réaffichés à l'admin → Méthode : placer `<img src="http://…/service">` et `<img src="http://…/email">` avec des URL distinctes pour identifier le champ injectable, voler le cookie, puis tester `${7*7}` et `IO.popen` dans les données rendues → Cause racine : HTML injecté dans le panneau admin, puis moteur de template évaluant les données soumises.
+- **0382 headless** — Signal : tout tag HTML dans le formulaire contact déclenche « headers forwarded for analysis » → Méthode : placer la charge XSS dans un en-tête HTTP (ex. User-Agent) plutôt que dans le corps, attendre la visite admin, récupérer le cookie `is_admin`, puis exploiter le champ de commande du dashboard → Cause racine : en-têtes affichés tels quels dans la page d'analyse de l'administrateur, puis paramètre concaténé dans une commande.
+- **0383 mailing** — Signal : `download.php?file=instructions.pdf` sur IIS/PHP → Méthode : tester `../../windows/system32/drivers/etc/hosts`, puis lire le fichier de configuration hMailServer et cracker son hash → Cause racine : `file_get_contents` sur un paramètre non validé ; le contenu n'est pas exécuté (file read, pas LFI), mais les fichiers de configuration contiennent des secrets.
+- **0384 perfection** — Signal : formulaire Sinatra/WEBrick avec filtre « Malicious input blocked » sur presque tous les caractères → Méthode : test `%0a$` : le regex ne porte pas sur les nouvelles lignes ; envoyer `0<%= IO.popen('id').readlines() %>` pour obtenir une SSTI ERB → Cause racine : validation par regex sur une seule ligne, suivie d'un rendu ERB de la valeur.
+- **0385 perfection-medium** — Signal : même blocage du calculateur → Méthode : rejouer les requêtes dans Burp, varier le `Content-Type`, l'URL-encoding et ajouter `%0a`, puis tester les listes de payloads SSTI → Cause racine : filtrage trop strict mais contournable par un séparateur de ligne non couvert par l'expression régulière.
+- **0387 boardlight** — Signal : vhost `crm.board.htb`, Dolibarr 17.0.0, identifiants par défaut acceptés → Méthode : créer une page web avec du code PHP malgré le filtre (CVE-2023-30253), puis l'appeler → Cause racine : utilisateur avec droits « créer/modifier une page web » peut injecter du PHP dans le contenu, le filtre de l'application étant contournable.
+- **0388 editorial — SSRF** — Signal : formulaire d'upload qui accepte une URL et bouton « Preview » qui déclenche une requête → Méthode : écouter avec `nc`, confirmer `python-requests`, puis demander `http://127.0.0.1:<port>/api/latest/metadata/messages/authors` → Cause racine : récupération d'URL arbitraire côté serveur sans liste blanche, donnant accès à une API loopback.
+- **0338 sp-entrypoint** — Signal : binaire PIE/canary/NX complet, option « Scan card » qui fait `printf(local_38)` → Méthode : finding l'offset de `local_48` via des `%p`/`%n`, puis écraser la valeur attendue `0xdead1337` pour appeler `open_door()` → Cause racine : format string contrôlé par l'utilisateur (`printf(input)`) permettant lecture/écriture arbitraire sur la pile.
+- **0339 sp-going-deeper** — Signal : binaire sans PIE ni canary, `admin_panel` lit 40 octets dans un buffer plus petit → Méthode : GDB pour mesurer l'offset jusqu'au pointeur de retour, puis renvoyer l'adresse de la branche `system("cat flag*")` en little-endian → Cause racine : `read()` sans borne sur un buffer de pile, et absence de protections (PIE/canary) facilitant le contrôle du flux.
+- **0386 crafty** — Signal : port Minecraft 25565 annonçant la version 1.16.5 → Méthode : se connecter avec un client CLI et envoyer un message de chat contenant `${jndi:ldap://<host>/...}` avec un serveur LDAP/RMI préparé → Cause racine : Log4Shell (CVE-2021-44228) dans Log4j utilisé par Minecraft 1.12–1.16.5.
+- **0313 deterministic** — Signal : fichier de triplets `état valeur état_suivant`, point de départ 69420 et fin 999 → Méthode : `sort -u`, construire un dictionnaire `state → (value, next)`, suivre la chaîne, puis brute-forcer 256 clés XOR d'un octet en cherchant le préfixe `HTB` → Cause racine : automate déterministe dont chaque état ne produit qu'une transition, et chiffrement XOR réversible avec une clé d'un seul octet.
+- **0316 quantum-artifact** — Signal : fichier OpenQASM avec 233 qubits et 232 bits classiques → Méthode : parser les instructions `cx(ii, 232)` ; la présence d'un CX indique que le bit correspondant du secret (traité en ordre inversé) vaut 1 → Cause racine : le circuit encode directement chaque bit dans une porte CNOT contrôlée, sans mécanisme de masquage irréversible.
+- **0321 russian-roulette** — Signal : contrat `pullTrigger` dont la réussite dépend de `blockhash(block.number-1) % 10 == 7` et `isSolved()` teste un solde nul → Méthode : compiler dans Remix pour obtenir l'ABI, se connecter avec `web3.py`, appeler `pullTrigger` en boucle jusqu'au `selfdestruct` → Cause racine : la condition est aléatoire mais rejouable sans coût significatif ; l'objectif est purement l'invocation répétée d'une fonction publique.
+- **0322 lucky-faucet** — Signal : `pragma solidity 0.7.6`, calcul `uint64(randomInt % (upper-upper+1) + lowerBound)` → Méthode : appeler `setBounds` avec une borne basse négative (ex. `-1`) pour que le modulo + cast produise une valeur uint énorme, puis `sendRandomETH` → Cause racine : aucune vérification de débordement/conversion signé→non signé dans Solidity 0.7.x.
+- **0323 funds-secured** — Signal : `CouncilWallet.closeCampaign` itère les signatures sans compteur de réussite et appelle toujours `Crowdfunding.closeCampaign(to)` → Méthode : soumettre des signatures invalides (restaurer `address(0)` est rejeté, mais l'appel final reste accessible), avec `to` = adresse du wallet → Cause racine : le contrôle cryptographique n'est pas un prerequisite de l'action sensible ; `selfdestruct` vide le contrat vers l'adresse choisie.
+- **0325 htb-blockchain-repo** — Signal : dépôt Hardhat avec `contracts/`, `scripts/`, `test/` → Méthode : `npx hardhat node` puis `npx hardhat run scripts/<cas>.js --network localhost` pour rejouer chaque challenge → Cause racine : un environnement local reproductible permet de tester les primitives d'exploitation avant de viser l'instance distante.
+- **0326 confidentiality** — Signal : signature connue récupérée via `usedSignatures(0)` et garde anti-rejeu par comparaison `keccak256(signature)` → Méthode : `deconstructSignature` obtenir `(v,r,s)`, calculer `s' = n - s`, basculer `v` (27↔28), reconstruire avec `constructSignature`, puis rappeler `safeMintWithSignature` → Cause racine : malleabilité ECDSA sur secp256k1 : `(r,s)` et `(r,n-s)` signent le même message, donc le hash de la signature change sans changer l'identité du signataire.
+- **0327 art-of-deception** — Signal : `require(_isAuthorized(Entrant(msg.sender).name()))` puis `lastEntrant = _entrant.name()` → Méthode : déployer un contrat attaquant dont `name()` renvoie successivement un nom autorisé puis « Pandora », appeler `enter()` via Foundry (`forge create`, `cast send`) → Cause racine : l'interface externe est appelée deux fois et l'état dépend du second appel, sans cache ni cohérence entre les deux valeurs.
+- **0328 blockchain-2024 — CryoPod** — Signal : `pods` déclaré `private` mais événement `PodStored(msg.sender, data)` émis à chaque écriture → Méthode : interroger les logs de la transaction, décoder le paramètre `data` en hexadécimal → Cause racine : sur une blockchain tout est public ; un `private` ne masque ni le stockage ni les événements.
+- **0328 blockchain-2024 — ForgottenArtifact** — Signal : `discover` dépend de `block.timestamp`, `block.number` et `msg.sender` de Setup → Méthode : appeler via un contrat dans une transaction séparée (timestamp différent), lire le block number depuis les logs et utiliser l'adresse du Setup comme `msg.sender` → Cause racine : les valeurs de bloc et l'appelant peuvent être rejoués ou inférés depuis un contrat intermédiaire.
+- **0328 blockchain-2024 — FrontierNFT** — Signal : `transferFrom` vérifie `msg.sender == from || isApprovedForAll(...) || msg.sender == getApproved(tokenId)` → Méthode : acheter un NFT puis exploiter la divergence entre les variables utilisées par `isApprovedForAll` et `getApproved` pour satisfaire une branche avec des droits non prévus → Cause racine : les deux fonctions d'approbation lisent des états différents, créant une incohérence d'autorisation.
+- **0341 baby-quick-maffs** — Signal : flag découpé en parts, chaque part chiffrée par `pow(c,2,N)`, avec `remainder` connu et deux chiffrés égaux → Méthode : déduire `m1 = (c - a - remainder²) · (2·remainder)^(-1) mod N`, puis reconstruire `m = m1 + m1 + remainder` et convertir en bytes → Cause racine : le même aléa `m1` est réutilisé dans les partitions ; l'égalité des carrés donne une équation linéaire résoluble modulo N sans factoriser.
+- **0314 triangles** — Signal : `out.csv` contient 6 lignes par caractère (valeur du grille + distance au point, distances entre points) et `grid.csv` donne les valeurs par coordonnées → Méthode : indexer `defaultdict` valeur → coordonnées (nombres complexes `x+1j*y`), croiser les distances pour retrouver le point central → Cause racine : la triangulation publie assez de distances redondantes pour résoudre les coordonnées, donc la position du caractère suivant le secret.
+- **0317 stego-challenges-index** — Signal : dépôt GitHub avec un dossier par challenge stego et tableau difficulté/compétences → Méthode : inventorier les dossiers (Digital Cube, Forest, Massacre, Retro, Senseless Behaviour, Unprintable, Not Art…) pour choisir la technique d'analyse d'image adaptée → Cause racine : index secondaire ; la valeur est dans la classification des techniques (LSB, canaux de couleur, compression), pas dans un exploit unique.
+- **0318 hackerman-stego** — Signal : image JPEG sans texte caché visible et indice « old is hackerman » → Méthode : `stegcracker <image> rockyou.txt` pour trouver la passphrase, puis `steghide extract -sf` et décoder le contenu base64 du fichier extrait → Cause racine : steghide protège une charge utile par une passphrase faible, trouvable par dictionnaire.
+- **0319 hackthebox-stego-repo** — Signal : arborescence `challenges/stego` avec ~20 dossiers → Méthode : utiliser le nom du challenge pour orienter l'outil (ex. Hidden in Colors → canaux RGB, Unprintable → caractères non imprimables) → Cause racine : index de write-ups ; pattern réutilisable = apparier nom du challenge et famille de stéganographie.
+- **0338 sp-entrypoint — Ghidra** — Signal : `printf(local_38)` et comparaison `local_48 == 0xdead1337` dans le main décompilé → Méthode : repérer la variable de validation et le format string, puis calculer l'offset de pile avec `%p` → Cause racine : décompilation révèle une variable d'authentification stockée sur la pile, accessible via le format string.
+- **0339 sp-going-deeper — Ghidra** — Signal : `admin_panel(1,2,3)` et présence de `system("cat flag*")` dans une branche → Méthode : désassembler `admin_panel` sous GDB/GEF pour mesurer l'offset du retour et viser l'adresse de la branche gagnante → Cause racine : fonction privilégiée compilée dans le binaire et adresse fixe (no PIE) → retournabilité directe.
+- **0350 devarea — JAR** — Signal : FTP anonyme avec `employee-service.jar` unique → Méthode : `jadx employee-service.jar`, lire `ServerStarter.java` pour obtenir l'URL du service et la version de CXF → Cause racine : artefacts de build publiés sans authentification exposent la stack et les versions exactes.
+- **0363 jobtwo — VBA** — Signal : page statique demandant des CV `.doc` envoyés à une adresse RH → Méthode : créer un document Word avec `Sub AutoOpen()` qui télécharge et exécute un PowerShell depuis l'hôte attaquant, puis l'envoyer par SMTP → Cause racine : traitement de documents macro-activés reçus par courriel, sans désactivation des macros.
+- **0376 instant — APK** — Signal : APK téléchargeable depuis la page publique → Méthode : `strings` pour les domaines, puis `jadx-gui` sur `LoginActivity` pour retrouver l'URL de login, les paramètres JSON et le JWT codé en dur → Cause racine : secrets d'administration compilés dans le client mobile, donc récupérables par statique.
+- **0386 crafty — plugin** — Signal : shell obtenu sur le serveur Minecraft Windows → Méthode : localiser le JAR du plugin serveur, le décompiler et rechercher les constantes de mot de passe admin → Cause racine : credentials d'administration stockés en clair dans un plugin côté serveur.
+- **0342 helix** — Signal : `sudo -l` autorise `/usr/local/sbin/helix-maint-console` sans mot de passe ; ports locaux 8080/8081/4840 → Méthode : `ssh -L` vers 8081 (HMI) puis `uawrite` via `opcua` pour passer le réacteur en `MAINTENANCE`, activer l'override et ajuster la calibration → Cause racine : la console sudo lit l'état d'un serveur OPC UA qui accepte des écritures non authentifiées : la condition de privilège est pilotable par l'attaquant.
+- **0345 pingpong** — Signal : environnement multi-domaines avec certificats AD CS, gMSA, JEA et trusts → Méthode : BloodHound pour le chemin, abus d'un template de certificat, changement de portée des groupes, récupération du gMSA, sortie de session JEA via PowerShell encodé, RBCD + S4U2Self/S4U2Proxy, `xp_cmdshell` puis GodPotato (`SeImpersonatePrivilege`) → Cause racine : permissions déléguées et relations de confiance cumulées ; chaque réglage isolément « faible » forme une chaîne complète.
+- **0348 logging** — Signal : share `Logs` lisible et `GenericWrite` de `svc_recovery` sur `msa_health$` → Méthode : Certipy Shadow Credentials pour auth par certificat et récupération du hash NTLM ; puis DLL msfvenom dans le ZIP attendu par `UpdateMonitor`, et enfin DNS Kerberos + serveur WSUS fictif avec certificat de staging → Cause racine : secrets dans les logs, permissions AD excessives, répertoire de mise à jour writable par tout utilisateur authentifié et confiance aveugle dans WSUS.
+- **0350 / 0351 devarea — bash hijack** — Signal : `/opt/syswatch/syswatch.sh` lancé en sudo appelle `/usr/bin/bash`, et `/usr/bin/bash` est world-writable → Méthode : sauvegarder le vrai bash, le remplacer par un script qui copie un bash setuid root, exécuter le script sudo, restaurer → Cause racine : binary système writable et script privilégié qui l'invoque par chemin absolu sans vérification d'intégrité.
+- **0359 principal — SSH CA** — Signal : clé privée d'autorité de certification SSH lisible par l'utilisateur de service → Méthode : signer un certificat avec `principal: root`, puis `ssh -i` avec le certificat → Cause racine : le trust d'une CA SSH repose sur une clé privée mal protégée ; le principal n'est pas vérifié hors du certificat.
+- **0360 soulmate — Erlang** — Signal : configuration Erlang avec identifiants codés en dur → Méthode : se connecter au service SSH Erlang, ouvrir la console Erlang qui s'exécute avec les privilèges root → Cause racine : secrets en clair dans la config et console d'administration exposée sans séparation de privilèges.
+- **0361 slonik** — Signal : `/etc/exports` avec `no_subtree_check` et `root_squash` → Méthode : `netexec nfs <ip> --ls /` pour sortir du partage et lire `/etc/shadow`, cracker le hash de `service`, puis redirection SSH vers le socket UNIX PostgreSQL avec `socat`/`ssh -L`, obtenir un shell postgres, enfin abuser du cron de backup → Cause racine : `no_subtree_check` permet de remonter hors du partage ; absence de shell n'empêche pas l'accès à la base via socket ; le cron exécute un utilitaire contrôlable.
+- **0362 bamboo** — Signal : processus root exécute un script situé dans le home de `papercut` → Méthode : écraser ce script après le shell papercut, attendre le prochain cycle root → Cause racine : chemin d'exécution privilégié dans un répertoire appartenant à un utilisateur non privilégié.
+- **0363 jobtwo** — Signal : hMailServer stocke le mot de passe de sa base chiffré avec une clé Blowfish connue → Méthode : déchiffrer la config, dumper les hashes, cracker celui de l'utilisateur avec accès Veeam, puis CVE-2023-27532 pour un shell SYSTEM → Cause racine : chiffrement avec clé statique publique et application de sauvegarde exposée sans authentification suffisante.
+- **0364 imagery** — Signal : sauvegarde `.aes` et utilisateur pouvant exécuter un utilitaire de backup via sudo → Méthode : brute-force du mot de passe pyAesCrypt, cracker un hash de l'ancienne sauvegarde, basculer sur cet utilisateur, puis abuser de l'utilitaire sudo (deux variantes) → Cause racine : chiffrement protégé par un mot de passe faible et script sudo qui laisse contrôler des chemins ou des arguments.
+- **0365 hacknet — cache pickle** — Signal : `FileBasedCache` Django avec répertoire de cache world-writable → Méthode : remplacer un fichier de cache par un pickle malveillant (`__reduce__`) exécuté à la lecture → Cause racine : désérialisation pickle de fichiers dans un répertoire modifiable par tous.
+- **0366 store — Chrome root** — Signal : Chrome tourne en tant que root avec un port de debug ouvert → Méthode : via le shell initial, interagir avec le port DevTools/remote debugging pour exécuter du code dans le processus root → Cause racine : interface de débogage non protégée exposée par un processus privilégié.
+- **0367 signed** — Signal : compte MSSQL local fourni et `xp_dirtree` exécutable → Méthode : `xp_dirtree \\<ip>\share` avec Responder pour capturer le NetNTLMv2 du compte de service, le cracker, forger un silver ticket incluant le RID du groupe IT, puis `OPENROWSET BULK` ou relais NTLM ; variante GodPotato si `SeImpersonatePrivilege` est présent → Cause racine : service SQL qui s'authentifie sur UNC contrôlé, faible mot de passe de compte de service, et tickets de service forgés à partir de son hash.
+- **0368 voleur** — Signal : partage SMB contenant une sauvegarde du home d'un utilisateur, profils DPAPI et instance WSL sur le port 2222 → Méthode : récupérer les blobs DPAPI, les déchiffrer avec le SID/mot de passe de l'utilisateur, utiliser la clé SSH obtenue pour entrer dans WSL, puis lire les hives du registre sauvegardées et dumper le hash admin → Cause racine : secrets chiffrés DPAPI dont la clé de l'utilisateur est récupérable, et hives sauvegardés dans un emplacement accessible depuis WSL.
+- **0369 tombwatcher** — Signal : utilisateur avec accès à la corbeille AD et à un ancien compte ADCS → Méthode : BloodHound → Kerberoasting ciblé, gMSA, ForceChangePassword, shadow credential, restauration depuis `lastKnownParent`, puis ESC15 (CVE-2024-49019) avec Certipy → Cause racine : objets supprimés encore exploitables et autorité de certification non patchée (EKUwu) permettant d'obtenir un certificat d'administrateur.
+- **0370 snapped** — Signal : endpoint `/api/backup` non authentifié qui renvoie les clés de chiffrement dans `X-Backup-Security` (CVE-2026-27944) → Méthode : déchiffrer le ZIP, lire le SQLite, cracker un bcrypt, SSH ; puis snapd 2.63.1 + systemd-tmpfiles : recréer `/tmp/.snap` pendant la fenêtre de race et remplacer `ld-linux-x86-64.so.2` → Cause racine : fuite de clé de backup et interaction entre nettoyage tmpfiles et reconstruction setuid de snap-confine (CVE-2026-3888).
+- **0371 browsed — pycache** — Signal : script sudo important un module Python depuis un répertoire `__pycache__` world-writable → Méthode : compiler un `.pyc` malveillant avec le même nom/header, le placer dans `__pycache__`, exécuter le script sudo → Cause racine : Python recharge le bytecode compilé sans vérifier son origine ni sa correspondance avec la source.
+- **0372 previous — Terraform** — Signal : règle sudo autorise plusieurs formes d'invocation de Terraform → Méthode : utiliser une forme qui accepte un fichier de configuration ou un plugin arbitraire via `-plugin-dir`/chemin contrôlé → Cause racine : sudoers trop large : plusieurs chemins d'exécution dont un permet de charger du code externe.
+- **0373 cicada** — Signal : note RH sur un share invité contenant le mot de passe initial → Méthode : RID cycling (`crackmapexec`/`rpcclient`) pour lister les utilisateurs, pulvérisation du mot de passe, requête LDAP `description` pour un autre compte, puis Backup Operators pour lire SAM/SYSTEM → Cause racine : mot de passe par défaut jamais changé, secrets dans les descriptions LDAP et appartenance à Backup Operators.
+- **0374 sightless — Froxlor** — Signal : Froxlor accessible après SSH sur l'hôte → Méthode : XSS pour obtenir un accès admin, activer FTP, déposer/obtenir une base Keepass contenant la clé SSH root → Cause racine : panneau d'administration vulnérable au XSS et coffre-fort dont la clé est dérivée d'un secret récupérable.
+- **0375 alert — cron** — Signal : root exécute un script PHP via cron et l'un des fichiers importés est writable → Méthode : remplacer l'import par du code PHP exécuté au prochain cycle → Cause racine : fichier inclus dans un script privilégié mais modifiable par un utilisateur non privilégié.
+- **0377 sea** — Signal : même mot de passe réutilisé entre WonderCMS et un site interne → Méthode : après crack du hash CMS, se connecter au site interne et exploiter un champ de commande en root → Cause racine : réutilisation de credentials et paramètre passé à un shell sans assainissement.
+- **0378 / 0379 permx — ACL** — Signal : `/opt/acl.sh` exécutable via sudo et modifie les ACL de fichiers passés en argument → Méthode : créer un lien symbolique vers `/etc/sudoers`, lancer le script avec `rw`, puis éditer le fichier pour ajouter une règle root → Cause racine : le script résout les liens symboliques avant d'appliquer `setfacl`, contournant la protection d'accès au fichier cible.
+- **0380 greenhorn — Depixalate** — Signal : PDF contenant une image de mot de passe pixelisé → Méthode : extraire l'image du PDF puis utiliser Depixalate pour reconstruire le texte → Cause racine : pixellisation appliquée à un rendu de texte avec système de police prévisible, réversible par correspondance de blocs.
+- **0381 iclean — qpdf** — Signal : utilisateur peut lancer `qpdf` via sudo → Méthode : `qpdf --empty <pdf> --add-attachment /etc/shadow -- <out.pdf>` puis lire la pièce jointe avec `qpdf --show-attachment` ou un extracteur → Cause racine : utilitaire sudo autorisé avec des options permettant d'attacher un fichier arbitraire à un document qu'on peut ensuite lire.
+- **0382 headless — chemin relatif** — Signal : script de vérification système root appelle un autre script par chemin relatif → Méthode : placer un script du même nom dans un répertoire précédé dans le `$PATH`/répertoire courant, attendre l'exécution root → Cause racine : invocation non qualifiée depuis un contexte privilégié, donc détournement de résolution de chemin.
+- **0383 mailing** — Signal : configuration hMailServer lisible via traversal et hash d'administrateur cracké → Méthode : se connecter en WinRM avec les identifiants récupérés → Cause racine : fichier de configuration de serveur de messagerie contenant un secret faiblement haché, accessible via une primitive de lecture de fichier.
+- **0384 perfection — hashcat** — Signal : base de hashes avec indice sur le format du mot de passe interne → Méthode : générer des candidats et appliquer des règles `hashcat -r` correspondant au format annoncé → Cause racine : politique de mots de passe prévisible et faible entropie des secrets internes.
+- **0386 crafty — admin** — Signal : mot de passe admin trouvé dans le plugin Minecraft décompilé → Méthode : l'utiliser pour l'interface d'administration du serveur et obtenir l'exécution en tant que compte de service Windows → Cause racine : secret d'administration stocké en clair côté serveur et réutilisé pour une surface d'administration plus large.
+- **0387 boardlight — WM** — Signal : environnement de bureau Enlightenment installé avec une version CVE connue → Méthode : reproduire le PoC manuellement (fichier de configuration/chemin de dessert) pour exécuter des commandes en root → Cause racine : gestionnaire de fenêtres tournant avec des privilèges élevés et traitant des fichiers contrôlés par l'utilisateur.
+- **0388 editorial — GitPython** — Signal : `GitPython==3.1.29` et script sudo qui manipule un dépôt Git contrôlé par l'utilisateur → Méthode : CVE-2022-24439 : nom de dépôt/option `ext::` injecté pour créer un `sh` setuid root dans `/tmp`, puis `sh -p` → Cause racine : GitPython construit une commande git depuis des entrées non fiables et préserve les bits setuid du binaire copié.
+- **0332 htb-challenges-index** — Signal : page d'index catégorielle avec compteurs (AI/ML 1, blockchain 4, coding 6, crypto 94, forensics 30, misc 36, OSINT 6, pwn 58, reversing 39, web 72) → Méthode : cartographier les familles avant de choisir un write-up à étudier → Cause racine : index secondaire ; il oriente la recherche de patterns mais ne contient pas de vulnérabilité exploitable.
+- **0333 hackplayers-writeups** — Signal : README qui précise que les write-ups sont protégés par mot de passe (flags dynamiques depuis 2020) → Méthode : identifier la politique de publication et les dossiers `machines/`, `challenges/`, `endgames/` → Cause racine : dépôt d'index ; pattern = vérifier les conditions d'accès avant d'espérer lire le contenu technique.
+- **0334 hackthebox-challenges** — Signal : dépôt avec dossiers `Crypto`, `Mobile`, `OSINT`, `Reversing`, `Stego` → Méthode : lire l'arborescence pour déduire les familles de challenges couvertes → Cause racine : index ; la valeur réutilisable est la taxinomie des catégories.
+- **0335 writeups-walkthroughs** — Signal : README avec tableau des labs Academy (Information Gathering, Vulnerability Assessment, Web Exploitation, Post-Exploitation…) → Méthode : utiliser ce plan comme checklist de couverture compétences → Cause racine : index pédagogique ; aucun secret ni technique spécifique.
+- **0336 0xrick-categories** — Signal : page de catégories avec 58 write-ups HTB, 8 win-internals, 6 binary-exploitation → Méthode : repérer les séries d'articles (PE format, imports, relocations) pour approfondir une famille → Cause racine : index de blog ; utile pour la veille, pas pour un exploit direct.
+- **0337 zweilosec-writeups** — Signal : documentation GitBook avec machines retirées classées Windows/Linux + indice `.md` et MCP → Méthode : ajouter `.md` à l'URL d'une page pour obtenir une version Markdown lisible par un agent → Cause racine : index de documentation ; pattern réutilisable = préférer la variante texte/Markdown pour l'extraction automatisée.
+- **0343 pingpong-hackindex — AD recon** — Signal : scan montrant Kerberos (88), LDAP (389/636/3268), SMB (445), WinRM (5985) et un décalage d'horloge de ~8 h → Méthode : `timedatectl set-ntp false` puis `ntpdate <DC>`, ajouter `ping.htb dc01.ping.htb` à `/etc/hosts`, examiner les SAN du certificat TLS LDAP → Cause racine : Kerberos exige une horloge synchronisée et une résolution DNS du domaine avant toute demande de ticket ; le writeup reste protégé.
+- **0346 pingpong-toshith** — Signal : story restreinte, description « assumed-breach, multiple AD domains » → Méthode : ne retenir que le thème (movement latéral inter-domaines) → Cause racine : contenu payant/restreint, pas de détail d'exploit vérifiable.
+- **0347 pingpong-vapt** — Signal : article public qui décrit l'Insane box sans donner la solution → Méthode : en tirer la liste des compétences à travailler (AD, trusts, latéral) → Cause racine : article généraliste ; aucune vulnérabilité précise à extraire.
+- **0312 replacement** — Signal : service de coding en ligne acceptant C, C++, Python, Rust → Méthode : `*str.replace(a,b)` en Python, `std::replace` en C++, boucle char par char en C, `str::replace` en Rust → Cause racine : exercice de programmation, pas une faille ; pattern = choisir la primitive de remplacement de la langue.
+- **0329 sigma-technology** — Signal : site qui autorise de modifier 5 pixels d'une image 32×32 classée par un modèle TensorFlow → Méthode : charger `sigmanet.h5`, tester des couleurs/positions, conserver celles qui augmentent la confiance de la classe cible, itérer jusqu'à ce qu'elle devienne le max, puis couvrir toutes les classes requises → Cause racine : modèle vulnérable aux exemples adverses ; la décision change pour des perturbations minuscules.
+- **0340 a-nightmare-on-math-street** — Signal : serveur annonce 500 questions avec addition avant multiplication → Méthode : évaluer d'abord les parenthèses les plus internes, réduire toutes les additions, puis les produits ; astuce alternative : réécrire l'expression pour que l'`eval` Python produise l'ordre inversé → Cause racine : grammaire arithmétique modifiée ; la solution est une réimplémentation de la précédence, pas un exploit.
+- **0344 / 0349 writeups verrouillés** — Signal : page qui demande un abonnement ou le « secret » du site → Méthode : ne pas tenter de contourner le paywall ; ne retenir que le titre et la cible (PingPong, Logging) → Cause racine : contenu non public, aucune information technique exploitable.
+- **0385 perfection-medium** — Signal : write-up qui documente les essais infructueux (Snyk, robots.txt, types MIME, encodage) avant la réussite → Méthode : garder les tentatives comme liste de négatifs et se concentrer sur le changement de `Content-Type` + newline qui a fait réagir l'application → Cause racine : apprentissage par élimination ; le signal exploitable reste le filtre de regex contourné par `%0a`.
+- **Signal** : formulaire n'envoie que 2 champs mais l'API accepte d'autres clés ; champ `role` filtré → **Méthode** : intercepter la requête de sauvegarde et ajouter `role=admin` ; si un filtre bloque le mot, insérer un newline/commentaire dans le nom du paramètre ou une charge SQLi (`0390`, `0404`) → **Cause racine** : liaison automatique de tous les paramètres au modèle (mass assignment) et filtre de type liste noire.
+- **Signal** : endpoint de dashboard qui accepte une requête SQL brute (`rawSql`, datasource Postgres) → **Méthode** : `CREATE TABLE cmd_exec(cmd_output text);` puis `COPY ... FROM PROGRAM '<cmd>'` (CVE-2019-9193), shell base64 pour éviter les caractères rejetés (`0392`, `0393`, `0394`) → **Cause racine** : exposition de requêtes SQL arbitraires avec un compte DB disposant de privilèges superutilisateur.
+- **Signal** : chaîne contrôlée par l'attaquant réaffichée par un moteur de templates (Jinja2/Flask, Thymeleaf/Spring Boot, Nunchucks/Express) → **Méthode** : tester `${{<%[%'"}}%` / `{{7*7}}` / `#{7*7}`, puis escalader en `{{ namespace.__init__.__globals__.os.popen(...) }}`, `{{ request.application.__globals__.__builtins__.__import__('os')... }}` ou `${T(java.lang.Runtime).getRuntime().exec(...)}` ; encoder la commande en base64 (`0395`, `0396`, `0397`, `0398`, `0401`) → **Cause racine** : rendu de données non fiables comme expression de template.
+- **Signal** : paramètre passé à une commande système (`nsupdate`, `exec`, `os.system`, script de ping) → **Méthode** : tester `;id`, `$(...)`, `|` ; si la sortie n'est pas visible, mesurer un délai (ex. `filetype` qui met 6 s) ; contourner les filtres de caractères en écrivant la charge dans un fichier puis en exécutant ce fichier (`0399`, `0401`, `0411`, `0415`, `0455`) → **Cause racine** : interpolation directe d'entrée utilisateur dans un shell.
+- **Signal** : IDs séquentiels dans une URL (`/data/5`, `/documents/100`, `/capture?id=`) → **Méthode** : boucler sur les IDs et télécharger chaque objet ; analyser les PCAP récupérés avec Wireshark (follow TCP stream) pour lire des creds en clair (`0391`, `0412`, `0413`, `0414`) → **Cause racine** : absence de contrôle d'autorisation au niveau objet (IDOR) et usage de protocoles non chiffrés.
+- **Signal** : paramètre `file=`, `page=`, `ebookdownloadurl=`, chemin encodé en base64 dans `get_file.php` → **Méthode** : `../../../../etc/passwd`, `/proc/self/cmdline`, `php://filter/convert.base64-encode/resource=<page>` ; lire le code source, les configs et la liste des process (`0390`, `0394`, `0400`, `0402`, `0404`, `0427`, `0430`, `0466`) → **Cause racine** : concaténation de chemin non normalisée et aucune liste d'autorisation.
+- **Signal** : login qui renvoie 302 vers `/login.php` mais dont le corps contient encore la page protégée → **Méthode** : intercepter la réponse dans Burp, supprimer/remplacer le `Location`, récupérer le contenu et le code source du site (backup ZIP) (`0411`) → **Cause racine** : `header('Location: ...')` sans `exit()` (execute-after-redirect).
+- **Signal** : temps de réponse sensiblement plus long pour un username existant (hash du mot de passe seulement si l'utilisateur existe) → **Méthode** : chronométrer chaque candidat, puis attaquer le mot de passe de l'utilisateur confirmé (`0404`) → **Cause racine** : chemin de calcul de hash conditionnel révélant l'existence du compte (timing side-channel).
+- **Signal** : champ URL/URL distante récupérée par le serveur ; liste noire de termes (`127.0.0.1`, `localhost`, `ftp`) → **Méthode** : héberger une page sur sa machine qui redirige (`302`) vers la cible interne ; enchaîner les redirections pour atteindre l'admin puis `ftp://127.0.0.1/.ssh/` (`0408`, `0417`, `0418`, `0419`) → **Cause racine** : filtre sur la chaîne d'URL au lieu de l'adresse résolue et suivi automatique des redirections.
+- **Signal** : formulaire de login parlant à MongoDB/NoSQL, corps JSON ou form-data → **Méthode** : `username[$ne]=x&password[$ne]=x` pour bypass ; `password[$regex]=^x.*` pour extraire caractère par caractère (`0451`) → **Cause racine** : opérateurs du query document passés directement depuis l'entrée utilisateur.
+- **Signal** : objet sérialisé dans un cookie/header/token (`Bearer`, `APP_KEY` leaks, DLL .NET, Jackson) → **Méthode** : générer le gadget avec ysoserial.net (`WindowsIdentity` + `Json.Net`), phpggc ou un payload Jackson ; récupérer la clé de signature dans une page debug ou `local.xml` (`0400`, `0409`, `0423`, `0424`, `0452`) → **Cause racine** : désérialisation de données non fiables, avec clé secrète exposée.
+- **Signal** : version applicative identifiée (Bludit 3.9.x, Drupal 7.55, OpenNetAdmin 18.1.1, Webmin 1.910, Pandora 742, Magento 1.9, OpenEMR, WordPress 5.2.3, SeedDMS 5.1.x) → **Méthode** : `searchsploit` / Exploit-DB, adapter le script (souvent un webshell ou une création d'admin) (`0403`, `0405`, `0406`, `0407`, `0416`, `0420`, `0431`, `0434`, `0437`, `0461`, `0465`) → **Cause racine** : logiciel non patché dont la CVE est publique.
+- **Signal** : limite de tentatives par IP (CMS Bludit) → **Méthode** : faire varier `X-Forwarded-For` à chaque requête ; conserver un CSRF valide (`0431`, `0432`, `0433`) → **Cause racine** : rate-limit basé sur un header contrôlé par le client.
+- **Signal** : upload d'image avec contrôle de l'extension uniquement sur le dernier suffixe + configuration Apache `AddHandler` → **Méthode** : injecting du PHP dans un vrai PNG/JPG (exiftool `-Comment=...`) et nommer `shell.php.png` (`0435`, `0456`, `0457`, `0458`, `0459`, `0460`) → **Cause racine** : validation d'extension incomplète associée à un handler serveur qui exécute n'importe quel segment `.php`.
+- **Signal** : fichier déposé dans un emplacement temporaire avant validation d'extension (Bludit) → **Méthode** : upload du `.php`, puis upload d'un `.htaccess` qui désactive `RewriteEngine`, puis appel direct (`0431`, `0432`, `0433`) → **Cause racine** : ordre des opérations : stockage puis contrôle.
+- **Signal** : endpoint d'upload accessible sans session ou sans filtre (Voting System, Pandora admin, SeedDMS) → **Méthode** : upload direct d'un webshell PHP ; viser le chemin public connu (`/data/1048576/<id>/1.php`, `/image/...`) (`0406`, `0407`, `0416`, `0417`, `0418`, `0419`) → **Cause racine** : aucune validation d'authentification, d'extension ou de type MIME.
+- **Signal** : leakage de version ou de secrets dans `robots.txt`, `CHANGELOG.txt`, commentaires HTML, fichiers `.js`, `.env`, dépôt SVN/Git, discussion Mattermost → **Méthode** : récupérer la ressource, identifier version/creds, réutiliser sur SSH/BBDD (`0399`, `0405`, `0410`, `0420`, `0422`, `0425`, `0434`, `0436`, `0462`) → **Cause racine** : secrets et métadonnées exposés dans des ressources publiques.
+- **Signal** : `?static=1` sur un WordPress mélangeant brouillons et articles publiés → **Méthode** : lire les brouillons non authentifiés (CVE-2019-17671) pour trouver l'URL d'inscription d'un autre service (`0405`) → **Cause racine** : défaut de contrôle d'état dans la boucle d'affichage des posts.
+- **Signal** : erreur Java avec stack trace `com.fasterxml.jackson...` sur un validateur JSON → **Méthode** : exploiter une CVE de désérialisation connue (CVE-2019-12384) avec un payload de gadget (`0423`) → **Cause racine** : bibliothèque vulnérable + message d'erreur verbeux.
+- **Signal** : endpoint admin accessible uniquement depuis localhost, port interne non exposé → **Méthode** : `ssh -L` / chisel pour forwarder le port local puis utiliser l'interface (`0407`, `0437`, `0441`, `0442`) → **Cause racine** : services d'administration exposés sur l'interface loopback sans contrôle d'accès applicatif.
+- **Signal** : règle sudo avec `SETENV` sur un script appelant Perl/Python ou un binaire ouvrant une URL → **Méthode** : passer `PERL5LIB`, `PYTHONPATH`, `http_proxy` (interception Burp → XXE) ou `LD_PRELOAD` sur la ligne de commande sudo (`0390`, `0436`) → **Cause racine** : variables d'environnement contrôlées par l'utilisateur transmises à un processus privilégié.
+- **Signal** : script sudo ou binaire SUID appelle une commande sans chemin absolu (`find`, `cp`, `popen("lshw -short")`, backup) → **Méthode** : créer un exécutable malveillant portant ce nom dans un répertoire writable placé en tête de PATH (`0399`, `0406`, `0407`, `0411`, `0435`) → **Cause racine** : résolution PATH non contrôlée dans un contexte privilégié.
+- **Signal** : `sudo journalctl` autorisé → **Méthode** : réduire la hauteur du terminal (`stty rows`) pour forcer le pager `less`, puis taper `!/bin/sh` (`0443`, `0444`, `0445`) → **Cause racine** : le pager hérite des privilèges et permet d'exécuter une commande shell (GTFOBins).
+- **Signal** : sudo sur un éditeur (`nano`, `vi`) → **Méthode** : GTFObins — `reset; sh 1>&0 2>&0` dans nano, ou `:set shell=/bin/sh` puis `:shell` dans vi (`0437`, `0438`, `0439`, `0440`, `0441`, `0442`, `0461`, `0462`, `0463`, `0464`, `0465`) → **Cause racine** : fonction d'échappement shell intégrée à l'éditeur, exécutée avec les droits sudo.
+- **Signal** : sudo sur un outil interactif (`msfconsole`, `dotnet`, `ansible-playbook`, `composer`) → **Méthode** : utiliser la commande `shell` de msfconsole, un assembly/.dll arbitraire, un playbook ou un plugin Composer contrôlé (`0400`, `0410`, `0421`, `0424`) → **Cause racine** : l'outil privilégié exécute du code fourni par l'utilisateur.
+- **Signal** : `pspy` montre un cron root exécutant un script/fichier world-writable (YAML de simulateur, `lib.rs`, `os.py`, timer systemd, wildcard `cp`) → **Méthode** : modifier le fichier ou créer un fichier dont le nom ressemble à une option (`--...`) pour injection dans `cp .version * ...` (`0392`, `0393`, `0394`, `0395`, `0397`, `0415`, `0423`, `0446` bis, `0466`, `0467`) → **Cause racine** : code exécuté par root dans un chemin modifiable par un utilisateur ; expansion de wildcard non protégée par `--`.
+- **Signal** : utilisateur membre de `docker` ou `lxd` → **Méthode** : lancer un conteneur privilégié avec la racine hôte montée, puis lire/écrire `/root` (`0434`, `0427`, `0428`, `0429`, `0430`) → **Cause racine** : appartenance à ces groupes équivaut à un accès root sur l'hôte.
+- **Signal** : binaire SUID inhabituel (`jjs`, `bash -p`, `monitor.sh`, `sysinfo`, `pandora_backup`) → **Méthode** : consulter GTFOBins, remplacer une bibliothèque chargée, ou exploiter une capacité de lecture de fichier (`0390`, `0392`, `0410`, `0435`, `0451`) → **Cause racine** : bit SUID sur un binaire offrant une primitive de lecture/exécution non prévue.
+- **Signal** : `getcap -r /` révèle `cap_setuid` sur python3 → **Méthode** : `python3 -c 'import os; os.setuid(0); os.system("/bin/bash")'` (`0412`, `0413`, `0414`) → **Cause racine** : capacité Linux excessive accordée à un interpréteur.
+- **Signal** : binaire setuid protégé par AppArmor → **Méthode** : l'invoquer via un script avec shebang (`#!/usr/bin/perl`) ; le profil ne s'applique pas à l'interpréteur ainsi lancé (`0401`) → **Cause racine** : profile AppArmor lié au chemin du binaire et non à l'exécution via shebang.
+- **Signal** : binaire setuid `firejail` + session déjà jailée → **Méthode** : exploiter CVE-2022-31214 pour sortir du sandbox et devenir root (`0395`, `0397`) → **Cause racine** : vulnérabilité de privilège dans le sandbox setuid.
+- **Signal** : sauvegarde ou dépôt avec mots de passe, fichier `.htpasswd`, config DB, `.env`, clé SSH chiffrée → **Méthode** : crack hors-ligne (hashcat/john/ssh2john/fcrackzip) puis réutiliser le mot de passe sur SSH/su/un autre service (`0391`, `0402`, `0403`, `0405`, `0406`, `0411`, `0420`, `0422`, `0427`, `0433`, `0439`, `0443`, `0446`, `0450`) → **Cause racine** : réutilisation de mots de passe et secrets stockés dans des fichiers lisibles.
+- **Signal** : champ `authorized_keys` de root ciblé par un service root (script de téléchargement, Redis) → **Méthode** : écraser/ajouter sa clé publique puis se connecter en root (`0404`, `0446`, `0447`, `0448`, `0450`) → **Cause racine** : primitive d'écriture de fichier dans un service privilégié sans contrôle du chemin.
+- **Signal** : session `screen` root en mode multiuser → **Méthode** : `screen -x` pour attacher la session existante (`0402`) → **Cause racine** : mode multiutilisateur activé sans ACL.
+- **Signal** : registre Windows `AlwaysInstallElevated=1` → **Méthode** : générer un `.msi` malveillant (msfvenom) et l'installer ; il s'exécute en tant que `NT AUTHORITY\SYSTEM` (`0417`, `0418`, `0419`) → **Cause racine** : stratégie Windows autorisant l'installation MSI par n'importe quel utilisateur avec élévation.
+- **Signal** : SeImpersonatePrivilege sur un compte IIS → **Méthode** : RoguePotato avec tunnel TCP 135 (`0425`) → **Cause racine** : privilège d'emprunt d'identité accessible à un compte de service.
+- **Signal** : binaire SUID appartenant à un groupe utiliseur (`systemctl` pour `pepper`) → **Méthode** : créer un service systemd malveillant puis le démarrer via le binaire (`0455`) → **Cause racine** : privilège d'administration systemd délégué via SUID à un groupe non root.
+- **Signal** : config Logstash lisible avec plugin `exec` et chemin de log writable → **Méthode** : écrire une ligne `Ejecutar comando: <cmd>` dans le fichier surveillé (`0454`) → **Cause racine** : pipeline d'ingestion exécutant des commandes à partir de données de log non fiables.
+- **Signal** : `sshd_config` contient `DenyUsers` mais `su` fonctionne → **Méthode** : passer par `su <user>` depuis un shell existant (`0446`, `0448`) → **Cause racine** : la restriction ne s'applique qu'à SSH, pas au changement d'utilisateur local.
+- **Signal** : port gdbserver écoute (souvent découvert via `/proc/<pid>/cmdline`) → **Méthode** : `gdb`, `target extended-remote <ip>:<port>`, `remote put rev.elf /dev/shm/...`, exécuter l'ELF (`0402`) → **Cause racine** : débogueur distant non authentifié acceptant l'upload et l'exécution de code arbitraire.
+- **Signal** : service local vulnérable (CloudMe) inaccessible depuis l'extérieur → **Méthode** : tunnel inverse chisel, remplacer le shellcode calc par un reverse shell dans l'exploit public (`0426`) → **Cause racine** : débordement de mémoire (copie sans borne) dans un service qui s'exécute avec des privilèges supérieurs.
+- **Signal** : binaire SUID plante sur une longue entrée ; NX + ASLR actifs (x64) → **Méthode** : gdb/PEDA, calcul de l'offset, retour vers PLT/GOT (ret2plt), déclencher une seconde overflow sans redémarrer le processus pour conserver l'adresse de `main` (`0453`) → **Cause racine** : absence de vérification de longueur dans un programme privilégié.
+- **Signal** : charge utile bloquée par Defender → **Méthode** : héberger le shell sur un serveur HTTP et le charger via la primitive RCE, ou modifier le shellcode (`0426`) → **Cause racine** : signature d'antivirus sur les payloads locaux.
+- **Signal** : hash IPMI RAKP récupéré via UDP/623 → **Méthode** : `auxiliary/scanner/ipmi/ipmi_dumphashes` puis hashcat mode 7300 avec `--user` (`0403`) → **Cause racine** : le protocole IPMI 2.0 envoie un hash salé du mot de passe avant authentification, permettant un cracking hors-ligne.
+- **Signal** : hash dans une config (Drupal/Joomla/Django/SHA512), clé SSH chiffrée, archive ZIP/7z protégée → **Méthode** : identifier le format via les exemples hashcat, utiliser john/hashcat/fcrackzip/ssh2john, avec règles de mutation trouvées dans les discussions internes (`0405`, `0420`, `0422`, `0427`, `0433`, `0439`, `0446`, `0450`) → **Cause racine** : mots de passe faibles ou réutilisés et absence de protection des fichiers de secrets.
+- **Signal** : PCAP téléchargé via IDOR → **Méthode** : Wireshark, "Follow TCP stream", extraire les identifiants FTP en clair puis les tester en SSH (`0412`, `0413`, `0414`) → **Cause racine** : protocole d'authentification en clair et capture accessible.
+- **Signal** : reverse shell bloqué par SELinux → **Méthode** : lire `/var/log/audit/audit.log` (AVC denied) pour comprendre le blocage, puis passer par un terminal légitime (Cockpit) (`0416`) → **Cause racine** : politique SELinux en mode enforce qui interdit l'exécution depuis le contexte du webshell.
+- **Signal** : listing de process (`ps`, `/proc/<pid>/cmdline`) révélant un port caché ou des creds en arguments → **Méthode** : lire `/proc/*/cmdline`, puis cibler le service (gdbserver, script `host_check`) (`0402`, `0406`) → **Cause racine** : secrets et services sensibles visibles dans la table des process.
+- **Signal** : DLL .NET récupérée par traversée de fichier → **Méthode** : décompiler (ILSpy/dnSpy), repérer la classe de désérialisation JSON et les getters/setters déclenchés (`0400`) → **Cause racine** : objets désérialisés depuis un canal non fiable avec propriétés à effets de bord.
+- **Signal** : application tierce installée (Sync2Ftp, FileZilla Server) → **Méthode** : lire sa config, inverser le format de mot de passe ou modifier le compte admin via l'interface d'administration locale (`0452`) → **Cause racine** : secrets stockés en clair/réversibles dans la configuration.
+- **Signal** : image JPG générée avec métadonnées contrôlées → **Méthode** : injecter un chemin de traversal dans EXIF pour faire charger un XML externe (XXE) par le parseur root (`0398`) → **Cause racine** : métadonnées non validées utilisées comme chemin de fichier puis analyse XML avec entités externes actives.
+- **Signal** : certificat TLS avec CN/SAN révélant un domaine interne (`staging.love.htb`, `friendzone.red`, `kiosk.jupiter.htb`, `hms.htb`) → **Méthode** : l'ajouter à `/etc/hosts`, fuzzer les vhosts (`ffuf`/`wfuzz`) (`0392`, `0407`, `0410`, `0417`, `0419`, `0434`, `0466`) → **Cause racine** : noms internes divulgués dans les certificats et les en-têtes.
+- **Signal** : dépôt SVN/Git accessible anonymement → **Méthode** : `svn checkout`, chercher des scripts PowerShell avec creds en dur, historique de commits et configs (`0410`, `0425`) → **Cause racine** : contrôle d'accès absent sur le dépôt et secrets versionnés.
+- **Signal** : partage SMB avec session null/guest → **Méthode** : `smbclient -N`, énumérer les partages (`/general`, `/Development`), lire les fichiers de creds et y déposer un webshell (`0466`, `0467`) → **Cause racine** : partage accessible sans authentification avec droits d'écriture.
+- **Signal** : index Elasticsearch accessible → **Méthode** : dump des documents (`/_search`), chercher des identifiants dans les champs (`0454`) → **Cause racine** : exposition d'une base de données de logs sans authentification.
+- **Signal** : replay de session de debug / logs `strace` accessibles → **Méthode** : récupérer la clé privée lue par le processus pendant la session (`0415`) → **Cause racine** : traces de débogage contenant des secrets laissées sur l'hôte.
+- **Signal** : auth relying on a token check using `strcmp(md5(...), ...)` with a loose comparison or predictable value → **Méthode** : injecter un type/valeur contournant la comparaison (`0390` diagnostic.php) → **Cause racine** : comparaison non stricte et secret prévisible.
+- **Signal** : service de chat interne contenant des instructions de cracking ou des creds → **Méthode** : récupérer les échanges, appliquer les règles hashcat mentionnées (`0422`) → **Cause racine** : fuite d'informations dans un canal de collaboration interne.
+- **Signal** : session Jupyter/xdebug/Werkzeug exposée → **Méthode** : récupérer le token dans les fichiers de log (`/opt/solar-flares`), exécuter du Python dans le notebook ou la console debugger (`0392`, `0393`, `0394`, `0453`) → **Cause racine** : outil de debug laissé actif avec des secrets dans les logs.
+- `Header/version logiciel précis (PHP/8.1.0-dev, Grafana 8.2.0, Joomla 4.2.6, pdfkit 0.8.6, Searchor < 2.4.2) → identifier le CVE/backdoor puis reproduire le PoC avec payload minimal → version non patchée/backdoor ou dépendance vulnérable exposée`
+- `Formulaire/XML encodé en base64 → décoder, conserver la structure XML puis injecter ENTITY SYSTEM `file://`/`php://filter` → parseur XML non sécurisé permet lecture de fichiers/PHP source`
+- `Upload d'avatar/media filtré uniquement côté client → intercept requête et remplacer extension/fichier → validation serveur absente ou contournable`
+- `Paramètre de vue/include (`page`, `pagename`, `file`) → tester traversal `....//`, log/mail poisoning et inclusion de clés SSH → normalisation de chemin insuffisante et fichiers contrôlés inclus`
+- `Contenu utilisateur affiché dans une page dynamique → tester `{{7*7}}`/Twig puis escalader vers gadget RCE → template évalué avec objets non fiables`
+- `Endpoint `.bak`, `.git/`, backup ZIP ou GitWeb public → récupérer source/config puis extraire credentials et chemins → secrets et code interne exposés`
+- `Cookie Flask signé + message "invalid user" vs "invalid password" → `flask-unsign` avec wordlist puis forger cookie admin → secret de signature faible et oracle d'énumération`
+- `Champ login/POST simple → tester SQLi/classique puis UNION/time-based avec sqlmap → requêtes SQL concaténées sans préparation`
+- `Corps JSON avec champs username/password → tester `$ne`, `$regex` et opérateurs NoSQL → requêtes NoSQL construites depuis objets contrôlés`
+- `Données sérialisées acceptées (arepo, RedisCacheStore, JS stored username) → forger objet avec gadget `__destruct`/ERB/DeprecatedInstanceVariableProxy → désérialisation de données non fiables`
+- `Formulaire YAML/Java → payload `ScriptEngineManager` + `URLClassLoader` + JAR distant → parser YAML instancie des classes arbitraires`
+- `Fonctionnalité qui appelle commande externe (curl/ssh/docker) → injecter via username/hostname/URL puis écrire script intermediates → concaténation de commandes et métacaractères insuffisamment filtrés`
+- `PDF généré à partir de HTML contrôlé → abuser tag de lecture de fichier / metadata → bibliothèque de rendu autorise include local`
+- `SQLi avec `LOAD_FILE` et fichier de config nginx/apache → extraire path puis LFI seconde application → lecture DB non restreinte et configuration exposée`
+- `Publicité "Fail2Ban" ou "ne pas brute forcer" → éviter force brute et chercher leaks/IDOR/logic bugs → indication de design sur mécanisme de défense`
+- `Service IRC version 3.2.8.1 → exécuter backdoor connu puis chercher secret dans backup/steghide → version compromise/distribuée avec porte dérobée`
+- `Tomcat manager avec credentials par défaut → upload WAR reverse shell → interface d'administration exposée et credentials faibles`
+- `JetDirect/PRET + fichier de tâche chiffré → dump mémoire imprimante, extraire clé AES et IV décalé, décrypter PDF → secrets de chiffrement laissés en mémoire`
+- `Protocole gRPC/binaire personnalisé → générer client protobuf, envoyer payload base64/pickle et provoquer fetch URL → SSRF interne via service non durci`
+- `Apache Solr interne non exposé → utiliser SSRF+gopher POST puis Velocity template RCE en aveugle → service interne accessible via relay non filtré`
+- `AChat UDP 9256 → exploit SEH, encoder badchars et migrer processus → validation de longueur/absence de stack protection`
+- `Setuid binaire custom qui exécute commande avec entrée utilisateur → newline/token break puis ret2libc si pile exécutable → privilèges excessifs et validation incomplète`
+- `Vim swap file `.swp` → `strings -el`/vim -r puis reconstruire code d'authentification → fichiers temporaires éditeur oubliés`
+- `OpenBSD check_auth vulnérable → username spécial permettant contournement → comparaison de chaîne/auth parsing défectueux`
+- `Python `eval` surSearchor CLI → fermer chaîne puis `__import__('os').system(...)` → evaluation directe de code contrôlé`
+- `Fichier PNG uploadé + root binwalk scan → CVE-2022-4510 arbitrary write via nom de fichier → outil d'analyse exécuté en root sur entrée attaquant`
+- `KeePass dump + motif `●●x` en mémoire → keepass-password-dumper CVE-2023-32784 → buffers UI masqués conservés en mémoire claire`
+- `Hash accessible (PBKDF2 Gogs, bcrypt WordPress, MD5 non salé, GPG Passpie, VNC fixed-key) → convertir au format john/hashcat ou rejouer algo de déchiffrement → secret faible/réutilisé ou chiffrement réversible mal configuré`
+- `Fichier chiffré EncFS/PST/MDB/RT avec indice de mot de passe → crack offline ou clé fixe connue → secret dérivé de source faiblement protégée`
+- `Secret obfusqué par base64 répété ou registre VNC → décoder itérativement/déchiffrer avec clé connue → obscurcissement confondu avec protection`
+- `Dump mémoire KeePass → recherche motifs de masquage caractère par caractère → récupération partielle du master password via UI masks`
+- `Ligne commentée dans backup source écrivant credentials dans fichier `.log...` → curl direct sur log oublié → persistance de credential logging désactivé mais fichier restant`
+- `Timestamps avec parties fractionnaires ≠ installation package → comparer binaire original et modifié avec Ghidra Version Tracking → patch persistence (PAM backdoor)`
+- `Archive ZIP avec memory dump et KDBX → extraire chaînes, reconstruire master password puis ouvrir vault → dump contient artefacts de saisie`
+- `.git/` accessible en HTTP → git-dumper puis checkout → historique et fichiers supprimés exposés`
+- `Binaire Go non stripped avec références mémoire → identifier pointer+length puis lire chaînes dans Ghidra → valeurs codées en dur récupérables`
+- `DB lisible par serveur web → sqlite3/duckdb extraire users et tokens → stockage de secrets en clair dans base`
+- `Deux versions de `pam_unix.so` → Version Tracking correlators puis diff fonction modifiée → ajout de backdoor dans bibliothèque système`
+- `Binaire Go compilé avec symboles → retrouver globals pointeur/longueur puis reconstruire string/creds → absence de stripping et secrets en dur`
+- `Fichier `.wasm` exécuté par sudo Go → wasm2wat/wasm-decompile puis modifier export pour renvoyer 1 → logique de validation dans bytecode expose chemin de commande root`
+- `JAR Spring Boot / plugin Joomla / binaire C++ → unzip/strings -el/objdump puis rechercher endpoints et secrets → artefacts de build livrés avec trop d'informations`
+- `Membre du groupe adm peut lire /var/log/apache2 → chercher backup/reset link/password reuse → secrets de reset/logged credentials dans fichiers journal`
+- `sudo NOPASSWD script root illisible → exécuter avec args valides puis inspecter actions (docker-inspect, full-checkup) → privilège sudo trop large et/fichiers relatifs contrôlables`
+- `Script root appelle `./full-checkup.sh` depuis cwd maîtrisable → déposer script malveillant puis SetUID → relative path dans commande sudo`
+- `Cron root exécute script ou `find -exec gnuplot {}` dans dossier writable → déposer `.plt` avec `system("...")` → filesystem permissions et exécution automatique non fiable`
+- `Cron root lit/copie fichiers dans /var/backups /tmp → race ou symlink sur fichier temporaire/MOTD → TOCTOU et fichiers prévisibles`
+- `Writable `/etc/bash_completion.d`, `/etc/update-motd.d`, `/etc/fail2ban/action.d`, `/etc/consul.d/config.d` → injecter code puis déclencher login/restart/reload → configuration exécutable par root accessible à utilisateur non root`
+- `DnsAdmins + dnscmd /serverlevelplugindll → DLL malveillante via SMB → service système charge DLL non signée`
+- `Groupe debug peut exécuter gdb avec `cap_sys_ptrace+ep` → attacher processus root puis injecter shellcode → capability excessive sur binaire de debug`
+- `Redis auth récupéré dans binaire → Lua sandbox escape `package.loadlib` → command execution as root → sandbox Lua mal isolé dans paquet Debian`
+- `IPython démarré par root dans cwd partagé → CVE-2022-21699 startup script → fichiers de configuration exécutés depuis répertoire non fiable`
+- `MySQL tourne en root/plugins dir writable → écrire UDF .so puis CREATE FUNCTION → extension native exécutée avec privilèges DB serveur`
+- `Docker CLI accessible + socket montage filesystem → `docker run -v /:/host` puis chroot → isolement container absent/mauvais mount`
+- `sudo ssh * → abuser `-o ProxyCommand=...` → option exécutée par client avant connexion avec privilèges sudo`
+- `sudo knife/chef/ruby → `knife exec -E 'exec "/bin/sh"'` → binaire allowlist conservant interpréteur Ruby`
+- `Tuple/setuid script créé via root-run copy → exécuter avec `-p` pour conserver euid → copies root avec bits SUID et sans drop privs`
+- `Sudo wget --output-document ou shell script root → écraser fichier exécuté/cron puis race → paramètres sudo trop permissifs`
+- `Nmap montre port 53/TCP → `dig AXFR` puis fuzz Host header → sous-domaines internes/admin`
+- `Vhost fuzz avec wfuzz/ffuf et filtre sur taille par défaut → révéler un nouveau sous-domaine → virtual host routing non documenté`
+- `Site public avec nom de domaine → chercher repo GitHub/GitWeb/Gitea et public API config → code/version/credentials exposés`
+- `Metadata PDF/X-Powered-By/page footer → identifier library exacte puis chercher CVE → information disclosure de version`
+- `Commentaires HTML et notes utilisateur → utiliser comme indice de chemin/wordlist → information laissée dans contenu public`
+- `Adresse email/domaine dans page → username enumeration SMTP/VRFY/LDAP/RPC → service d'annuaire trop bavard`
+- `Credentials par défaut (RT root/<password>, Tomcat manager, Splunk, OpenKeyS) → tester immédiatement avant attaques complexes → installation non durcie`
+- `Mot de passe dans profil ticket, description AD, transcript PowerShell ou note → réutilisation cross-service → secret stocké en clair dans outils collaboratifs`
+- `Anonymous FTP/SMB/RSync → télécharger archives, DB, configs puis crack/decrypt → partage de fichiers mal sécurisé`
+- `Firewall sortant bloqué (reverse shell échoue) → webshell/forward shell, exfil via HTTP existant, ou lecture directe → contrôle réseau restrictif mais canaux applicatifs autorisés`
+- `Clé SSH privée dans notes/home/share → ssh -i puis conversion PuTTY→OpenSSH → clé privée stockée avec matériel de support`
+- `Valeur de hash dans fichier web lisible → crack offline puis credential stuffing SSH/FTP/WinRM → réutilisation de mot de passe`
+- `Service interne filtré (3000, 9100, 8983, 8500) → SSRF/redirect/proxy tunnel puis exploiter service → segmentation réseau contournable via application`
+- `Mail log /var/log/mail.log ou /dev/shm fichier temporaire → poison avec payload PHP ou récupérer clé avant nettoyage → fichier contrôlé inclus par application ou cycle de vie prévisible`
+- `Page CMS connue avec version précise (Craft CMS, mojoPortal, Pluck, Bludit, Ghost) → chercher CVE/default creds puis reproduire un PoC minimal → installation non patchée ou credentials par défaut non changés`
+- `Erreur ou comportement anormal sur champ JSON/URL unique → tester injection SQL avec tamper unicode/encodage puis sqlmap manuel → requête construite par concaténation et WAF comparant la forme brute`
+- `Fichier uploadé avec extension bloquée → encapsuler dans ZIP puis utiliser la fonction d'extraction ou copier/renommer via requête interceptée → contrôle d'extension appliqué seulement au nom d'origine et non au contenu extrait`
+- `Endpoint de téléchargement ou chemin contrôlé (`filename`, `file`, `image`) → traversal absolu/relatif puis lecture de config ou écriture dans webroot → normalisation de chemin absente`
+- `Middleware proxy inverse devant application dynamique → tester caractères de désynchronisation de parsing (`%0a`, non-ASCII) → nginx et Flask/gunicorn normalisent différemment la requête`
+- `Cookie signé/opaque décodé en objet issu du langage (`Express`, `Flask`, `.ASPXAUTH`) → modifier/chiffrer avec secret ou machineKey exposé → secrets de session dans fichiers sources/config récupérables`
+- `Message d'erreur GraphQL/SQL/PostgreSQL ou colonne `UndefinedColumn` → énumérer `information_schema` via UNION/erreur puis exfiltrer hashes → requête SQL dynamique et privilèges DB excessifs`
+- `Formulaire qui déclenche une commande externe (`url`, `curl`, `scan`, `rrdtool`) → injecter `;`/`$(...)` puis exfiltrer stdout/stderr → concaténation de commande sans séparation ni validation`
+- `Fonctionnalité de génération de document PDF/fonts/designspace → fournir fichiers avec chemin de sortie contrôlé/CDATA webshell → bibliothèque écrit arbitrairement dans le système de fichiers`
+- `Formulaire SSRF avec filtre de hostname/IP → encoder IP en décimal, contourner blacklist avec `0`, utiliser gopher pour parler à un service interne → filtre textuel et non sémantique de la destination`
+- `Service interne protégé (Kafka, memcache, Docker API, codeBuild) accessible via SSRF/proxy → parler directement au protocole ou injecter des objets sérialisés → segmentation contournée par le serveur applicatif`
+- `API authentifiée par clé dans README/env/Gitea → récupérer la clé puis tester endpoints `/api-dev` avec header dédié → secret de développement laissé dans le code source`
+- `OAuth sans `state` ou lien de compte non validé → forger autorisation/liage via bot XSS puis voler token/clé SSH → session d'authentification non liée à l'utilisateur légitime`
+- `Chat/markdown/contact qui rend du HTML contrôlé → tester XSS puis déclencher admin bot/visiteur interne → désanitisation ou rendu non sécurisé`
+- `Champ user-agent/signature/profil copié dans un rapport admin → injecter payload XSS indirect → contenu non échappé avant affichage à un privilégié`
+- `CSRF sur création de compte FTP/utilisateur puis upload webshell → prédire ou forcer le chemin de fichier → absence de token CSRF et permissions d'écriture trop larges`
+- `Endpoint d'authentification LDAP avec wildcard ou filtre construit par concaténation → tester `*` puis brute incrémental attribut par attribut → filtre LDAP interprétant les métacaractères`
+- `Attribut AD modifiable qui alimente un fichier ou un script (mobile, description) → injecter `$(commande)` puis observer sortie/hash → script système exécute la valeur LDAP sans échappement`
+- `Délégation KB ou service de tickets avec ancien plugin → rechercher exploit connu et rejouer requête minimale → plugin vulnérable non patché`
+- `Présence de `.git`, bundle Git ou historique de dépôt → dumper puis chercher commits « remove credentials » → secrets encore présents dans l'historique`
+- `Conteneur applicatif avec fichiers `.dockerenv`/docker-compose → lire variables d'environnement et volumes puis cibler secret partagé → configuration de dev exposée en production`
+- `Protocole binaire/service maison exposé → récupérer client/spécification puis envoyer payload contrôlé → parsing sans validation de longueur ou de type`
+- `Service Java qui désérialise XML sans whitelist → gadget CommonsCollections via XStream → désérialisation de données non fiables`
+- `Runtime.exec avec chaîne contenant espaces → encoder commande en base64 et utiliser expansion d'accolades sans espace dans le dernier token → tokenization Java qui casse les shell pipelines`
+- `Fonction de template Python évaluant `{...}` → tester `{1+1}` puis `__import__('os')` et contourner slash par `chr(47)` → `eval` sur entrée utilisateur et filtre sur chaîne brute seulement`
+- `Binaire SUID/custom avec input non borné → overflow, leak PIE/ASLR via `/proc/self/maps`, ROP ret2libc → absence de canary/NX/PIE ou stack overflow non protégé`
+- `Moteur JS/V8 exposé à XSS interne → ajouter fonction OOB read/write puis compile WASM RWX shellcode → sandbox JS mal isolé dans un processus privilégié`
+- `Service SMTP/POP/WinRM derrière WAF → pivoter via conteneur interne ou tunnel applicatif pour accéder au service source → WAF appliqué seulement sur l'entrée publique`
+- `Fichier `.ods`/document traité automatiquement par macro → uploader payload SMB/certutil → automatisation exécutant du contenu non fiable`
+- `WinRAR version beta connue vulnérable → générer archive zip-slip et écrire webshell IIS → extraction hors répertoire autorisé`
+- `Image/format traité par outil root (ImageMagick MSL, WinRAR, fontTools) → fournir fichier avec chemin ou payload imbriqué → outil exécuté avec trop de privilèges sur entrée attaquant`
+- `Sandbox avec chroot et prctl mal ordonnés → rendre processus dumpable avant forks, garder fd hors jail, ptrace PID1 puis écrire via chemin relatif → isolation défaillante et descripteurs conservés`
+- `Service de jeu/Minecraft ou plugin uploadable → compiler plugin Java qui écrit authorized_keys → plugins non signés exécutés avec droits utilisateur du serveur`
+- `API RPC/XMLRPC interne → tester bypass d'authentification CVE connu (Cobbler) puis RCE → authentification XMLRPC mal appliquée`
+- `Hash issu de base de données ou backup → identifier exactement l'algorithme (SHA-384 vs Keccak-384, SHA512crypt, bcrypt, NetNTLMv2, TGS-REP) puis choisir le bon mode hashcat → confusion d'algorithme ou mot de passe faible réutilisé`
+- `Archive ZIP chiffrée avec fichier connu (`passwd`, config) → créer ZIP plaintext équivalent puis attaque known-plaintext ZipCrypto avec bkcrack → ZipCrypto faible et fichiers prévisibles`
+- `Backup GPG/PBKDF2/PFX avec indice ou format connu → convertir puis crack offline → secret dérivé de mot de passe faible ou réutilisé`
+- `Chiffrement Vigenere avec plaintext connu (signature forum) → aligner texte clair/chiffré puis retrouver clé → répétition de clé et plaintext prévisible`
+- `Script Sage/RSA avec `p`, `q`, `e` laissés dans debug ou paramètres faibles → reconstruire `d` puis déchiffrer → exposition de matériel privé dans artefacts`
+- `Clé SSH/chiffrement privée protégée → convertir avec ssh2john/pfx2john puis crack ciblé avec indices contextuels → phrase de passe faible et indice dans forums`
+- `Token KMS local et blob base64 → déchiffrer via endpoint KMS émulé puis réutiliser credentials → secret stocké chiffré mais clé accessible localement`
+- `Dépôt `.git` accessible → git-dumper/checkout puis inspecter diffs et fichiers supprimés → historique public non protégé`
+- `Fichiers dans corbeille/métadonnées `$R...`.pfx → retrouver fichier de métadonnées associé puis cracker le PFX → suppression non sécurisée et secret encore récupérable`
+- `Backup `.sql.gpg`, `backup.zip`, `output.txt` avec ADS `PASS` → extraire flux alternatif/déchiffrer puis crack → secrets cachés dans artefacts de sauvegarde`
+- `Fichiers Edge/Chrome `Login Data`, `Local State`, cookies → exfiltrer puis déchiffrer DPAPI avec prekey du user/SID → secrets de navigateur protégés par DPAPI récupérable hors ligne`
+- `Historique Git ou `.viminfo` contenant LDAP BindPW → parser puis tester sur LDAP/SSH → secrets oubliés dans fichiers d'éditeur`
+- `Couches d'image Docker/registre → inspecter layers puis extraire fichiers supprimés ou config → secrets conservés dans l'historique d'image`
+- `Configuration Ansible/PowerShell/DB backup récupérée via webshell → parser hashes et noms d'utilisateurs puis crack ciblé → secrets de déploiement stockés dans fichiers lisibles par le service web`
+- `Source de sandbox/outil interne téléchargeable → comparer chemins relatifs, fd ouverts et ordre des appels système → logique de confinement vérifiable statiquement`
+- `DLL .NET récupérée dans webroot → dnSpy/strings puis extraire credentials et logique d'auth → binaire de production livré avec secrets`
+- `Binaire .NET/WCF/SQL client exposé sur share SMB → décompiler puis récupérer chaînes de connexion et paramètres SOAP → code interne accessible aux utilisateurs du partage`
+- `Générateur OTP .NET → désassembler puis reproduire calcul ou extraire secret → secret codé en dur dans le client`
+- `Application Electron → extraire `app.asar`, lire JS et retrouver endpoints/prototype pollution → code frontend packagé sans obfuscation significative`
+- `Module noyau custom → reverse ioctl/device puis identifier buffer overflow ou fuite KASLR → validateur de périphérique insuffisant`
+- `WASM exécuté avec privilèges → wasm2wat puis modifier exports/contrôle de returns → logique de sécurité dans bytecode non vérifié côté serveur`
+- `Macro `.ods` et outil WinRAR → analyser payload et chemin d'extraction → automatisation de traitement qui exécute/extrait du contenu hostile`
+- `Utilisateur membre du groupe `lxd`/`docker` → créer conteneur minimal avec montage de `/` ou `--privileged` puis ajouter clé SSH root → appartenance à groupe équivalent à root`
+- `Sudo autorise script Python root avec arguments → lire le script puis abuser fetch/write pour installer clé root → script sudo trop générique et fichiers cibles privilégiés`
+- `Cron root traite archives/noms de fichiers → injecter commande via filename ou ZIP malveillant → noms de fichiers concaténés dans shell`
+- `Service SYSTEM avec chemin de binaire ou DLL writable → remplacer DLL/exe puis redémarrer tâche planifiée → ACL faible sur chemin exécuté`
+- `Politique AppLocker connue → exécuter binaire whitelisté (`Bginfo` ou installateur autorisé) depuis chemin acceptable puis DLL hijack → allowlist basée sur chemin/nom et non sur intégrité réelle`
+- `Firewall sortant bloque reverse shell → utiliser binaire whitelisté/webshell existant puis overwrite pour obtenir callback → filtrage réseau contourné par application autorisée`
+- `CVE locale connue (pkexec 2021-4034, PAM env 2025-6018, udisks/libblockdev XFS) → vérifier version puis exécuter PoC → privilèges mal validés dans composants système`
+- `Montage XFS via udisks et resize à chaud → retirer temporairement `nosuid` puis exécuter SUID copié → état de montage mutable utilisé comme élévation`
+- `rbash interactif → chercher binaire non rbash via SSH/port forwarding plutôt que évasion directe → restrictions de shell contournables par canaux applicatifs`
+- `SeBackupPrivilege/SeRestorePrivilege ou gestionnaire de services → modifier service ou copier SAM/NTDS → droits Windows excessifs`
+- `Certificate template ESC3/ESC13 ou droits d'inscription larges → demander certificat pour cible/groupe puis PKINIT → mauvaises ACL AD CS`
+- `GenericWrite/GenericAll sur utilisateur, groupe ou OU → targeted Kerberoast, shadow credential, ForceChangePassword ou déplacement d'objet vers OU contrôlée → permissions AD trop larges et héritage mal protégé`
+- `Utilisateur avec ReadGMSAPassword → lire mot de passe du compte de service via GMSAPasswordReader/AD → secret géré mais délégation de lecture excessive`
+- `Session privilégiée active sur même hôte → RemotePotato0/KrbRelay avec redirection RPC/HTTP puis craquer NetNTLMv2 → authentification cross-session non protégée`
+- `Délégation contrainte avec ticket non forwardable → ajouter compte contrôlé dans RBCD puis S4U2Proxy vers DC → mélange délégation et RBCD mal contraint`
+- `DCSync rights sur compte compromis → appeler secretsdump/Get-ADReplAccount puis utiliser hash en Kerberos → droits de réplication trop larges`
+- `GPO manager ou membership Remote Management Users → modifier GPO/scheduled task/pyGPOAbuse puis `gpupdate /force` → délégation d'administration excessive`
+- `Webclient/WebDAV activable et machine coercible via PetitPotam → relay NTLM vers LDAP puis shadow credentials/RBCD → signature MIC et canal non signé contournés`
+- `Nmap 53/389/88/445/5985 sur même hôte → supposer DC, extraire domaine via LDAP/TLS/SPN puis ajouter hostname/DC aux hosts → services d'annuaire révèlent le realm et les SPN`
+- `Sous-domaines candidats (portal, intranet, dev, vote, deploy, gitea, federation) → fuzz vhosts/Host header avec filtre de taille → routing virtual host non documenté`
+- `Page 404 par défaut, headers `X-Powered-By`, footer CMS et metadata PDF → fingerprint version précise puis chercher CVE → information disclosure de stack`
+- `Domaine et emails dans page → chercher dépôts Gitea/GitHub, README et documentation de dev → secret/endpoint exposés dans code public`
+- `Erreur KDC `KDC_ERR_PREAUTH_FAILED` avec mot de passe vide → confirmer existence du compte sans auth → oracle d'énumération Kerberos`
+- `Certificat TLS ou LDAP qui révèle hostname interne → utiliser ce nom exact pour Kerberos/SPN → différence entre alias web et principal name`
+- `Partage SMB anonyme/guest ou writable → lister récursivement, repérer fichiers de même hash puis déposer fichier SCF avec UNC attacker → Responder capture NetNTLMv2 et crack`
+- `Service AD CS `/certsrv` accessible avec credentials utilisateur → générer CSR puis importer certificat pour WinRM HTTPS → authentification sans mot de passe à partir d'un certificat légitime`
+- `Utilisateur en PowerShell Constrained Language/AppLocker/AV → meterpreter msbuild, script signé ou binaire whitelisté puis pivot SMB → politiques de restriction contournées par outils autorisés`
+- `Compte avec SPN → demander TGS puis hashcat mode TGS-REP → mot de passe de service faible et réutilisé`
+- `Utilisateur avec droits GetChanges/GetChangesAll → DCSync puis Pass-The-Hash/WinRM → réplication AD excessive`
+- `Cloud SSRF vers metadata → voler credentials IAM puis SQS/CodeBuild → rôle instance trop permissif et container privilégié`
+- `Job SQS/worker qui désérialise YAML → envoyer objet Python unsafe → désérialisation non fiable`
+- `CodeBuild privilégié avec variable d'environnement exécutable et chemin modprobe contrôlable → garder container vivant puis écraser module noyau → évasion de container par chemin noyau`
+- `Script de logon SYSVOL/atif configurable → écrire chemin de script et fichier correspondant → exécution automatique de contenu contrôlé par utilisateur standard`
+- `Attribut `managedBy` de RODC ou OU writable → définir propre administrateur délégué puis prendre contrôle → délégation AD mal restreinte`
+- `Identifiants réutilisés entre base, SMB, WinRM et services internes → tester spray ciblé après crack → absence de séparation des secrets`
+- `Backup KMS/localstack et credentials chiffrés base64 → déchiffrer puis changer rôle/privilège applicatif → service de développement exposé avec droits réels`
+- `SMB share avec binaire .NET et SQL/WCF → reverse engineer puis utiliser Responder/DNS record pour capturer un hash → partage interne trop lisible`
+- `Malware dropbox SOC analysé par compte faible → uploader document piégé puis abuser service vulnérable → automatisation d'analyse qui exécute l'entrée`
+- Signal : en-têtes de réponse mêlant HAProxy (front) et Gunicorn (back) → méthode : requête CL.TE avec `Content-Length` + `Transfer-Encoding: chunked`, `POST /notes` smugglé pour capturer la requête suivante (cookie victim) → cause racine : les deux couches ne parseent pas les mêmes en-têtes, les octets restants sont préfixés à la requête suivante (CVE-2019-18277).
+- Signal : message d'erreur de login différent selon que l'utilisateur existe ou non → méthode : `wfuzz`/`sqlmap` sur le champ username en aveugle, `--hh` sur la taille de réponse de référence, puis `substring()` pour extraire le hash → cause racine : la requête username est exécutée avant la vérification du mot de passe et son résultat est observable.
+- Signal : requête POST bizarre pour un simple tri (`sort=item_name`) et PDO avec identifiants entre backticks → méthode : injection SQL contournant la requête préparée/backtick pour dumper la DB → cause racine : concatenation / échappement des backticks insuffisant dans une requête "préparée" maison.
+- Signal : hash admin non cassable mais cookie signé avec un secret court → méthode : `hash_extender --secret-min 8 --secret-max 15`, tester chaque longueur pour forger un cookie admin → cause racine : MAC du type `hash(secret || message)` utilisé comme session, vulnérable à l'extension de longueur.
+- Signal : champ `Referer` reflété dans une application mail invisible → méthode : XSS dans Referer, exfiltrer le DOM du mailbox, puis charger une page LocalStack en iframe pour déclencher une injection via nom de fonction Lambda malformé → cause racine : sortie HTML non échappée + exécution de commandes sur un nom de fonction non validé.
+- Signal : message "juggling"/comparaison de hash et champ password MD5 connu → méthode : envoyer une chaîne "magic hash" (`0e...`) qui est interprétée comme 0 en `==` PHP → cause racine : comparaison lâche de hashes commençant par `0e` (type juggling).
+- Signal : upload d'image dont le nom est filtré uniquement à la fin → méthode : nom de fichier très long se terminant par `.php.png` tronqué par le système de fichiers en `.php` → cause racine : divergence entre la validation PHP (nom complet) et la troncature du FS (255 octets).
+- Signal : upload accepte uniquement .docx/zip → méthode : (1) octet nul dans le nom du fichier dans le zip, (2) deux zips concaténés ; déposer un webshell → cause racine : PHP et le FS n'interprètent pas de la même manière les NUL et les archives empilées.
+- Signal : paramètre de fichier inclus côté serveur → méthode : `php://filter/convert.base64-encode/resource=` (puis `zlib.deflate|`) pour lire le source, puis chaîne de filtres PHP pour exécuter du code → cause racine : include sur une entrée utilisateur sans whitelist de schéma.
+- Signal : feed RSS mis en cache dans memcache et application qui désérialise à la lecture → méthode : SSRF vers memcache pour injecter un objet PHP sérialisé qui écrit un webshell, puis demander le feed → cause racine : `unserialize()` sur données de cache contrôlables via SSRF.
+- Signal : plugin WordPress de donation exposé → méthode : exécuter le RCE connu du plugin → shell dans le pod K8s → cause racine : plugin non maintenu avec appel direct à une fonction dangereuse.
+- Signal : formulaire de reset de mot de passe renvoie `200` selon l'existence du login → méthode : SQLi time-based / `sqlmap` pour dumper users et hashes → cause racine : requête SQL construite par concaténation.
+- Signal : LFI permet de lire `/etc/bind/named.conf` et les clés DNS → méthode : extraire la clé de mise à jour DNS, modifier la zone pour rediriger les mails de reset vers son serveur → cause racine : clés TSIG lisibles et zone Dynamic DNS trop permissive.
+- Signal : application SAML côté serveur (Ruby SAML) → méthode : forge assertion SAML en contournant la vérification de signature → admin → cause racine : librairie Ruby SAML accepte une signature/absence de signature non validée.
+- Signal : chat avec identifiant numérique incrémenté → méthode : IDOR sur l'ID de conversation pour lire des messages contenant des creds Gitea → cause racine : aucune vérification d'appartenance du message au compte.
+- Signal : endpoint admin upload avatar qui valide l'extension côté client → méthode : changer l'extension après validation (`.php`) et déposer un webshell → cause racine : validation client-side sans contre-vérification serveur (Laravel-Admin).
+- Signal : Cacti 1.2.26 → méthode : CVE-2024-25641 / upload d'un插件 (payload PHP) pour exécuter du code → cause racine : téléversement non contrôlé dans une application web avec privilèges suffisants.
+- Signal : site uniquement en QUIC/HTTP3 → méthode : compiler un curl avec HTTP3, récupérer les creds du ticket system puis abuser ESI injection → cause racine : le parseur ESI évalue du contenu contrôlé par l'utilisateur.
+- Signal : rôle admin déterminé par un cookie côté client → méthode : modifier le cookie de rôle puis uploader un `.phtml` au lieu de `.php` → cause racine : autorisation basée sur une donnée client et filtre d'extension incomplet.
+- Signal : service quiclone une URL Git fournie par l'utilisateur → méthode : CVE-2024-32002 (repo avec sous-modules piégés) → RCE → cause racine : git clone de dépôt non fiable avec hooks/sous-modules exécutés.
+- Signal : service qui compile un projet Visual Studio depuis une URL Git → méthode : héberger un dépôt Gitea avec une action pre-build exécutant une commande → cause racine : exécution automatique d'actions de build définies dans un dépôt non fiable.
+- Signal : conversion DOCX → PDF par LibreOffice → méthode : XXE à deux sauts via entités externes + `php://filter/convert.base64-encode` → lecture de fichiers → cause racine : parseur XML de LibreOffice autorise les entités externes.
+- Signal : LFI sans include de code exécutable → méthode : log poisoning (injecter `<?php system(...) ?>` dans un log via User-Agent), puis inclure le log → cause racine : fichiers de log accessibles en lecture et interprétés comme PHP.
+- Signal : proxy exigeant une authentification → méthode : tester d'autres verbes HTTP (OPTIONS/HEAD) pour contourner, puis abuser du schéma `gopher://` pour parler à un SMTP interne et envoyer un phishing → cause racine : contrôle d'accès lié à la méthode HTTP + proxy autorisant des schémas dangereux.
+- Signal : site qui affiche un nom de fichier/contenu dans un flux → méthode : injection XXE dans un fichier DMG traité par ClamAV (CVE-2023-20052) pour lire la clé SSH de root → cause racine : parseur DMG de ClamAV résout les entités XML externes.
+- Signal : `git apply` appelé sur une entrée utilisateur → méthode : CVE-2023-23946 (path traversal / wildcard) pour écraser un fichier arbitraire → cause racine : absence de validation des chemins dans le patch.
+- Signal : binaire SUID `pkexec` sur une distro non patchée → méthode : compiler le PoC PwnKit, exécuter avec `argc=0`, charger `pwnkit.so` via `GCONV_PATH` → root → cause racine : `argv[0]` NULL provoque une écriture hors limites qui réintroduit `LD_PRELOAD`/variables "unsecure" dans un processus setuid.
+- Signal : service custom listening localhost, source partiel → méthode : ssh tunnel, identifier une copie qui écrit hors buffer **et** accepte une plage de copie non encore écrite, lire le canary via cette primitive, puis ROP leaks libc + `system("/bin/sh")` → cause racine : bornes de copie non vérifiées (OOB read/write) et canary lisible par une lecture hors limites.
+- Signal : binaire stripped, source incomplet, fonction critique non implémentée → méthode : Ghidra (strings `CHECK`, labeling depuis la source) puis reconstruction du prototype et overflow contrôlé → cause racine : la version déployée diffère de la source ; le code manquant ne valide pas la taille.
+- Signal : programme root interactif avec UAF → méthode : jouer avec les entrées pour déclencher l'use-after-free, puis PATH hijack sur une commande appelée par le programme → cause racine : pointeur libéré réutilisé + exécution de commande via un chemin relatif.
+- Signal : smart contract Solidity récupéré par FTP et nœud Web3 sur un port inattendu → méthode : parler JSON-RPC au nœud et appeler une fonction qui concatène une entrée dans une commande shell → cause racine : command injection dans le contrat/service qui l'exécute.
+- Signal : hash Werkzeug de type `<HMAC>:<iterations>:<salt>:<hash>` → méthode : reformater au format hashcat puis crack avec rockyou → cause racine : format maison non reconnu automatiquement, mais faible mot de passe.
+- Signal : admin avec mot de passe non crachable → méthode : attaque d'extension de longueur sur `hash(secret||password)` → cookie admin valide → cause racine : construction MAC classique avec secret préfixé.
+- Signal : hash bcrypt issu d'une DB → méthode : crack hors ligne puis réutilisation du mot de passe sur SSH/WinRM → cause racine : réutilisation de mot de passe entre application et système.
+- Signal : fichier `.kdbx` sur un partage → méthode : `keepass2john` + John, puis ouvrir la DB et récupérer les identifiants des partages → cause racine : master password faible et secrets stockés en clair dans la base.
+- Signal : fichier de lure SMB (`ntlm_theft`) ou `.scf` sur partage accessible en écriture → méthode : Responder capture NetNTLMv2 puis crack → cause racine : connexion automatique de Windows à un chemin UNC contrôlé par l'attaquant.
+- Signal : PCAP contenant une authentification Kerberos → méthode : extraire le ticket/hash et crack avec hashcat → cause racine : trafic en clair ou chiffré avec des matériaux récupérables dans la capture.
+- Signal : "LAPS maison" avec seed + blob chiffré dans Elasticsearch → méthode : écrire un programme Go qui dérive la clé à partir du seed et déchiffre le blob → cause racine : dérivation de clé réversible à partir d'une graine exposée.
+- Signal : secrets Splunk `pass4SymmKey` chiffrés en AES256-GCM avec une clé de 254 octets → méthode : récupérer le fichier de clé par path traversal, dériver la clé (padding null), déchiffrer les secrets et les réutiliser → cause racine : la "clé secrète" est un fichier lisible et le chiffrement est réversible avec les deux éléments extraits.
+- Signal : hash MD5 préfixé `0e` → méthode : type juggling PHP pour bypass l'authentification admin → cause racine : `==` au lieu de `===`.
+- Signal : partage "forensic" contenant des dumps de processus dont `lsass.exe` → méthode : `pypykatz`/mimikatz sur le dump pour obtenir le NTLM d'un compte à privilèges → cause racine : dumps LSASS laissés accessibles et non chiffrés.
+- Signal : flag absent du fichier malgré lecture de root.txt → méthode : inspecter le slack space (blocs disque après la fin logique) avec `checkslack` → cause racine : données résiduelles conservées sur le système de fichiers.
+- Signal : faille kernel "laissée" par un attaquant précédent → méthode : lire le payload de l'exploit, en déduire les utilisateurs backdoor ajoutés à passwd/shadow → cause racine : artefacts de compromission persistants non nettoyés.
+- Signal : trafic réseau interne capturable depuis le pod → méthode : `tcpdump` pour récupérer un login au proxy puis réutiliser le mot de passe → cause racine : protocole d'authentification en clair sur le réseau interne.
+- Signal : IPFS local avec blocs binaires → méthode : `grep -R` sur `~/.ipfs/blocks` pour retrouver e-mails et clés → cause racine : contenu IPFS non chiffré stocké en local.
+- Signal : binaire .NET de scanner ZIP sur FTP → méthode : rétro-ingénierie, identifier ZipSlip (nom de fichier avec `../`) et DLL hijack pour exécuter sous le compte de service → cause racine : extraction d'archive sans validation de chemin + chargement de DLL non contrôlé.
+- Signal : backdoor IIS (`Naplistener`) mentionnée dans un blog interne → méthode : écrire un binaire .NET custom à passer au backdoor pour obtenir un shell → cause racine : backdoor présent avec une interface d'exécution de code arbitraire.
+- Signal : sshd backdooré par un module Apache malveillant → méthode : reverse du binaire pour extraire le mot de passe codé en dur → root → cause racine : secret statique embarqué dans le binaire.
+- Signal : clé SSH chiffrée trouvée dans IPFS → méthode : rétro-ingénierie du binaire SUID associé, deux modes d'interaction pour obtenir un shell root → cause racine : binaire setuid expose une fonctionnalité dangereuse sans contrôle d'accès.
+- Signal : menu contextuel 7zip décrit dans un PDF → méthode : modifier la clé de registre pointant vers la DLL pour charger la sienne → cause racine :l'utilisateur a Full Control sur une clé exécutée avec des droits supérieurs.
+- Signal : `pkexec` SUID et polkit < patch → méthode : PwnKit (GCONV_PATH + .so) ou `make dry-run` pour tester sans shell → cause racine : OOB write `argc=0` réintroduisant des variables d'environnement dans un binaire setuid.
+- Signal : AWS CLI avec creds leaked + fichier chiffré `.enc` → méthode : `kms list-keys`, `enable-key` puis `kms decrypt` en boucle, base64 -d + gzip -d → identifiants root → cause racine : politique KMS trop large et secret root stocké dans un fichier chiffré accessible à un utilisateur standard.
+- Signal : Windows Server 2025 (forest level 2025) + droits CreateChild sur une OU → méthode : Get-BadSuccessorOUPermissions, créer un dMSA avec `msDS-ManagedAccountPrecededByLink` vers Administrator et `msDS-DelegatedMSAState=2`, demander un TGT (KERB-DMSA-KEY-PACKAGE) via SharpSuccessor/Rubeus ou tunnel Chisel → cause racine : le KDC fait confiance au lien de migration sans vérifier l'autorisation (CVE-2025-53779).
+- Signal : membre du groupe Pre-Windows 2000 Compatible Access → méthode : auth avec le nom de la machine comme mot de passe (`MS01$`), puis `gMSADumper.py` en Kerberos via LDAP → NTLM du gMSA → PTH WinRM → cause racine : droits de lecture par défaut trop larges du groupe Pre-Windows 2000 sur les attributs gMSA.
+- Signal : SMB signing bloque le relay vers LDAPS → méthode : `ntlmrelayx.py -t ldap://...` (LDAP simple, sans signature), forcer l'auth avec Coercer, créer un compte machine avec RBCD, puis `getST.py -spn cifs/...` + `psexec.py -k` → cause racine : LDAP sans signature accepte le relay NTLM et RBCD autorise l'usurpation.
+- Signal : utilisateur avec WriteSPN sur un compte → méthode : `bloodyAD set password` sur le compte cible, injecter un SPN HTTP sur le compte machine puis abuser la délégation contrainte (krbrelayx / Rubeus) pour obtenir un ticket Administrator → cause racine : WriteSPN + délégation contrainte permettent d'obtenir un ticket pour un service avec les privilèges de la cible.
+- Signal : compte machine dont le mot de passe est automatiquement changé → méthode : Timeroast (RFC 4757 netlogon) puis crack → cause racine : le hash NTLM dérivé du mot de passe machine exposé via le service temps.
+- Signal : ACL qui donne `WriteDacl`/`CreateChild`/GenericAll sur un compte → méthode : `certipy shadow auto` (Shadow Credentials), ou ajout à un groupe avec RBCD sur le DC → cause racine : privilèges AD excessifs sur des objets sensibles.
+- Signal : membre de Domain Storage Managers (SeManageVolumePrivilege) + flag chiffré EFS → méthode : lecture arbitraire de fichiers, exfil de la clé privée ADCS puis Golden Certificate pour se connecter en Administrator → cause racine : privilège de gestion de volume et certificats d'ADCS accessibles.
+- Signal : groupe avec ForceChangePassword → méthode : reset du mot de passe d'un utilisateur, le retirer de Protected Objects pour permettre l'authentification à distance, WinRM → cause racine : délégation de changement de mot de passe sans garde-fou.
+- Signal : service MSSQL avec compte sysadmin sur un serveur lié → méthode : `enable_xp_cmdshell` sur le serveur lié, puis une des voies SYSTEM : impersonation de token named pipe, ADCS → NT hash + RunAsCS, CMTI DNS relay vers LDAPS de la machine elle-même, CVE-2024-30088 → cause racine : lien de base de données avec identifiant sur-privilégié et services locaux avec SeImpersonatePrivilege.
+- Signal : accès sysadmin MSSQL mais `xp_cmdshell` refusé → méthode : vérifier les droits IMPERSONATE (`sys.server_permissions`), passer à `appdev`, puis RID cycle via netexec mssql pour énumérer les utilisateurs du domaine → cause racine : droits d'usurpation de login et absence de contrôle de l'énumération via SQL.
+- Signal : admin web dont le mot de passe est réutilisé par un domain user → méthode : spray `netexec winrm -u users -p <password> --continue-on-success` → cause racine : réutilisation de mot de passe.
+- Signal : service account avec home directory → méthode : chercher dans les fichiers de config applicatifs les credentials SQL/DB : ils sont souvent aussi ceux du compte local → cause racine : secrets applicatifs stockés en clair dans le webroot.
+- Signal : script Python ou PowerShell writable exécuté par un autre utilisateur/Cron → méthode : modifier le script, attendre l'exécution pour pivoter → cause racine : fichier exécuté avec des droits plus élevés que ses permissions d'écriture.
+- Signal : wrapper custom autour de `apache2ctl`/`runc` → méthode : abuser des arguments transmis (injection de commande, montage de volume, exécution de conteneur privilégié) → cause racine : wrapper qui transmet sans validation des entrées à un binaire root/docker.
+- Signal : SeImpersonatePrivilege présent → méthode : GodPotato / RottenPotato + `incognito impersonate_token "NT AUTHORITY\\SYSTEM"` → cause racine : privilège d'usurpation de token sur un compte de service.
+- Signal : cookie de rôle ou config admin en clair (`monitrc`, `web.config`, `.env`) → méthode : lire le fichier et réutiliser le secret → cause racine : secrets stockés dans des fichiers lisibles.
+- Signal : `7za a ... -- *` exécuté en root → méthode : placer un fichier dont le nom commence par un tiret/option dans le répertoire pour injecter des arguments (ex. `@file`, `-snl`) et lire un fichier arbitraire → cause racine : wildcard non échappé passé à une commande privilégiée.
+- Signal : docker socket ou port 2375 exposé → méthode : `docker -H tcp://IP:2375 run -v /:/host ... chroot /host sh` → cause racine : le daemon Docker non authentifié donne des droits root sur l'hôte.
+- Signal : secret Kubernetes monté dans `/secrets` du pod → méthode : lire les tokens, interroger l'API K8s, dumper les secrets, retrouver un mot de passe SSH → cause racine : permissions de service account trop larges et secrets accessibles depuis le pod.
+- Signal : bind mount du filesystem hôte dans un conteneur → méthode : obtenir un shell dans le conteneur puis écrire/lire `/host/...` → cause racine : volume partagé avec l'hôte et conteneur exécuté en root.
+- Signal : SSH configure l'authentification LDAP → méthode : modifier un objet LDAP arbitraire (clé publique, mot de passe, membre du groupe sudo) puis se connecter et `sudo` → cause racine : le compte LDAP admin peut écrire des attributs qui contrôlent l'authentification et les privilèges locaux.
+- Signal : rbash restrictions → méthode : outrepasser en passant par un binaire/une commande autorisée (ex. `ssh`, `tftp`, éditeur) → cause racine : shell restreint mal verrouillé.
+- Signal : `secretsdump`/`ntds.dit` + SYSTEM hive récupérés → méthode : `secretsdump.py -ntds ... -system ...` puis PTH avec le hash Administrator → cause racine : SeBackupPrivilege/Backup Operators permet de copier des fichiers normalement protégés.
+- Signal : MS14-068 (DC Windows 2008 R2 non patché) → méthode : générer un golden ticket avec un compte domaine standard (`mkinit`, `if someone`) puis psexec → SYSTEM → cause racine : signature PACKerberos non vérifiée, tout utilisateur peut forger un ticket krbtgt.
+- Signal : utilisateur dans le groupe `video` et session graphique active → méthode : lire `/dev/fb0` (raw framebuffer) et reconstituer l'image pour voler un mot de passe saisi → cause racine : droits de lecture sur le framebuffer de la console.
+- Signal : utilisateur dans le groupe `disk` → méthode : lire directement les partitions brutes (`/dev/sdaX`) pour récupérer des fichiers protégés → cause racine : appartenance à un groupe donnant un accès lecture au stockage brut.
+- Signal : `ntlm_theft` + partage SMB writable + Responder → méthode : déposer des fichiers .url/.lnk/.scf déclenchant une connexion SMB vers l'attaquant → cause racine : Windows authentifie automatiquement auprès d'un hôte SMB distant.
+- Signal : phishing SMTP avec RTF/ODT → méthode : joindre un document exploitant une vulnérabilité du viewer (LibreOffice/Word) ; le script d'ouverture automatique exécute la charge → shell → cause racine : analyse de documents non fiables sans désactivation des macros/entités.
+- Signal : page SharePoint ou FTP ouverte avec des documents internes → méthode : crawler manuellement les listes de documents (/sitepages, /zz_Archived, /zz_Migration), récupérer noms d'utilisateurs, emails, identifiants puis KeePass/DB → cause racine : information sensible publiée sur des services accessibles sans authentification.
+- Signal : nom de domaine mentionné dans un rapport mais non enregistré en DNS → méthode : enregistrer le domaine pointant vers soi, attendre les connexions et capturer les credentials (NATS) → cause racine : absence de contrôle du DNS et clients qui se fient au nom résolu.
+- Signal : LEGO/mentions d'un outil interne dans un PDF ou blog → méthode : utiliser ces détails (version, chemin, mécanisme) pour construire l'exploit (ex. menu contextuel 7zip, LAPS maison) → cause racine : documentation interne divulguée.
+- Signal : fiche de CVE/NVD ou documentation produit dans le corpus → méthode : relier la version observée (User-Agent, bannière) au CVE puis chercher un PoC → cause racine : logiciel non maintenu.
+- Signal : e-mails/notes récupérés dans IPFS ou Gitea commits → méthode : trufflehog/manual git log sur les dépôts, extraire clés SSH et creds AWS → cause racine : secrets versionnés dans Git.
+- Signal : page de documentation pure (Kafka, Docker, Cobbler, Pterodactyl, CVE NVD, ippsec) → méthode : la lire comme référence de protocole/configuration et la relier aux services observés ; aucun pattern d'exploitation autonome → cause racine : ressource informative, pas un write-up d'exploitation.
+- Signal : tunnel réseau nécessaire vers un second hôte → méthode : Ligolo-ng (`proxy -selfcert`, agent Windows, `ip tuntap`) ou Chisel SSH tunnel → cause racine : segmentation réseau qui impose un pivot pour atteindre les services internes.
+- Signal : environnement Wi-Fi simulé → méthode : extraire le mot de passe SNMP par défaut, cracker le handshake WPA2, déchiffrer le trafic dans Wireshark, puis eaphammer pour un evil twin PEAP-MSCHAPv2 et lire `hostapd.eap_user` → cause racine : défauts de configuration wireless (SNMP, PSK faible, absence de validation serveur, secrets en clair).
+- Signal : service `clamscan` avec fichier DMG → méthode : CVE-2023-20052 (XXE) pour lire des fichiers root → cause racine : parsing XML non sécurisé.
+- Signal : géolocalisation de ressources / recherche locale interdite réseau → méthode : se limiter aux fichiers du corpus, fans indexer les signaux (versions, noms de service, messages d'erreur) → cause racine : contrainte de l'environnement de travail.
+- 0702 `Cerberus` | web+AD | Icinga path injection CVE-2022-24716 → file read → PHP shell → Firejail CVE-2022-31214 → chisel → SAML/ADSelfService
+- 0703 `Vessel` | web+linux | type confusion → mysqljs SQLi → git-dumper → OWA info disclosure + mass assignment log poisoning → PyInstaller reverse → SUID CRI-O
+- 0704 `Vessel (threatninja)` | web+linux | Node.js SQLi bypass → PDF pivot → reverse shell → SUID `pins`
+- 0705 `Absolute` | AD | LDAP enum → AS-REP roast → shadow credentials → KrbRelay/KrbRelayUp → DCSync
+- 0706 `Intelligence` | AD+OSINT | PDF exif usernames → date-pattern PDF enum → default account password → DNSUpdate+Responder → gMSA → silver ticket
+- 0707 `Intelligence (hackingarticles)` | AD | exif + password spray → DNS hijack → NetNTLMv2 crack → gMSADumper → silver ticket
+- 0708 `Writer` | web+linux | SQLi auth bypass + `load_file` → upload/download chain → SSRF dev site → Django hash crack → apt Pre-Invoke root
+- 0709 `Writer (hackingarticles)` | web+linux | UNION SQLi `load_file` → SMB overwrite `views.py` → SMTP filter-group shell → apt SUID bash
+- 0710 `PivotAPI` | AD+pivot | FTP anonyme PDF → reverse d'exécutables → AS-REP roast → mssqlproxy WinRM → KeePass → LAPS
+- 0711 `Object` | web+AD | Jenkins "create job" + API token build → firewall block enum → WinRM → logon script abuse
+- 0712 `APT` | AD | surface IPv6 cachée → backup ZIP `ntds.dit` → zip2john/hashcat → hash spray → registry creds → Net-NTLMv1
+- 0713 `Acute` | web+AD | DOCX default-password leak → PowerShell Web Access → dépôt fallback `C:\Utils` → entry point `dc_manage`
+- 0714 `Anubis` | web+pivot | ASP SSTI `WScript.Shell` → UNC hash capture via installer → crack → Jamovi execution
+- 0715 `Extension` | web+docker | IDOR → reset-token extension attaque → XSS→Gitea API → hash length extension → `docker.sock` writable
+- 0716 `Moderators` | web+crypto+VM | IDOR reports → MD5-path fuzz → `.pdf.php` upload bypass → WP plugin secret decrypt → VirtualBox+LUKS
+- 0717 `RainyDay` | web+crypto | IDOR via `/api/user/1.0` → bcrypt crack → regex API → file read → Flask secret forge → unicode salt overflow
+- 0718 `Pollution` | web+crypto | token dans export Burp → admin → XXE → PHP filter-chain LFI→RCE → PHP-FPM → prototype pollution Node
+- 0719 `Response` | web+forensics | SSRF + oracle HMAC → LDAP rogue → JS cross-protocol FTP → traversée certificat → PCAP+core dump AES
+- 0720 `CarpeDiem` | web+docker | LFI `include $_GET['p']` → upload webshell → ticket voicemail → CVE-2022-0492 cgroup escape
+- 0721 `Seventeen` | web+linux | SQLi booléen → vhost/DB → upload + Roundcube CVE-2020-12640 → npm module malveillant root
+- 0722 `Yummy` | web+crypto | traversée ICS → RSA/JWT crack → SQLi écriture cron → sudo rsync
+- 0723 `EscapeTwo` | AD | MSSQL `xp_cmdshell` → CSV de comptes → WriteOwner → ADCS ESC4
+- 0724 `Lantern` | web+reverse | SSRF Skipper → Blazor admin → SQLi/DLL reverse → upload DLL Razor → ProcMon SQLite
+- 0725 `Resource` | linux+SSH | zip+Phar webshell → clé CA SSH obsolète → API signature certificat → bash glob leak
+- 0727 `Pirate` | AD+pivot | pre2k machine account → gMSA read → Ligolo → PetitPotam→LDAPS RBCD → LSA secrets → WriteSPN S4U2Proxy
+- 0730 `PingPong` | indéterminé | contenu réservé aux abonnés, technique non extractible
+- 0731 `eaphammer` | wireless/misc | evil twin WPA2-EAP → vol RADIUS → hostile portal → Responder
+- 0732 `hcxdumptool` | wireless/misc | capture monitor/injection → pcapng → PMKID/EAPOL → hashcat
+- 0733 `Lame (0xdf)` | pwn | vsftpd 2.3.4 backdoor `:)` → port 6200 → Samba usermap CVE-2007-2447 → distcc CVE-2004-2687
+- 0734 `Lame (hackingarticles)` | pwn | Samba usermap_script métacaractères → root direct
+- 0735 `Lame (OSCP)` | pwn | full scan → distcc 3632 → CVE-2007-2447 → CVE-2009-1185 udev
+- 0736 `Lame (Medium)` | pwn | capture trafic MSF → reproduction manuelle de l'injection username SMB
+- 0737 `Legacy (0xdf)` | pwn | MS08-067/MS17-010 → msfvenom badchars → shellcode stage/unstage
+- 0738 `Legacy (hackingarticles)` | pwn | `smb-vuln-ms08-067` → Metasploit netapi
+- 0739 `Legacy (OSCP)` | pwn | SMBv1 → EternalBlue → msfvenom sans meterpreter → transfert SMB
+- 0740 `Blue (0xdf)` | pwn | nmap vuln scripts → MS17-010 → MSF stable vs scripts Python
+- 0741 `Blue (hackingarticles)` | pwn | `nmap --script vuln -p445` → module EternalBlue
+- 0742 `Blue (OSCP)` | pwn | exploit-db 42315 + mysmb.py + payload msfvenom
+- 0744 `Devel (0xdf)` | web+privesc | FTP anonyme = webroot → webshell aspx → nc via SMB → Nishang → kernel exploit
+- 0745 `Devel (hackingarticles)` | web+privesc | msfvenom aspx via FTP → local_exploit_suggester → MS10-015 KiTrap0d
+- 0746 `Devel (OSCP)` | web+privesc | FTP anonyme en écriture → aspx reverse → MS11-046
+- 0747 `Devel (Medium)` | web+privesc | aspx meterpreter via FTP → handler → KiTrap0d
+- 0748 `Beep (0xdf)` | web+linux | Elastix LFI → SMTP VRFY → 18650.py RCE → sudo nmap interactif → Webmin/ShellShock
+- 0749 `Beep (hackingarticles)` | web+linux | vtiger SOAP upload → Webmin ShellShock via `curl`
+- 0750 `Beep (OSCP)` | web+linux | LFI Elastix → identifiants → injection PHP vtiger → CGI ShellShock
+- 0751 `Optimum (0xdf)` | pwn+privesc | HFS 2.3 CVE-2014-6287 `%00{.exec|}` → Nishang → Sherlock → kernel exploit 32 bits
+- 0752 `Optimum (hackingarticles)` | pwn+privesc | HFS RCE → MS16-098 → MS16-032 duplication de token
+- 0753 `Optimum (OSCP)` | pwn+privesc | macro HFS `%00` → reverse nc → Windows Exploit Suggester
+- 0755 `Bastard (0xdf)` | web+privesc | Drupal 7 Services RCE 41564 → session.json → Drupalgeddon2/3 → kernel exploit
+- 0756 `Bastard (hackingarticles)` | web+privesc | drupalgeddon2 + certutil → Nishang → JuicyPotato `SeImpersonatePrivilege`
+- 0757 `Bastard (OSCP)` | web+privesc | désérialisation Services → webshell → upload nc → MS10-059
+- 0758 `Grandpa (0xdf)` | pwn | IIS6 WebDAV CVE-2017-7269 → contraintes shellcode alpha → kernel exploit
+- 0759 `Grandpa (hackingarticles)` | pwn+privesc | overflow WebDAV → local_exploit_suggester → pprFlattenRec
+- 0760 `Grandpa (OSCP/MSF)` | pwn | PUT aspx bloqué → module Metasploit IIS6 WebDAV overflow
+- 0761 `Granny (0xdf)` | web+privesc | WebDAV PUT `.txt` + MOVE → `.aspx` → shell → kernel exploit
+- 0762 `Granny (hackingarticles)` | web+privesc | `iis_webdav_upload_asp` → pprFlattenRec
+- 0763 `Granny (OSCP)` | web+privesc | PUT+MOVE contournement extension → token kidnapping → MSF suggester
+- 0764 `Arctic (0xdf)` | web+privesc | ColdFusion 8 FCKeditor upload + `%00` → JSP shell → MS10-059
+- 0765 `Arctic (hackingarticles)` | web+privesc | traversée CF8 → hash admin → tâche planifiée upload JSP → Chimichurri
+- 0766 `Arctic (OSCP)` | web+crypto | `password.properties` via traversée → SHA1+HMAC client bypassé → upload non authentifié
+- 0767 `Shocker (0xdf)` | web+privesc | CVE-2014-6271 via headers CGI → `sudo perl` GTFObin
+- 0768 `Shocker (hackingarticles)` | web+privesc | MSF `apache_mod_cgi_bash_env_exec` → `sudo perl -e exec`
+- 0769 `Shocker (OSCP)` | web+privesc | dirb `-X .sh` → injection header → reverse perl sudo
+- 0771 `Nibbles (0xdf)` | web+privesc | Nibbleblog 4.0.3 CVE-2015-6967 upload → script sudo world-writable
+- 0772 `Nibble (hackingarticles)` | web+privesc | NibbleBlog upload via Metasploit → `monitor.sh` modifiable
+- 0773 `Nibbles (OSCP)` | web+privesc | plugin My Image upload `image.php` → `sudo monitor.sh`
+- 0774 `Nibbles (Medium)` | web+privesc | users.xml énumération → ffuf login → upload plugin → reverse shell dans monitor.sh
+- 0775 `Bashed (0xdf)` | web+privesc | phpbash exposé → `sudo -u scriptmanager` → cron root exécute `test.py` writable
+- 0776 `Bashed (hackingarticles)` | web+privesc | shell PHP MSF → remplacement `test.py` → alternative kernel exploit
+- 0777 `Bashed (OSCP)` | web+privesc | phpbash → sudo sans mot de passe → script cron root modifiable
+- 0779 `Mirai` | linux+forensics | Raspberry Pi identifiants par défaut → sudo su → récupération flag supprimé sur USB (`strings`/`grep`)
+- Signal : page Icinga Web derrière un reverse proxy/virtual host → Méthode : tester le path injection CVE-2022-24716 pour lire un fichier arbitraire, puis changer le `Module Path` et injecter une resource PHP → Cause racine : validation insuffisante des chemins de modules et du contenu des resources. `(0702)`
+- Signal : dépôt `.git` exposé dans `/dev/` ou dossier web → Méthode : `git-dumper`, comparer les commits (`git diff`) pour retrouver le correctif de sécurité puis exploiter l'ancien code → Cause racine : métadonnées VCS publiées et correctif révélant la vulnérabilité. `(0703, 0704)`
+- Signal : formulaire Node.js/Express avec erreur ou comportement anormal sur apostrophe/type → Méthode : chercher une confusion de type contournant les escape functions de `mysqljs/mysql`, extraire un hash puis réinitialiser un mot de passe → Cause racine : comparaison/concaténation SQL non typée et confiance dans l'échappement. `(0703, 0704)`
+- Signal : admin accessible mais endpoint de dump protégé par erreur 419 Laravel → Méthode : récupérer `XSRF-TOKEN` depuis la page, ajouter l'en-tête `X-XSRF-TOKEN`, puis exécuter l'action → Cause racine : middleware CSRF qui exige le token en en-tête pour les requêtes API. `(0715)`
+- Signal : lien "forgot password" dont le jeton ne change que sur quelques caractères → Méthode : générer de nombreuses demandes de reset pour augmenter la probabilité, puis tester quelques suffixes → Cause racine : entropie insuffisante du jeton et absence de limitation de débit. `(0715)`
+- Signal : paramètre d'ID numérique prévisible (`reports.php?report=0000`) → Méthode : fuzzer la plage complète avec `wfuzz -z range` → Cause racine : IDOR sans contrôle d'appartenance. `(0716)`
+- Signal : chemin de log ayant la forme d'un hash MD5 → Méthode : chercher ce hash dans CrackStation, générer des variations de hashes connus et fuzzer `/logs/FUZZ/logs.pdf` → Cause racine : identifiant d'objet dérivé de données prévisibles. `(0716)`
+- Signal : upload d'image refusé car le serveur exige un PDF, puis nom de fichier déjà utilisé → Méthode : conserver le nom `.php` avec un `Content-Type: application/pdf` et une magie PDF, puis appeler le fichier → Cause racine : filtre basé uniquement sur le type déclaré et non sur l'extension réelle. `(0716)`
+- Signal : inclusion dynamique `include $_GET['p']` suspectée → Méthode : tester des inclusions relatives, puis passer à un upload dans `/uploads` et exécuter le webshell via `cmd=` → Cause racine : chemin d'inclusion contrôlé par l'utilisateur. `(0720)`
+- Signal : upload "en développement" qui renvoie `{"error":"multipart/form-data missing"}` → Méthode : reconstruire la requête multipart complète dans Repeater avec `filename` et `Content-Type`, puis déposer un webshell → Cause racine : endpoint d'upload non finalisé mais déjà accessible. `(0720)`
+- Signal : formulaire d'administration `-- -' ...` qui reflète la deuxième colonne → Méthode : `admin' union select 1,database(),...-- -` puis `load_file("/etc/passwd")` et fichiers de config → Cause racine : concaténation directe des paramètres dans la requête SQL. `(0708, 0709)`
+- Signal : shell `www-data` avec droits d'écriture sur une vue Python (`views.py`) partagée par SMB → Méthode : remplacer la vue par un reverse shell, déclencher via HTTP, puis restaurer → Cause racine : partage SMB accessible avec le même compte que l'application web et fichiers exécutés par le serveur. `(0709)`
+- Signal : formulaire d'envoi de mail avec groupe `filter` → Méthode : `find / -group filter`, écraser le pied de page/disclaimer par un reverse shell, envoyer un mail via `nc localhost 25` → Cause racine : fichier exécuté par le pipeline SMTP appartenant à un groupe modifiable. `(0709)`
+- Signal : endpoint `/set/role/admin` dans un export d'historique Burp → Méthode : rejouer la requête avec le cookie de session courant et le jeton trouvé → Cause racine : jeton d'élération de privilège statique et réutilisable. `(0718)`
+- Signal : endpoint XML qui accepte du contenu utilisateur → Méthode : injecter une entité externe XXE pour lire des fichiers locaux → Cause racine : parseur XML avec entités externes activées. `(0718)`
+- Signal : LFI PHP classique → Méthode : utiliser une chaîne de filtres PHP (`php://filter/...`) pour transformer l'inclusion en exécution de code → Cause racine : `include`/`require` sur une entrée non validée. `(0718)`
+- Signal : API REST Node/Express qui applique une regex fournie à un fichier → Méthode : construire un script qui itère patterns et chemins pour transformer le service en primitive de lecture de fichier → Cause racine : exposition d'une API de recherche trop puissante sur le système de fichiers. `(0717)`
+- Signal : cookie JWT signé en RSA dont la clé publique est récupérable → Méthode : factoriser le module RSA et reconstruire la clé privée pour forger un token admin → Cause racine : clé RSA trop faible et fuite de la clé publique. `(0722)`
+- Signal : requête de téléchargement ICalendar en deux temps (`/reminder` puis `/export`) → Méthode : intercepter la seconde requête et injecter `../` dans le chemin → Cause racine : chemin de fichier d'export construit à partir d'une entrée utilisateur. `(0722)`
+- Signal : proxy qui rejette `url_digest` invalide → Méthode : utiliser l'oracle HMAC existant pour calculer un digest valide pour une URL interne → Cause racine : secret HMAC prévisible/oracle accessible côté client. `(0719)`
+- Signal : certificat TLS dont le `state` est contrôlable → Méthode : placer une traversée dans le champ pour lire un fichier hors du répertoire attendu → Cause racine : nom de certificat concaténé dans un chemin de fichier. `(0719)`
+- Signal : site Skipper en frontal et service Blazor/Kestrel interne → Méthode : abuser d'une règle de proxy SSRF pour joindre l'admin interne → Cause racine : règles de routage proxy trop permissives. `(0724)`
+- Signal : champ de mot de passe haché côté client puis HMAC avec un salt visible → Méthode : récupérer le hash par traversée, calculer soi-même le HMAC et rejouer la requête via Burp → Cause racine : logique cryptographique côté client et serveur qui accepte le hash en entrée. `(0766)`
+- Signal : upload ColdFusion FCKeditor avec `CurrentFolder=/df.jsp%00` et fichier `.txt` → Méthode : envoyer un JSP sous nom `.txt`, forcer le type `application/x-java-archive`, visiter `/userfiles/file/df.jsp` → Cause racine : null byte et absence de contrôle du type/extension réel. `(0764)`
+- Signal : script CGI dans `/cgi-bin` → Méthode : injecter `() { :; }; /bin/bash -i >& /dev/tcp/...` dans `User-Agent`, `Cookie` ou `Referer` → Cause racine : Bash vulnérable CVE-2014-6271 qui évalue des définitions de fonctions depuis l'environnement. `(0749, 0750, 0767, 0768, 0769)`
+- Signal : wget/curl télécharge un `.ps1` puis l'exécute via `IEX` → Méthode : héberger le script sur un serveur Python et déclencher depuis la vulnérabilité RCE → Cause racine : exécution de code via téléchargement non vérifié. `(0713, 0751, 0756)`
+- Signal : plugin WordPress avec option de secret chiffré → Méthode : lire le code du plugin pour retrouver la clé/algorithme de déchiffrement → Cause racine : secret de l'application stocké réversiblement dans la base. `(0716)`
+- Signal : site MyBB/forum avec pièce jointe "Burp history" → Méthode : extraire le cookie et le jeton d'admin de l'export, rejouer la requête → Cause racine : fuite d'informations de session dans un fichier téléchargeable. `(0718)`
+- Signal : endpoint `/api/user/1` refuse mais `/api/user/1.0` répond → Méthode : fuzzer les identifiants avec suffixe `.0` pour lire les hashes → Cause racine : contrôle d'accès comparant une chaîne exacte, contournable par coercition de type. `(0717)`
+- Signal : IDOR sur objet numérique → Méthode : incrémenter l'identifiant et comparer les réponses (longueur, contenu) pour cartographier les objets → Cause racine : aucune vérification d'autorisation sur l'objet demandé. `(0707? non, 0715, 0716, 0717)`
+- Signal : deuxième hôte virtuel découvert via une base de données → Méthode : ajouter le vhost à `/etc/hosts` et fuzzer ses propres endpoints → Cause racine : séparation insuffisante entre applications et exposition d'informations de configuration. `(0721)`
+- Signal : `vsftpd 2.3.4` dans le banner → Méthode : se connecter avec un nom d'utilisateur se terminant par `:)` puis se connecter au shell sur le port 6200 ; équivalent Metasploit `vsftpd_234_backdoor` → Cause racine : backdoor volontaire introduit dans le binaire. `(0733, 0735, 0736)`
+- Signal : Samba 3.x anonyme avec `/tmp` accessible → Méthode : envoyer des métacaractères dans le champ username (CVE-2007-2447 / `usermap_script`) ; ajuster `client min protocol=NT1` si le client refuse → Cause racine : interpolation du username dans une commande shell. `(0733, 0734, 0735, 0736)`
+- Signal : port 3632 `distccd v1` découvert uniquement par full scan → Méthode : CVE-2004-2687 via script nmap ou exploitation manuelle → Cause racine : démon de compilation distant non authentifié. `(0733, 0735)`
+- Signal : Windows XP/2000 avec SMBv1 → Méthode : confirmer avec `nmap --script smb-vuln*` (MS08-067 CVE-2008-4250, MS17-010 CVE-2017-0143), exploiter avec module MSF ou script Python + msfvenom → Cause racine : services SMB non patchés. `(0737, 0738, 0739, 0740, 0741, 0742)`
+- Signal : shellcode qui plante après génération standard → Méthode : utiliser `-b` avec la liste de badchars de l'exploit, encoder `x86/shikata_ga_nai`, puis tester shell stagé vs non stagé → Cause racine : characters interdits et différence de payload staging. `(0737)`
+- Signal : MS17-010 stable attendu → Méthode : préférer `exploit/windows/smb/ms17_010_eternalblue` aux scripts Python, vérifier architecture/OS avec `VERIFY_ARCH`/`VERIFY_TARGET` → Cause racine : grooming du pool non fiable dans les implémentations maison. `(0740)`
+- Signal : IIS 6.0 + WebDAV → Méthode : CVE-2017-7269 `ScStoragePathFromUrl` avec shellcode alpha_mixed ; si le shell meurt, repartir d'un état propre de la machine → Cause racine : débordement de tampon dans le traitement PROPFIND. `(0758, 0760)`
+- Signal : `HttpFileServer 2.3` sur port 80 → Méthode : CVE-2014-6287, requête `/?search=%00{.exec|cmd.exe /c ...}` puis télécharger un script PowerShell → Cause racine : macro de recherche allowing arbitrary exec via `%00`. `(0751, 0752, 0753)`
+- Signal : kernel exploit échoue sur Windows 64 bits → Méthode : vérifier l'architecture réelle du processus (`SysNative` vs `System32`) et utiliser un payload x64 → Cause racine : exécution dans un sous-système WoW64 32 bits. `(0751)`
+- Signal : Windows Server 2003/2008 avec privilège `SeImpersonatePrivilege` → Méthode : JuicyPotato avec un CLSID valide et `-p cmd.exe -a "nc.exe -e cmd.exe ..."` → Cause racine : élévation via impersonation de token privilégié. `(0756)`
+- Signal : système Windows non patché après foothold → Méthode : `systeminfo` → Windows Exploit Suggester / `post/multi/recon/local_exploit_suggester` → kernel exploit (MS10-015, MS10-059, MS11-046, MS16-098, pprFlattenRec) → Cause racine : absence de correctifs de sécurité. `(0745, 0746, 0747, 0752, 0753, 0755, 0757, 0758, 0759, 0760, 0761, 0762, 0763, 0764, 0765)`
+- Signal : pilote WiFi sans monitor/injection → Méthode : changer de chipset/driver compatible noyau mainline avant d'utiliser `hcxdumptool`/`eaphammer` → Cause racine : dépendance matérielle des attaques 802.11. `(0731, 0732)`
+- Signal : secret chiffré stocké par plugin WordPress → Méthode : lire le code du plugin pour reconstruire la routine de déchiffrement et obtenir la clé SSH → Cause racine : chiffrement réversible avec clé embarquée dans l'application. `(0716)`
+- Signal : hash bcrypt exposé par une API → Méthode : rassembler les hashes puis attaque de dictionnaire ciblée → Cause racine : divulgation de hashes d'authentification et mots de passe faibles. `(0717)`
+- Signal : cookie JWT RS256 avec clé publique accessible → Méthode : récupérer `n` et `e`, factoriser modulo trop petit, reconstruire la clé privée, signer un token admin → Cause racine : mauvaise taille de clé RSA. `(0722)`
+- Signal : reset token ne différant que par suffixe → Méthode : attaque probabiliste par lots de requêtes plutôt que force brute sur un seul jeton → Cause racine : entropy insuffisante et absence de verrouillage. `(0715)`
+- Signal : formulaire qui HMAC un hash avec un salt visible → Méthode : calculer le HMAC côté attaquant et soumettre directement la valeur au serveur → Cause racine : "pass the hash" rendu possible par confiance dans le calcul client. `(0766)`
+- Signal : plugin Drupal qui sauvegarde `session.json`/`user.json` → Méthode : utiliser le cookie de session admin au lieu de cracker le hash Drupal → Cause racine : fuite de session valide dans des fichiers accessibles. `(0755, 0757)`
+- Signal : hash Advanced Secure Hash Drupal `S$` → Méthode : `hashcat -m 7900`, mais éviter si une session valide est disponible → Cause racine : coût de cracking élevé si mot de passe complexe. `(0755)`
+- Signal : chiffrement VirtualBox puis LUKS sur disque de VM → Méthode : récupérer les fichiers de la VM, attaquer chaque couche successivement → Cause racine : secrets de chiffrement récupérables dans les fichiers de l'application/admin. `(0716)`
+- Signal : PCAP + core dump d'un processus meterpreter → Méthode : écrire un décodeur du protocole, extraire la clé AES de la mémoire, déchiffrer le trafic, reconstruire les fichiers exfiltrés puis la clé privée → Cause racine : chiffrement avec clé résidant en mémoire et trafic capturable. `(0719)`
+- Signal : `root.txt` supprimé sur clé USB montée → Méthode : `strings`/`grep` sur le device brut, ou outils de récupération (`foremost`/`extundelete`) dans `lost+found` → Cause racine : suppression metadata-only ; contenu encore présent sur le support. `(0779)`
+- Signal : export Burp `proxy_history.txt` → Méthode : parser le fichier pour retrouver cookies, jetons et endpoints internes → Cause racine : traces de session publiées sur un forum. `(0718)`
+- Signal : fichiers PDF publics avec métadonnées auteur → Méthode : `exiftool *.pdf | grep Creator`, extraire les noms d'utilisateurs → Cause racine : métadonnées documentaires non nettoyées. `(0706, 0707)`
+- Signal : base SQLite ProcMon → Méthode : interroger les événements enregistrés pour retrouver des secrets saisis dans des commandes → Cause racine : journalisation de données sensibles en clair. `(0724)`
+- Signal : exécutable PyInstaller → Méthode : extraire l'archive, déscompiler le bytecode Python, récupérer le mot de passe intégré → Cause racine : secrets stockés en clair dans le binaire empaqueté. `(0703)`
+- Signal : DLL Blazor/.NET récupérée sur le serveur interne → Méthode : désassembler/reverse pour retrouver le mot de passe admin ou la logique de validation → Cause racine : logique d'authentification et secret embarqués côté serveur. `(0724)`
+- Signal : PDF protégé par mot de passe trouvé sur une machine → Méthode : récupérer le mot de passe ailleurs (notes, autre utilisateur, binaire) puis ouvrir le PDF → Cause racine : réutilisation de secrets et stockage d'informations sensibles dans des documents. `(0704)`
+- Signal : script PowerShell généré/obfusqué avec couches successives → Méthode : analyse dynamique, impression des variables intermédiaires, puis reconstruction du mot de passe → Cause racine : obfuscation réversible du script. `(0710)`
+- Signal : binaire avec shellcode `calc.exe` dans un PoC public → Méthode : remplacer le shellcode par un reverse shell encodé compatible avec les contraintes de l'exploit → Cause racine : PoC générique non adapté à la cible. `(0758)`
+- Signal : `sudo -l` autorise un script sans mot de passe → Méthode : vérifier les droits du script ; s'il est world-writable ou modifiable, ajouter un reverse shell puis l'exécuter avec sudo → Cause racine : privilège sudo sur un fichier modifiable par l'utilisateur. `(0771, 0772, 0773, 0774)`
+- Signal : `sudo -u <user> /bin/bash` permis → Méthode : basculer vers cet utilisateur puis chercher les fichiers qu'il possède → Cause racine : délégation sudo trop large. `(0775, 0776, 0777)`
+- Signal : fichier appartenant à un utilisateur non-root mais exécuté par cron root → Méthode : écraser le script avec un reverse shell et attendre le prochain cycle → Cause racine : cron root exécutant un fichier modifiable par un utilisateur inférieur. `(0722, 0775, 0776, 0777)`
+- Signal : `apt-get` lancé par cron en tant que root et fichier de config modifiable → Méthode : ajouter `apt::Update::Pre-Invoke` avec commande encodée, attendre le cron, obtenir `/bin/bash` SUID → Cause racine : fichier de configuration root éditable par un utilisateur. `(0709)`
+- Signal : binaire SUID inhabituel (`pins`, `CRI-O`) → Méthode : analyser les options du binaire pour exécuter une commande ou modifier des paramètres noyau → Cause racine : binaire SUID exposant des fonctionnalités d'exécution. `(0704, 0703)`
+- Signal : Firejail installé avec version vulnérable → Méthode : `firejoin.py` pour obtenir un PID puis `firejail --join=<pid>`, passer root → Cause racine : jonction à un sandbox existant sans authentification suffisante (CVE-2022-31214). `(0702)`
+- Signal : `sudo nmap --interactive` disponible → Méthode : entrer en mode interactif puis `!bash` → Cause racine : GTFObin : utilitaire sudo autorisé avec capacité d'exécution de commandes. `(0748)`
+- Signal : `sudo perl` autorisé → Méthode : `sudo perl -e 'exec "/bin/sh"'` ou reverse shell Perl → Cause racine : GTFObin via interpréteur dont `-e` exécute du code. `(0767, 0768, 0769)`
+- Signal : Docker socket accessible en écriture dans un conteneur → Méthode : parler directement au socket pour créer un conteneur privilégié montant l'hôte → Cause racine : socket Docker exposé au conteneur. `(0715)`
+- Signal : cgroup mal configuré avec `notify_on_release` / `release_agent` accessible → Méthode : CVE-2022-0492 pour exécuter un agent en tant que root sur l'hôte depuis un conteneur → Cause racine : privilèges cgroup mal isolés. `(0720)`
+- Signal : jail/container avec accès à une API de signature SSH → Méthode : obtenir un certificat pour un principal autorisé, puis abuser d'un script root et d'un glob pour fuir la clé de signature → Cause racine : clé de CA encore valide et script sudo qui divulgue son entrée via expansion de chemin. `(0725)`
+- Signal : privilège `WriteOwner` sur un compte de service AD → Méthode : prendre la propriété de l'objet, modifier ses ACL, puis exploiter ADCS ESC4 → Cause racine : ACL excessives sur objets sensibles de l'annuaire. `(0723, 0727)`
+- Signal : gMSA lisible par un compte compromis → Méthode : `gMSADumper.py` pour récupérer `msDS-ManagedPassword`, puis WinRM avec le hash NT → Cause racine : permissions de lecture du mot de passe géré trop larges. `(0727)`
+- Signal : pré-comptes machine avec mot de passe par défaut → Méthode : module `pre2k` de netexec pour obtenir des TGT → Cause racine : comptes pré-créés non renouvelés. `(0727)`
+- Signal : `msDS-AllowedToActOnBehalfOfOtherIdentity` modifiable par un compte machine → Méthode : PetitPotam/coercition → relais LDAPS → RBCD → S4U2Proxy → Cause racine : SMB signing désactivé et droits d'auto-modification de l'objet machine. `(0727)`
+- Signal : LSA cache contient un mot de passe en clair (`DefaultPassword`) → Méthode : dumping LSA secrets depuis le compte SYSTEM → Cause racine : stockage de credentials en clair dans la configuration système. `(0727)`
+- Signal : Kerberos relay possible → Méthode : KrbRelay pour ajouter un compte au groupe Administrateurs, KrbRelayUp pour voler le hash du compte machine puis DCSync → Cause racine : authentification Kerberos relayable et privilèges de modification de groupe. `(0705)`
+- Signal : contrôle d'un GMSA via BloodHound → Méthode : exploiter la chaîne de contrôle (WriteDACL/ReadGMSAPassword) pour obtenir l'hash puis silver ticket → Cause racine : relations d'objets AD trop permissives. `(0706, 0707)`
+- Signal : photos "hero" sur site vitrine → Méthode : télécharger les images puis `exiftool` pour extraire des noms d'utilisateurs → Cause racine : métadonnées conservées dans les images publiées. `(0705)`
+- Signal : noms d'utilisateurs issus de PDF → Méthode : valider via `kerbrute`, puis tester le flag `UF_DONT_REQUIRE_PREAUTH` pour AS-REP roasting → Cause racine : comptes avec pré-authentication désactivée. `(0706, 0710, 0727)`
+- Signal : PDFs nommés `YYYY-MM-DD-upload.pdf` → Méthode : générer des dates et télécharger massivement jusqu'à trouver un document contenant le mot de passe par défaut → Cause racine : prédictibilité des noms de fichiers et secrets dans documents publics. `(0706, 0707)`
+- Signal : environnement AD avec tâche qui parcourt les noms DNS commençant par `web` → Méthode : ajouter un enregistrement DNS pointant vers soi, lancer Responder, capturer le hash NetNTLMv2 → Cause racine : tâche automatisée qui s'authentifie auprès de noms contrôlables. `(0706, 0707)`
+- Signal : domaine trouvé dans le titre/redirect → Méthode : fuzzer les sous-domaines via `Host:` header (`ffuf`/`wfuzz`) puis les ajouter à `/etc/hosts` → Cause racine : virtual host routing non restreint. `(0703, 0714, 0715, 0717, 0718, 0719, 0720, 0721, 0724, 0725)`
+- Signal : STARTTLS/SMTP avec `VRFY` actif → Méthode : valider les comptes à partir d'une liste issue de `/etc/passwd` ou de fichiers publics → Cause racine : commande VRFY exposée. `(0748)`
+- Signal : port 53 TCP ouvert sur un DC → Méthode : tenter un zone transfer (`dig axfr`, `dnsenum`) puis brute-force de sous-domaines si refus → Cause racine : configuration DNS permissive. `(0705, 0706, 0710, 0712, 0779)`
+- Signal : appli Webmin/CGI → Méthode : tester ShellShock sur les scripts CGI avant de chercher des mots de passe → Cause racine : Bash vulnérable exposé via environnement HTTP. `(0748, 0749, 0750, 0767, 0768, 0769)`
+- Signal : identifiants par défaut sur un appareil (Raspberry Pi/PiHole) → Méthode : SSH avec la paire par défaut `pi/<password>` puis `sudo -l`/`sudo su -` → Cause racine : identifiants d'usine jamais changés. `(0779)`
+- Signal : compte `admin` confirmé via `users.xml` public → Méthode : tester un mot de passe faible lié au nom de la machine puis passer à l'upload → Cause racine : credentials devinables et fichier de configuration exposé. `(0774)`
+- Signal : certaines vulnérabilités sont publiques mais sans exploit public → Méthode : lire la recherche/paper originale, comprendre le type confusion ou le parser, puis écrire son propre PoC → Cause racine : dépendance excessive aux exploits tout prêts. `(0703)`
+- Signal : challenge/windows anciens avec nombreux CVE → Méthode : confirmer avec `nmap --script vuln`, puis choisir la voie MSF ou manuelle selon les contraintes (OSCP sans meterpreter) → Cause racine : logiciels non mis à jour. `(0733-0742, 0744-0765)`
+- Signal : shell instable ou qui meurt → Méthode : stabiliser avec `pty.spawn`, `stty raw -echo`, `screen`, ou repartir d'un état propre de la machine → Cause racine : PTY absent et état mémoire corrompu par l'exploit. `(0716, 0737, 0758, 0763)`
+- Signal : http ou https renvoie une erreur → Méthode : essayer l'autre schéma sur le même port (ex. Webmin 10000) → Cause racine : service configuré uniquement en TLS. `(0749)`
+- Signal : port SSH non standard (2222) → Méthode : le traiter comme SSH et tester les credentials récupérés ailleurs → Cause racine : déplacement du service sans contrôle d'accès renforcé. `(0713, 0767, 0769)`
+- Signal : Windows avec seulement RPC/HTTP en IPv4 → Méthode : récupérer l'IPv6 via l'interface RPC sans auth puis rescanner en `nmap -6` → Cause racine : services exposés seulement sur IPv6 et oubliés lors du durcissement IPv4. `(0712)`
+- Signal : `smbclient` refuse un protocole trop ancien → Méthode : `--option='client min protocol=NT1'` → Cause racine : négociation SMB moderne incompatible avec un serveur legacy. `(0733)`
+- Signal : besoin de pivot réseau interne → Méthode : uploader un agent Ligolo/chisel via WinRM ou shell, créer la route, rescanner le sous-réseau → Cause racine : segmentation réseau traversable depuis un compte compromis. `(0702, 0727)`
+- Signal : transfert de fichiers vers Windows avec peu de droits → Méthode : serveur SMB Impacket ou serveur HTTP Python + `certutil`/`IEX`/`copy \\host\share` → Cause racine : absence de contrôle d'exécution des fichiers téléchargés. `(0739, 0744, 0752, 0756, 0765, 0774)`
+- Signal : MP4/Plex/UPnP/PiHole sur une machine → Méthode : reconnaître le profil IoT/Raspberry Pi et tester les configurations par défaut avant de chercher des CVE → Cause racine : profil d'appareil prêt à l'emploi non durci. `(0779)`
+- Signal : write-up réservé aux abonnés → Méthode : ne pas inventer la technique ; marquer comme non extractible et passer au fichier suivant → Cause racine : contenu partiel/OCR inaccessible. `(0730)`
+- Signal : dépôt GitHub d'outil WiFi (`eaphammer`, `hcxdumptool`) → Méthode : extraire les capacités (PMKID, evil twin, hostile portal) comme patterns réutilisables, pas comme write-up de machine → Cause racine : la plage contient aussi des pages de documentation d'outils. `(0731, 0732)`
+- **Signal**: Static .txt/.conf/.xml/.jar files exposed on a web server
+- **Méthode**: Brute-force directories with extensions, read changelogs/user lists/config backups/JAR contents, then test recovered credentials on the application or SSH
+- **Cause racine**: Sensitive operational files published without authentication or access control
+- **Signal**: Login form or API accepts SQL metacharacters or inconsistent errors
+- **Méthode**: Confirm with boolean/time payloads, use UNION or second-order injection to dump credentials, and use FILE privilege to write a webshell when available
+- **Cause racine**: Dynamic SQL built from untrusted input with excessive database privileges
+- **Signal**: Node/Express login sends JSON-shaped parameters
+- **Méthode**: Change form body to JSON and inject Mongo operators such as inequality selectors to make the password comparison always match
+- **Cause racine**: Attacker-supplied object operators are passed directly into the database query
+- **Signal**: User input reaches ping, traceroute, Lua, VPN generation, Cacti poller, or admin form fields
+- **Méthode**: Inject shell metacharacters or encoded separators such as `${IFS}`, verify with outbound callbacks, then use a base64-encoded reverse shell when quoting filters interfere
+- **Cause racine**: Application builds OS commands from request parameters without strict allowlisting or escaping
+- **Signal**: User-controlled text is rendered by a template engine
+- **Méthode**: Probe with arithmetic tags, identify the engine from error behavior, then use the engine-specific object traversal to execute code; OCR text can be the injection channel
+- **Cause racine**: Untrusted input is evaluated as template source instead of being treated as data
+- **Signal**: Upload endpoint rejects extensions but accepts configuration files or aliases
+- **Méthode**: Try web.config/ASPX, PHP file aliases, or file-manager uploads; verify execution with a marker before launching a reverse shell
+- **Cause racine**: Upload validation is based on a weak extension list and execution is not separated from user-writable content
+- **Signal**: Application fetches a URL supplied by the user
+- **Méthode**: Point the request proxy at `127.0.0.1` internal services, then chain an unauthenticated internal command injection
+- **Cause racine**: Server-side request forgery caused by missing destination allowlisting
+- **Signal**: XML upload is parsed and reflected into the response
+- **Méthode**: Declare an external entity pointing to local files, then use leaked source to locate the next sink
+- **Cause racine**: XML parser resolves external entities from untrusted documents
+- **Signal**: Leaked source uses object deserialization on user-controlled data
+- **Méthode**: Build a gadget chain for the runtime and test encoded payloads through the affected endpoint
+- **Cause racine**: Untrusted serialized objects are deserialized without type constraints
+- **Signal**: Pre-auth page or API exposes setup tokens, session IDs, or service configuration
+- **Méthode**: Read page source and metadata endpoints, reuse the token to initiate setup, or replace the session cookie with a leaked one
+- **Cause racine**: Secrets and administrative state are exposed before authentication
+- **Signal**: Admin endpoints are discoverable but unlinked
+- **Méthode**: Enumerate JS and API routes, call privilege-assignment endpoints, and test parameter injection in generated artifacts
+- **Cause racine**: Authorization is client-side, missing, or based on hidden endpoints
+- **Signal**: PDF/HTML report field is attacker-controlled
+- **Méthode**: Inject markup into a title field and use renderer features to read local files or source
+- **Cause racine**: Server-side renderer processes untrusted markup with local filesystem privileges
+- **Signal**: Unknown TCP service behaves like a custom RPC
+- **Méthode**: Fingerprint with probes, enumerate with reflection/gRPC tooling, then test query parameters for SQLite-style injection
+- **Cause racine**: Internal service is exposed without authentication and builds queries from request fields
+- **Signal**: Legacy TLS service on an old OpenSSL version
+- **Méthode**: Run a Heartbleed memory-disclosure exploit and search leaked memory for SSH key passphrases
+- **Cause racine**: Unpatched OpenSSL heartbeat implementation returns adjacent process memory
+- **Signal**: VSFTPd 2.3.4 banner with unusual behavior
+- **Méthode**: Trigger the known backdoor condition and connect to the resulting high port for a shell
+- **Cause racine**: Backdoored software build exposed a remote command shell
+- **Signal**: Exposed mobile file-manager service returns filesystem metadata
+- **Méthode**: Use the service's listing commands to pull images and config data, then pivot through recovered credentials
+- **Cause racine**: ES File Explorer network service exposes filesystem operations without authentication
+- **Signal**: SNMP community string is readable and service configuration appears in OIDs
+- **Méthode**: Walk OIDs, decode numeric/byte values, and test the result against telnet or management interfaces
+- **Cause racine**: SNMP exposes sensitive operational data with weak or public community configuration
+- **Signal**: Old CUPS or print-service version with root helpers
+- **Méthode**: Match the version to a known file-read or command-execution CVE and use the supplied proof of concept for root-only files
+- **Cause racine**: Unpatched print stack runs privileged helpers with unsafe input handling
+- **Signal**: `sudo -l` allows broad command execution
+- **Méthode**: Use the allowed interpreter or shell command to obtain a root shell, preserving the known user credential where required
+- **Cause racine**: Excessive sudo grant to an unprivileged account
+- **Signal**: Root-owned interactive session is visible
+- **Méthode**: Attach to the root tmux/screen session and execute commands in that context
+- **Cause racine**: Shared terminal session retains root privileges without reauthentication
+- **Signal**: Old kernel or unpatched local component
+- **Méthode**: Identify version, map to Dirty COW, Dirty Sock, PwnKit, OverlayFS/GameOver(lay), or pyLoad CVE, then run the matching local exploit
+- **Cause racine**: Missing kernel and package patches permit local privilege escalation
+- **Signal**: Root cron references a file in a user-writable directory
+- **Méthode**: Replace or modify the referenced script/config so root executes attacker code or writes to authorized_keys
+- **Cause racine**: Privileged automation trusts files controlled by lower-privileged users
+- **Signal**: SUID binary invokes a command by bare name or unsafe argument
+- **Méthode**: Place a same-named executable earlier in PATH or copy a shell into a shared mount and set SUID from a container root context
+- **Cause racine**: Privileged code depends on attacker-influenced PATH or filesystem ownership
+- **Signal**: SSH login triggers a writable startup script
+- **Méthode**: Append a reverse shell to the login hook and trigger authentication
+- **Cause racine**: Root-run login logic reads a file writable by a lower-privileged user
+- **Signal**: Group membership grants write access under `/usr/local`
+- **Méthode**: Backdoor an executable resolved before the system binary and wait for privileged execution
+- **Cause racine**: PATH precedence combined with group-writable system-local directories
+- **Signal**: Docker socket, container CVEs, or mounted host home directories are present
+- **Méthode**: Gain root in the container, then abuse Docker CVEs, Capabilities, or file ownership across the shared mount to execute on the host as root
+- **Cause racine**: Container isolation is weakened by privileged mounts, vulnerable runtime components, or UID/GID reuse
+- **Signal**: NFS share preserves numeric UID/GID ownership
+- **Méthode**: Match local UID/GID to the web-root owner, drop a PHP shell, and later use an X11 cookie to capture secrets from the desktop
+- **Cause racine**: NFS authorization relies on untrusted local identity numbers
+- **Signal**: doas/sudo permits a specific utility
+- **Méthode**: Check plugin, proxy, pager, or script execution features of that utility and inject a shell through them
+- **Cause racine**: Narrow sudo rules still expose unconstrained execution surfaces inside the allowed program
+- **Signal**: Active Directory account can read LAPS or write to the DC machine object
+- **Méthode**: Read the LAPS attribute for the administrator credential, or use machine-object control to dump the administrator hash
+- **Cause racine**: Over-broad delegated permissions in Active Directory
+- **Signal**: GPP XML is available on SYSVOL
+- **Méthode**: Extract cpassword and decrypt with the publicly known AES key, then request and crack service tickets
+- **Cause racine**: Legacy Group Policy Preferences stored reversible credentials and weak service-account passwords
+- **Signal**: Certificate backup is protected by a weak passphrase
+- **Méthode**: Crack the archive and PFX passphrases, split the certificate/key, and authenticate with certificate-based WinRM
+- **Cause racine**: Weak export protection on reusable administrative credentials
+- **Signal**: Windows backup VHD is exposed on a file share
+- **Méthode**: Mount the image read-only, extract SYSTEM and SAM hives, dump hashes, and crack the relevant account offline
+- **Cause racine**: Backup images contain credential material and were published anonymously
+- **Signal**: Root file was deleted from removable media
+- **Méthode**: Identify the mounted device, scan the raw filesystem for deleted content, and recover the file
+- **Cause racine**: Deletion removes directory references but not immediately the underlying data
+- **Signal**: Encrypted remote-management config is recovered
+- **Méthode**: Identify the product version, locate its storage format, and decrypt or load the config in a compatible client
+- **Cause racine**: Stored credentials rely on reversible product encryption
+- **Signal**: Custom .NET utility is available from a share
+- **Méthode**: Execute it dynamically with tracing to observe arguments and strings that reveal credentials, then query LDAP
+- **Cause racine**: Credentials embedded or logged by client tooling can be recovered through dynamic analysis
+- **Signal**: Proprietary registry blob appears to store connection credentials
+- **Méthode**: Extract the bytes, identify the encryption scheme from product research, and script decryption
+- **Cause racine**: Locally stored credentials are protected by reversible application-level encryption
+- **Signal**: Registration challenge provides encoded instructions in minified JavaScript
+- **Méthode**: Decode layered ROT13/base64 strings, reproduce the expected HTTP request, and register an account
+- **Cause racine**: Obfuscation is used as a challenge gate rather than a security control
+- **Signal**: Application password hash is leaked from config or database
+- **Méthode**: Save the hash with its format, choose the matching hash mode, crack offline, and test reuse across services
+- **Cause racine**: Weak password choice plus exposure of recoverable password material
+- **Signal**: Multiple write-ups cover the same box with different detail levels
+- **Méthode**: Extract the common exploit chain and use the higher-signal source only for ambiguous steps
+- **Cause racine**: Duplicate documentation with uneven technical depth
+- **Signal**: version exacte affichée dans le pied de page, un en-tête ou un endpoint `/version`
+- **Méthode**: rechercher le CVE de cette version précise (Grafana 8.0.0 → CVE-2021-43798, Grafana 11.0 → CVE-2024-9264, Wing FTP 7.4.3 → CVE-2025-47812, Dolibarr 17 → RCE connu) avant tout brute force
+- **Cause racine**: divulgation de version + absence de patch
+- **Signal**: paramètre de plugin, de download ou de template concaténé dans un chemin de fichier
+- **Méthode**: `%2e%2e%2f` / `../` répétés pour lire `grafana.ini`, `grafana.db`, `conf.php`, la BDD Gitea ou le `.git`
+- **Cause racine**: aucune canonicalisation ni allowlist du chemin avant ouverture du fichier
+- **Signal**: endpoint non authentifié qui écrit un fichier à partir d'une entrée base64 (Gibbon `rubrics_visualise_saveAjax.php`)
+- **Méthode**: POST avec `img=<base64 d'un webshell PHP>` et `path=` contrôlé, puis appel direct du `.php` écrit
+- **Cause racine**: absence d'authentification et destination de fichier dérivée de paramètres utilisateur
+- **Signal**: champ « URL de couverture / aperçu » qui déclenche une requête côté serveur
+- **Méthode**: pointer vers `127.0.0.1:<port>` puis énumérer les routes d'API locales et leurs descriptions en JSON pour récupérer des identifiants
+- **Cause racine**: SSRF par fetch d'URL utilisateur sans allowlist ni blocage des adresses internes
+- **Signal**: service d'édition de code Python/JS dans le navigateur (js2py 0.74, SQLPad 6.10)
+- **Méthode**: `{}.__proto__.__proto__.__proto__.__subclasses__()` ou `__class__.__base__.__subclasses__()`, repérer l'index de `subprocess.Popen`/`os.system`, puis concaténer les chaînes (`sys`+"tem") ou `getattr` pour contourner le filtre
+- **Cause racine**: sandbox par filtre de mots-clés textuel au lieu d'un contrôle AST/permissions ; accès aux objets Python de base conservé
+- **Signal**: message « Use of restricted keywords is not allowed »
+- **Méthode**: insérer le mot interdit au milieu d'un identifiant valide (`ximportx` pour tester), puis reconstruire l'appel via `getattr(module, "Po"+"pen")`
+- **Méthode complémentaire**: imprimer la liste des classes et leur index avant d'obfusquer le nom de la fonction-danger
+- **Cause racine**: correspondance de sous-chaînes plutôt qu'analyse du code réellement exécuté
+- **Signal**: cookie de template accepté par une application (PrivateBin `template=...`)
+- **Méthode**: déposer un `.php` dans un répertoire de données monté et accessible en écriture, puis `Cookie: template=../data/<shell>` pour l'inclure
+- **Cause racine**: ancien allowlist remplacé par un simple rejet de préfixe, puis inclusion directe dans `include`/`require`
+- **Signal**: endpoint d'un outil d'IA/MCP qui accepte `args`/`cmd` dans un JSON sans session
+- **Méthode**: POST avec une commande encodée en base64 (`echo <b64>|base64 -d|bash`) sur le endpoint de connexion, listener prêt ; rafraîchir la session PTY immédiatement car le processus peut avoir un timeout de lecture
+- **Cause racine**: service lié à `0.0.0.0` et exécution directe de la commande fournie, sans authentification ni validation
+- **Signal**: formulaire d'upload qui n'accepte que certains types (PDF, ZIP)
+- **Méthode**: concaténer un ZIP bénin + un ZIP contenant le webshell (le scanner lit le premier central directory, PHP le second), ou placer un null byte dans le nom de fichier à l'intérieur de l'archive
+- **Cause racine**: divergence entre le parseur de validation et le parseur/FS d'exécution
+- **Signal**: formulaire d'inscription ou de mise à jour de profil avec un champ `role`/`admin`
+- **Méthode**: ajouter/modifier le paramètre de rôle dans la requête authentifiée puis se reconnecter pour vérifier l'accès admin
+- **Cause racine**: mass assignment, aucune vérification d'autorisation côté serveur
+- **Signal**: contenu Markdown/contact rendu en HTML par un bot admin
+- **Méthode**: `<img src=...>` ou `<script>` pour exécuter un loader, exfiltrer cookies/localStorage via logs HTTP, puis utiliser le navigateur de l'admin pour un endpoint interne en lecture de fichier
+- **Cause racine**: XSS stocké non assaini + navigateur automatisé avec privilèges, absence de CSP efficace
+- **Signal**: lien mail dans Outlook / client mail riche
+- **Méthode**: envoyer un mail avec URL spéciale déclenchant l'authentification NTLM sortante, capturer le hash avec Responder/impacket puis hashcat
+- **Cause racine**: CVE-2024-21413, le client ouvre des ressources externes et fuit l'authentification
+- **Signal**: configuration applicative lisible (dépôt `.git`, `conf.php`, `hMailServer.xml`, fichiers Wing FTP, `nginx.conf`)
+- **Méthode**: `git dump`/lecture des commits pour retrouver la version et les secrets, extraire hash + sel, puis tester la réutilisation du mot de passe sur SSH/autres services
+- **Cause racine**: dépôt ou fichiers de configuration exposés dans la webroot avec secrets stockés en clair ou sous forme de hash récupérable
+- **Signal**: endpoint qui accepte une entrée mais n'affiche pas le résultat, seulement un délai
+- **Méthode**: sqlmap en time-based avec le cookie de session d'un compte par défaut fourni (`--cookie`), puis dump des users et crack bcrypt avec john
+- **Cause racine**: injection SQL dans une requête construite par concaténation ; le endpoint exige une session mais pas l'autorisation sur la ressource injectée
+- **Signal**: champ de configuration validé uniquement côté client
+- **Méthode**: intercepter la requête et remplacer la valeur par une injection de commande, puis forcer le rechargement du service (motionEye → Motion)
+- **Cause racine**: validation client-side contournable, valeur passée à une commande shell côté serveur
+- **Signal**: endpoint avec en-tête `AUTH LOGIN` et vérification de destinataire permissive (SMTP)
+- **Méthode**: `VRFY`/`EXPN` ou démarrage manuel du handshake pour énumérer les comptes avant d'envoyer une pièce jointe malicieuse
+- **Cause racine**: SMTP mal configuré qui valide n'importe quel destinataire et révèle l'existence des comptes
+- **Signal**: site demande un CV/document LibreOffice
+- **Méthode**: créer un `.odt` avec macro Basic sur l'événement « Open Document » lançant un reverse shell, l'envoyer à l'adresse careers
+- **Cause racine**: exécution automatique de macros dans le document traité côté serveur
+- Aucun pattern de exploitation binaire pur dans ce lot (les overflows apparaissent uniquement dans des résumés d'index).
+- **Signal**: hash Grafana au format maison (hex + sel)
+- **Méthode**: convertir avec `grafana2hashcat` puis hashcat mode 10900 (PBKDF2-HMAC-SHA256) avec rockyou
+- **Cause racine**: mot de passe faible malgré un schéma salé ; réutilisation du même mot de passe sur SSH
+- **Signal**: hash MD5 non salé de 32 hex chars dans une BDD SQLite (Flask/SQLAlchemy, daloRADIUS)
+- **Méthode**: dumper la table `user`, puis CrackStation ou john `--format=raw-md5` ; réutiliser le mot de passe pour SSH
+- **Cause racine**: stockage MD5 rapide et non salé, réutilisation de credentials entre services
+- **Signal**: hash PBKDF2-SHA256 50 000 rounds (Gitea) ou bcrypt (ZoneMinder/Certificate)
+- **Méthode**: formatter la ligne pour hashcat/john puis dictionary attack ; ne pas tenter de réversibilité directe
+- **Cause racine**: mot de passe faible dans une base volée par ailleurs (traversal/SQLi)
+- **Signal**: clé privée SSH chiffrée trouvée dans un bucket S3 ou un fichier de config
+- **Méthode**: `ssh2john` puis john sur la passphrase, puis `ssh -i <key>`
+- **Cause racine**: secret de authentification stocké dans un emplacement accessible et protégé par une passphrase faible
+- **Signal**: PSK IKE en aggressive mode (UDP 500)
+- **Méthode**: `ike-scan -A` pour récupérer le hash du PSK, hashcat dessus, puis réutilisation comme mot de passe SSH
+- **Cause racine**: IKE aggressive mode divulgue le hash négocié et permet le cracking offline
+- **Signal**: capture réseau contenant un échange NTLM
+- **Méthode**: extraire le challenge/response du 3-way handshake, formatter en NTLMv2 pour hashcat/john
+- **Cause racine**: protocole qui expose un hash netNTLM crackable hors ligne
+- **Signal**: fichier audio dans un répertoire d'uploads listable
+- **Méthode**: récupérer le fichier et écouter/transcrire le mot de passe prononcé à voix haute
+- **Cause racine**: répertoire d'upload indexé et secret communiqué dans un média non protégé
+- **Signal**: corbeille Windows / archive supprimée (`RecycleBin`)
+- **Méthode**: restaurer l'archive d'installation WAPT puis lire la config pour récupérer un mot de passe réutilisé
+- **Cause racine**: suppression non sécurisée de fichiers contenant des secrets
+- **Signal**: trafic clair sur une interface locale accessible à un utilisateur non privilégié
+- **Méthode**: `tcpdump` avec les droits accordés, filtrer le port du service de monitoring, récupérer un mot de passe en clair
+- **Cause racine**: capture autorisée pour les utilisateurs non root et protocole en plaintext
+- **Signal**: binaire maison exposé sur un partage (cas listé dans les index)
+- **Méthode**: désassemblage/strings pour retrouver des credentials SQL et un sink d'injection PowerShell
+- **Cause racine**: secrets embarqués dans un binaire client distribué
+- **Signal**: `sudo -l` donne `(root) NOPASSWD: /snap/bin/docker exec *`
+- **Méthode**: `sudo docker exec -it -u 0 <container> sh`, vérifier les capabilities avec `fdisk -l`, puis `mount /dev/sda1 /mnt` et lire `/mnt/root`
+- **Cause racine**: droits sudo docker exec illimités + conteneur privilégié avec accès aux devices de l'hôte
+- **Signal**: utilisateur membre de `docker`/`operator` mais `docker ps` refuse l'accès
+- **Méthode**: `newgrp docker`/se reconnecter pour activer les groupes supplémentaires, puis `docker run --rm --privileged -v /:/host-root --entrypoint /bin/bash <image> -c 'chroot /host-root ...'`
+- **Cause racine**: appartenance au groupe dans `/etc/group` pas reflétée dans la session courante ; socket docker = root effectif
+- **Signal**: panneau de gestion Docker avec JWT admin
+- **Méthode**: appel API pour créer un conteneur avec montage de `/` et commande `cp /bin/bash /host/tmp/rootbash && chmod 4755 ...`, puis exécuter le SUID
+- **Cause racine**: API admin autorise `--privileged` et les montages hôte sans restriction
+- **Signal**: script sudo filtre les `..` dans un chemin mais accepte un lien symbolique
+- **Méthode**: créer un symlink vers `/etc` puis `sudo setfacl`/script pour ajouter un compte root dans `passwd`
+- **Cause racine**: validation textuelle du chemin avant résolution des liens
+- **Signal**: script sudo de backup applique un filtre de préfixe sur le chemin (`/home/`, `/var/`)
+- **Méthode**: symlink vers `/root/.ssh` ou race condition : remplacer `task.json` en boucle entre la validation et l'appel de `backy` en root, puis extraire l'archive
+- **Cause racine**: TOCTOU et validation du chemin configuré, pas du contenu réel archivé
+- **Signal**: binaire sudo avec option de binaire externe ou fichier de config arbitraire (`npbackup-cli --external-backend-binary`, `-c`)
+- **Méthode**: fournir un script de reverse shell comme backend, ou une config incluant `/root/` puis `--dump /root/root.txt`
+- **Cause racine**: optionssudo permissives qui autorisent l'exécution/lecture de chemins contrôlés par l'utilisateur avec UID 0
+- **Signal**: tâche cron exécute un `.php` dont le groupe propriétaire est accessible à l'utilisateur
+- **Méthode**: écraser le fichier avec un webshell/reverse shell et attendre le prochain tick
+- **Cause racine**: permissions de groupe trop larges sur un fichier exécuté par root
+- **Signal**: SUID inhabituel (`enlightenment` 0.23.1)
+- **Méthode**: `find / -perm -4000`, récupérer la version, chercher un PoC public et l'exécuter
+- **Cause racine**: ancienne version vulnérable laissée avec le bit SUID
+- **Signal**: version sudo vulnérable (1.9.17 / < 1.9.17p1, CVE-2025-32463)
+- **Méthode**: préparer un faux `nsswitch.conf` ou une librairie dans un chroot contrôlé puis `sudo -R` ; vérifier si le PoC exige le mot de passe sudo avant de tenter
+- **Cause racine**: traitement incorrect du chroot et chargement de bibliothèques utilisateur avec privilèges root
+- **Signal**: compte machine pré-Windows 2000 (`BANKING$`) mentionné dans une note
+- **Méthode**: s'authentifier avec le mot de passe historique (ou via Kerberos) puis demander un certificat sur un template ESC1 en précisant l'UPN admin ; générer une clé assez longue si erreur `CERTSRV_E_KEY_LENGTH`
+- **Cause racine**: mot de passe de compte machine pré-2000 prévisible + template ADCS qui laisse l'enrollee fournir le subject
+- **Signal**: description de compte AD contenant un rappel de mot de passe
+- **Méthode**: énumérer LDAP (`ldapsearch`) les champs `description`, puis password spray sur SMB/WinRM
+- **Cause racine**: secrets stockés dans des attributs LDAP lisibles par les utilisateurs
+- **Signal**: `SeBackupPrivilege` ou `WriteOwner`/`GenericWrite` sur un objet AD
+- **Méthode**: copier SAM+SYSTEM puis extraire le hash NTLM pour PTH, ou changer le propriétaire d'un template ADCS (ESC4) puis demander un certificat (ESC1/ESC3)
+- **Cause racine**: privilèges excessifs et ACL mal configurées sur les objets du domaine
+- **Signal**: utilisateur peut modifier un GPO
+- **Méthode**: injecter une commande PowerShell dans la GPO ciblant les machines/workstations puis attendre l'application pour obtenir SYSTEM
+- **Cause racine**: délégation GPO trop large
+- **Signal**: service échange avec SMB mais le client plante avec des credentials valides
+- **Méthode**: capturer le trafic, extraire le NTLMv2 de l'authentification, puis crack ou relay
+- **Cause racine**: authentification coercionnées et absence de SMB signing/protection relay
+- **Signal**: mention de copyright, auteur ou nom de domaine dans le pied de page
+- **Méthode**: recherche GitHub du nom/auteur pour identifier le CMS exact et sa version (`/themes/bike/version`), puis chercher le CVE correspondant
+- **Cause racine**: information d'identification exposée publiquement
+- **Signal**: URL d'index 0xdf / cheat sheet OffSec / spreadsheet OSCP
+- **Méthode**: utiliser la liste comme source de boxes similaires et récupérer les write-ups associés, sans推断 de technique spécifique
+- **Cause racine**: pages de ressources et non des write-ups d'une machine donnée
+- **Signal**: dépôt public de l'application avec le code source et la clé secrète
+- **Méthode**: lire `app.py`/`requirements.txt`/configs, extraire la clé de session Flask et forger un cookie signé
+- **Cause racine**: secret de production commité dans un dépôt accessible
+- **Signal**: SNMP UDP ouvert et accessible sans auth
+- **Méthode**: `snmpwalk` des OIDs pour extraire hostname, noms d'applications et indices d'architecture avant d'énumérer les vhosts
+- **Cause racine**: communauté SNMP par défaut ou permissions en lecture trop larges
+- **Signal**: reverse shell instable qui expire rapidement
+- **Méthode**: upgrading PTY (`python3 -c 'import pty; pty.spawn("/bin/bash")'`), passage en arrière-plan, puis ajout d'une clé SSH publique dans `authorized_keys` pour une session stable
+- **Cause racine**: processus parent avec timeout de lecture / shell non interactif
+- **Signal**: ports locaux non exposés après l'obtention d'un shell utilisateur
+- **Méthode**: `ssh -L` ou ligolo-ng pour forwarder le port local (8080/8000) vers l'attaquant
+- **Cause racine**: services d'administration liés à 127.0.0.1 mais accessibles depuis le compte compromis
+- **Signal**: page de write-up vide ou page d'index
+- **Méthode**: ne pas en déduire de vulnérabilité ; classer comme ressource/OSINT et passer au fichier suivant
+- **Cause racine**: contenu non disponible localement (article JS ou simple stub)
+- **Signal**: mot de passe ou secret récupéré au cours d'une chaîne
+- **Méthode**: consigner uniquement le fait de la réutilisation de credentials, jamais la valeur ; remplacer toute valeur par `<password>` / `<flag>` dans les notes
+- **Cause racine**: nécessité de garder les index réutilisables sans exposer de secret
